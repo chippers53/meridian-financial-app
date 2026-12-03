@@ -24,7 +24,7 @@ The full 31-suite run passed all 659 checks. After the final typography and char
 - The index-label observer regression passes: repeated calls do not keep mutating the labels.
 - Chart-height regression passes: axes, dates and crosshair geometry follow card height without changing values.
 - The default ten-year AAPL strategy runs on 2,514 actual observations with causal next-open execution and explicit hypothetical-result limitations.
-- Final interactive, side-by-side visual sign-off is pending Windows being unlocked. The previous comparison preview stalled on the now-fixed observer loop and could not be closed through the locked desktop.
-- No GitHub publication is included in this revision.
+- Final Chrome verification completed December 2, 2026 (New York). All 12 routes were exercised on desktop and at 390px mobile width without horizontal page overflow. The four-page comparison was reopened against the original reference; functional data and controls remain deliberately different from illustrative mockup content.
+- The reviewed public release is published at https://chippers53.github.io/meridian-financial-app/ with source at https://github.com/chippers53/meridian-financial-app. Personal browser data and imports are excluded.
 
 The comparison HTML opens the actual Website copy beside the original reference, with page buttons for Overview, Stock Analysis, Economics and Strategy Lab. Values in the mockup are illustrative; the application retains real dated data and honest missing-data notices.

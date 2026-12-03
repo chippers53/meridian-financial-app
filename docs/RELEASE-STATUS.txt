@@ -1,0 +1,94 @@
+ATLAS 09 MATCHED-CANVAS REVISION — 29 NOVEMBER 2026
+The reference and live app were compared at the same 1504 × 904 desktop canvas.
+This revision replaces the prior small type and light blue card treatment with
+larger condensed typography, restrained dark surfaces, consistent line icons,
+a compact map header and tool menus, and better chart/card proportions.
+The font and its full license are embedded locally; no web-font request is needed.
+Overview controls and provenance are retained below or in explicit menus. The
+map preserves actual constituent/cap weights, sector zoom and stock navigation.
+Stock Analysis has a compact quote header, a study selector, real volume bars,
+numeric research ratings and actual FY fundamentals. Settings remain accessible.
+Economics has a single selector row, a wide chart, observation cards and context.
+Strategy Lab has code beside a real hypothetical ten-year example, results and
+local saved/example projects. Buy-and-hold is labeled a price-only reference.
+The label-observer loop found in QA is fixed and has a regression check.
+Final Chrome verification completed December 2, 2026 (New York). All 12 routes
+were exercised on desktop and at 390px mobile width with no page overflow.
+Company search, heatmap mode switching, chart inspection, economics and actual
+strategy results were checked. The 31-suite run passed all 659 checks.
+This supersedes earlier layout dimensions and chart-tab descriptions.
+
+ATLAS 09 STRUCTURAL REBUILD — 29 NOVEMBER 2026
+This release replaces the three active theme modules with one application
+composition and one maintained Atlas design system. Older component mechanics
+remain isolated in a lower CSS layer. This supersedes earlier layout dimensions.
+The desktop shell uses a 240px rail, a 64px app bar, a bounded 1560px workspace,
+16px card spacing, readable navigation, and proportioned summary cards.
+Overview has a cap map beside compact Fear & Greed, breadth and sector-relative
+cards. Stock Analysis has a company quote header, study tabs, real eligible volume,
+compact numeric category scores and current-window key figures. Full analytics
+and source limitations remain accessible in expandable sections.
+Economics and Strategy Lab use rebuilt HTML templates. Economics has a wide chart,
+actual observation cards and side-by-side context/latest-source panels. The lab
+places the editor beside real results and saved local experiments.
+All 12 routes were checked in Chrome at desktop and 390px mobile width. Company
+search opened AAPL; an example ran on 11,583 real source bars. Ideas examples were
+loaded and excluded from forecast consensus; mobile routing and the news drawer
+worked. No page-level horizontal overflow was found. Empty/missing values remain
+explicitly unavailable. Emerald #00D26A and scarlet #FF3B30 are preserved.
+Data collection remains browser-only, key-free and direct-source. Existing source
+licensing, delays, stale-data warnings and local-only statement restrictions apply.
+Local copies are updated; no GitHub publication is part of this rebuild.
+
+ATLAS 09 LAYOUT REFINEMENT — 29 NOVEMBER 2026
+The layout now follows mockup 09 structurally: a single 56px app bar, compact
+180px grouped rail, a concise heading and common 12px card gaps / 11px corners.
+Index cards include sparklines of real last-35-observation closes (or fewer when
+history is shorter), not generated examples. Their trend can differ from day change.
+Full source dates remain inspectable. Positive emerald and negative scarlet remain.
+Stock Analysis defaults to one visible selected study; its tabs and All charts
+expose all selected studies. Actual eligible category scores and current-window
+figures appear beside the chart. Detailed ratings remain below. Header search opens
+the selected company's analysis; comparisons use the explicit Compare control.
+Economics uses a wide chart canvas with an expandable series picker and drawing
+tools. Strategy Lab places code and real results side by side, stacking on mobile.
+News remains available through the News drawer. Refresh, pause, imports, exports,
+historical lens and layout reset are in My workspace. Disclaimers stay at page top.
+Standalone HTML export resets the live layout wrappers before reinitialization.
+This is a local UI release across all three editions. No GitHub publication.
+Data-source, timing, licensing and eligibility limits in the guide still apply.
+
+ATLAS CARDS UI RELEASE — 29 NOVEMBER 2026
+Selected direction: option 09, Atlas Cards. Shared navy cards, softer spacing,
+concise page titles and consistent controls across all research pages. Positive
+emerald #00D26A and negative scarlet #FF3B30 remain unchanged.
+
+Desktop navigation is grouped in one sidebar. Smaller screens use an accessible
+page selector. Header search finds captured listings and opens stock analysis,
+with arrow-key / Enter selection, Escape dismissal and explicit empty results.
+Major index summaries appear above the market-cap map. Full historical index,
+exchange and sector charts remain below. The map retains sector zoom and filters.
+Personal-use / education / not-investment-advice notice remains at the top of each
+page; full disclosures expand on demand. Dated-data status stays visible, with
+details for source failures and freshness. Historical coverage is in Data & Sources.
+This is a local release; no GitHub push or public deployment was performed.
+Existing key-free source restrictions, eligible rating rules, storage and update
+schedules are unchanged. Browser-open collection only; no background closed-app feed.
+
+CURRENT BROWSER-ONLY CATEGORY RELEASE — 2026-11-28
+Verified direct company news, Mastodon.social samples, quarterly financial summaries
+and four Treasury mirrors now update and save in the browser. Precise gaps remain;
+see BROWSER-DATA-GUIDE.txt and BROWSER-DATA-QA.json. 626 full-suite checks plus two
+expanded focused checks passed. No native data collector or new hosting added.
+
+MERIDIAN — AUTOMATIC STOCK/ETF UPDATE RELEASE — NOVEMBER 28, 2026
+
+599 checks across 29 suites passed, including focused verification after the updater was expanded. Real Chrome desktop test: 205 successful automatic price checks, zero failures.
+
+Stock and ETF daily bars check on launch and every 15 seconds for active instruments. Full-universe sweeps and source checks use four-hour New York slots. Changes persist locally, eligible ratings recalculate and weighted baskets rebuild after sweeps. Failures, queues, source dates and storage limitations remain visible.
+
+Use Desktop/Meridian.exe or the updated icon. It serves only the included static app on 127.0.0.1:43753 and opens the browser. No data proxy, public host, key, account, Python, Node installation, OS scheduled task or external backend was introduced. Direct HTML opening remains the offline fallback because the verified price source rejects null origins.
+
+Full-dashboard automation is NOT claimed: official indexes, economics, fundamentals and news/social/analyst categories retain dated captures where verified browser adapters are unavailable. Stock daily bars do not guarantee real-time or 15-minute delay. The browser cannot collect while closed. No GitHub repository/site/publisher was recreated.
+
+See AUTOMATIC-UPDATES.txt and AUTO-UPDATE-QA.json. Personal portfolio and education only; not investment advice.

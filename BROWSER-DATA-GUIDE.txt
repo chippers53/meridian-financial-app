@@ -12,8 +12,10 @@ Economics has a single selector row, a wide chart, observation cards and context
 Strategy Lab has code beside a real hypothetical ten-year example, results and
 local saved/example projects. Buy-and-hold is labeled a price-only reference.
 The label-observer loop found in QA is fixed and has a regression check.
-Final interactive visual sign-off of this revision is pending Windows being
-unlocked; do not confuse the earlier release's visual checks below with this one.
+Final Chrome verification completed December 2, 2026 (New York). All 12 routes
+were exercised on desktop and at 390px mobile width with no page overflow.
+Company search, heatmap mode switching, chart inspection, economics and actual
+strategy results were checked. The 31-suite run passed all 659 checks.
 This supersedes earlier layout dimensions and chart-tab descriptions.
 
 ATLAS 09 STRUCTURAL REBUILD — 29 NOVEMBER 2026

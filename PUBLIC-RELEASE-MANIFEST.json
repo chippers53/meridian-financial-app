@@ -1,5 +1,5 @@
 {
-  "preparedAt": "2026-12-03T04:41:04.019Z",
+  "preparedAt": "2026-12-03T04:54:07.235Z",
   "files": [
     {
       "file": ".gitattributes",
@@ -23,8 +23,8 @@
     },
     {
       "file": "ATLAS09-COMPARISON.md",
-      "bytes": 2904,
-      "sha256": "da62cb932ecaefd76491ec2aabad8d5c3aa53ebc56d048e55762cf1ef490b79c"
+      "bytes": 3188,
+      "sha256": "2a7f8d3ffff3cef2b0d722c5508b46ac6ba65fe8af5ad7b49e53b2047a8afc7a"
     },
     {
       "file": "automatic-update-engine.js",
@@ -58,8 +58,8 @@
     },
     {
       "file": "baseline/BROWSER-DATA-QA.json.gz",
-      "bytes": 3911,
-      "sha256": "49becb6a90bfa70c56d299033f047ac37a74a48dc3a5d4c593fb77bcc42903a5"
+      "bytes": 3923,
+      "sha256": "93f3e8140e69d128804db467a37d0141307b1242a61cdf807305dcc93d91aac9"
     },
     {
       "file": "baseline/calendar-data.json.gz",
@@ -348,8 +348,8 @@
     },
     {
       "file": "BROWSER-DATA-GUIDE.txt",
-      "bytes": 13583,
-      "sha256": "52e57af3a9619309f569925b3d0fdebf109a9bc5e2a7850e046f6d63a9dc5d4f"
+      "bytes": 13729,
+      "sha256": "b1202c753bca3d4d3489dfdb879595df75f2503fca91069e414d95b97bd04e25"
     },
     {
       "file": "build-design-gallery.cjs",
@@ -522,6 +522,11 @@
       "sha256": "f5fac7eaa44a6c9962582dd268ebd72932fc55b0bb587497992013620f3b189e"
     },
     {
+      "file": "docs/ATLAS09-COMPARISON.md",
+      "bytes": 3188,
+      "sha256": "2a7f8d3ffff3cef2b0d722c5508b46ac6ba65fe8af5ad7b49e53b2047a8afc7a"
+    },
+    {
       "file": "docs/auto-source-probe.html",
       "bytes": 1213,
       "sha256": "bc81bcfda8d9362ce55af3436d89ff08a037f476756bb3bc466ea7c9b4780910"
@@ -543,13 +548,13 @@
     },
     {
       "file": "docs/BROWSER-DATA-GUIDE.txt",
-      "bytes": 13583,
-      "sha256": "52e57af3a9619309f569925b3d0fdebf109a9bc5e2a7850e046f6d63a9dc5d4f"
+      "bytes": 13729,
+      "sha256": "b1202c753bca3d4d3489dfdb879595df75f2503fca91069e414d95b97bd04e25"
     },
     {
       "file": "docs/BROWSER-DATA-QA.json",
-      "bytes": 10196,
-      "sha256": "c930377fa861847a71161fa80b156c563c57e83b185d83cec9ed67da5528b0ec"
+      "bytes": 10244,
+      "sha256": "1482cfca48b8e8c28cfa84843c01ab82a5c9aa8eaaf365e4649da81d0233a374"
     },
     {
       "file": "docs/calendar-data.json",
@@ -29768,8 +29773,8 @@
     },
     {
       "file": "docs/README.txt",
-      "bytes": 13528,
-      "sha256": "fe26bfb21f9d64b9f72ca6f481c2f18cc6d1e74e98fb57cc62e2881688cffded"
+      "bytes": 13674,
+      "sha256": "5e91ced9bea093e3e4fbb88fe43435b6d0fb4d163069c6ecbcf047f3e0311678"
     },
     {
       "file": "docs/release-audit.json",
@@ -29780,6 +29785,11 @@
       "file": "docs/RELEASE-QA.json",
       "bytes": 7601,
       "sha256": "75b1a3af279f0dc9a2331b5898e9c160c0573c425c6374b369439f00a691b6a5"
+    },
+    {
+      "file": "docs/RELEASE-STATUS.txt",
+      "bytes": 7341,
+      "sha256": "f7a9070e79f83117ab94b1dbe1d138731360d6d75a84cbb7078f73bf123e1ee6"
     },
     {
       "file": "docs/remaining-source-probe.html",
@@ -30217,6 +30227,11 @@
       "sha256": "f877535b8bddc3bd81767d020287fbc006b051d498020c09d16f01551af8ab08"
     },
     {
+      "file": "project/Meridian-Project-Guide.pdf",
+      "bytes": 619918,
+      "sha256": "970c042a50c6c2bdadbaa3d3d34677e8025e1745b01afd83fb3775f6b1a3291f"
+    },
+    {
       "file": "pulse-engine.js",
       "bytes": 8315,
       "sha256": "6a3a7d34a42216dd0248cab960a5ceb5b9d01f04ac5206b47aee908fe4db92b5"
@@ -30273,8 +30288,8 @@
     },
     {
       "file": "README.txt",
-      "bytes": 13528,
-      "sha256": "fe26bfb21f9d64b9f72ca6f481c2f18cc6d1e74e98fb57cc62e2881688cffded"
+      "bytes": 13674,
+      "sha256": "5e91ced9bea093e3e4fbb88fe43435b6d0fb4d163069c6ecbcf047f3e0311678"
     },
     {
       "file": "refresh-calendar.mjs",
@@ -30318,8 +30333,8 @@
     },
     {
       "file": "RELEASE-STATUS.txt",
-      "bytes": 7195,
-      "sha256": "03e8c98080a1c7f041dc29b8b788932a2ff1a6b9c536abbb5a884d2caca90d54"
+      "bytes": 7341,
+      "sha256": "f7a9070e79f83117ab94b1dbe1d138731360d6d75a84cbb7078f73bf123e1ee6"
     },
     {
       "file": "release-tests.mjs",
