@@ -1,6 +1,6 @@
 # Meridian · Financial Research
 
-[Open the live dashboard](https://chippers53.github.io/meridian-financial-app/) · [Download the portable app](https://github.com/chippers53/meridian-financial-app/releases/download/v1.0.0-atlas/Meridian-Standalone.zip) · [Project guide](project/Meridian-Project-Guide.pdf)
+[Open the live dashboard](https://chippers53.github.io/meridian-financial-app/) · [Download the portable app](https://github.com/chippers53/meridian-financial-app/releases/download/v1.0.1-prices/Meridian-Standalone-Price-Fix.zip) · [Project guide](project/Meridian-Project-Guide.pdf)
 
 A personal portfolio and educational application built with HTML, CSS and JavaScript. The app runs in the browser without visitor API keys, a Python runtime, paid hosting or an application backend. GitHub Pages serves static files only. Data collection and local persistence run in the browser while it is open.
 
@@ -27,6 +27,10 @@ For a reproducible development copy, install Node 22+, run node tools/restore-ba
 
 The reviewed baseline contains public source observations only. Personal imports, browser databases, stored credentials, private backups and machine-specific working folders are excluded. No scheduled cloud collector is enabled. Font licensing and provider/source disclosures are retained.
 
-## Final public-origin check
+## Verified browser stock updates · December 3, 2026
 
-The deployed Pages app loaded in Chrome without script errors. Source receipts showed successful index, market-cap and analyst observations. Direct stock-price requests returned `Failed to fetch` during the final check; the app retained its dated real baseline, displayed failures and scheduled backoff. This release does not guarantee an available live price feed. The Windows standalone launcher opened its local dashboard successfully. All six compared edition pairs matched.
+The deployed app now fetches daily OHLCV directly from TradingView’s public scanner using CORS and no credentials, key, proxy or application backend. The GitHub Pages app extended real histories for all six starter instruments, repeated automatic checks, and restored saved history after reload. An observed run reached 159 successful checks and 91 extended histories with no failed checks. The desktop edition was also verified.
+
+Active instruments check every 15 seconds while open; broader captured-universe checks use paced four-hour New York queues. The source reports a 15-minute-delayed feed; exact trade time and maximum latency are unavailable. Recent daily bars extend history only after continuity and missing-session checks. A quote can update while older chart history remains held and explicitly dated. This is not an unlimited historical backfill API. See [price-update methodology](PRICE-UPDATES.md) and [live verification](docs/PRICE-UPDATE-QA.json).
+
+The 675-check full suite and seven additional focused checks passed. Final price, release and navigation checks were repeated after the last changes. All six compared local edition pairs match. The earlier public-price failure is resolved by the replacement transport.

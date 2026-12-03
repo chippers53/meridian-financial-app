@@ -1,5 +1,5 @@
 {
-  "preparedAt": "2026-12-03T05:03:08.201Z",
+  "preparedAt": "2026-12-03T05:41:08.253Z",
   "files": [
     {
       "file": ".gitattributes",
@@ -13,8 +13,8 @@
     },
     {
       "file": "assemble.mjs",
-      "bytes": 9806,
-      "sha256": "d3d4be8fbc85c2667ad96a239ad3c2e596a89ff06ed07195dffe759a5b23a440"
+      "bytes": 9960,
+      "sha256": "bb1da52bf373db1207e50a8854bfd377b1c81557a401d83d139d85cb7bfecb2c"
     },
     {
       "file": "atlas-style.mjs",
@@ -28,18 +28,18 @@
     },
     {
       "file": "automatic-update-engine.js",
-      "bytes": 7012,
-      "sha256": "78d8781df2b70378c164c875187b30070ef1e310a4db8c8aff61e4caac78a844"
+      "bytes": 7568,
+      "sha256": "9f4f7bc550167049872ec8ea5c85ec8f52691f17421059c6bcbd6c8c04e7b5e7"
     },
     {
       "file": "automatic-update-tests.cjs",
-      "bytes": 8981,
-      "sha256": "e981909dbc2df66248687f887a597b6470775beddf35854963f81ea8721d9305"
+      "bytes": 9013,
+      "sha256": "b1535d03b96106933b67d98651b211626660c789e14ea49c309aa0c7ff189069"
     },
     {
       "file": "AUTOMATIC-UPDATES.txt",
-      "bytes": 7339,
-      "sha256": "22655e06cffe8a6d1b337a0a829eaf569873d55b2181b4029fa6004bd57fcd16"
+      "bytes": 7865,
+      "sha256": "57d8a48bcc0f78c9ed35a8098562e93c462648d5d4d086bbba36b4159110bfde"
     },
     {
       "file": "backfill-sentiment.mjs",
@@ -252,6 +252,11 @@
       "sha256": "f2bb9f5d56b227dc435a945ec93faef8cb6b9cb879fd47bf39f1b6a7c5f6b7e4"
     },
     {
+      "file": "baseline/PRICE-UPDATE-QA.json.gz",
+      "bytes": 1079,
+      "sha256": "319b980168df9649109d2b03722636d0ddf311486172510ee5d1c47c45e81cc6"
+    },
+    {
       "file": "baseline/rating-validation.json.gz",
       "bytes": 51697,
       "sha256": "acb4aaf8d0c123c5a87ae278837a170db576fe5a0731095c9e453fb944a700d8"
@@ -348,8 +353,18 @@
     },
     {
       "file": "BROWSER-DATA-GUIDE.txt",
-      "bytes": 13729,
-      "sha256": "b1202c753bca3d4d3489dfdb879595df75f2503fca91069e414d95b97bd04e25"
+      "bytes": 14255,
+      "sha256": "ebbef77fc8e508826a3d3a1e873fa2bc8ea04e7cdafb164b12207e0405948d4f"
+    },
+    {
+      "file": "browser-price-engine.js",
+      "bytes": 9536,
+      "sha256": "dee78d2d930b8b8409009d05377fcbf5e7719d888442d8142432a546458cce44"
+    },
+    {
+      "file": "browser-price-tests.cjs",
+      "bytes": 8160,
+      "sha256": "1c19c867a24ffa63db5efbd3a35eedc1602b694589a0aa86540ca11d292a19be"
     },
     {
       "file": "build-design-gallery.cjs",
@@ -543,13 +558,13 @@
     },
     {
       "file": "docs/AUTOMATIC-UPDATES.txt",
-      "bytes": 7339,
-      "sha256": "22655e06cffe8a6d1b337a0a829eaf569873d55b2181b4029fa6004bd57fcd16"
+      "bytes": 7865,
+      "sha256": "57d8a48bcc0f78c9ed35a8098562e93c462648d5d4d086bbba36b4159110bfde"
     },
     {
       "file": "docs/BROWSER-DATA-GUIDE.txt",
-      "bytes": 13729,
-      "sha256": "b1202c753bca3d4d3489dfdb879595df75f2503fca91069e414d95b97bd04e25"
+      "bytes": 14255,
+      "sha256": "ebbef77fc8e508826a3d3a1e873fa2bc8ea04e7cdafb164b12207e0405948d4f"
     },
     {
       "file": "docs/BROWSER-DATA-QA.json",
@@ -29639,7 +29654,7 @@
     {
       "file": "docs/HOSTING-SIZE.json",
       "bytes": 226,
-      "sha256": "02ba99382d857514abcf18715a63bf42ffab5207614129a85dfbbede3c47664f"
+      "sha256": "bc81878e0e5e589093fbd18cc69a88ea37f14889cb688710896e97c468936fcf"
     },
     {
       "file": "docs/ideas.html",
@@ -29658,8 +29673,8 @@
     },
     {
       "file": "docs/index.html",
-      "bytes": 35279145,
-      "sha256": "cb1d2d648e6c04b81d2047ace810ab204b16bbc930e0e1a775343c6091891e3b"
+      "bytes": 35291734,
+      "sha256": "1223fefdbff0c209413b3fe55031fd19a29f79eecf8e72e136895ca13ebced62"
     },
     {
       "file": "docs/LEARNING-GUIDE.txt",
@@ -29764,7 +29779,22 @@
     {
       "file": "docs/PERFORMANCE-REPORT.json",
       "bytes": 492,
-      "sha256": "a9d1fc398fc16732b4cf7129cf17a823f55aa10b7661f68d1253f77e81085d90"
+      "sha256": "f25854b72bf0ed48455570155ec786572fc1ad15077aa4fba0f3f14ae750fbad"
+    },
+    {
+      "file": "docs/price-connection-check.html",
+      "bytes": 2954,
+      "sha256": "44787ce18ad693b8ecc507eb6255e0eea9ba4baf9f5deeae5c0db6747179ab54"
+    },
+    {
+      "file": "docs/PRICE-UPDATE-QA.json",
+      "bytes": 2177,
+      "sha256": "ee7b85414f4f58ff250d84ead80e9be8a1745944d137964b36665f2fb6381fed"
+    },
+    {
+      "file": "docs/PRICE-UPDATES.md",
+      "bytes": 2920,
+      "sha256": "de80b89f09ba60537658c0aa578c92fbd923a30ad8b5ad9de962447bf54f2547"
     },
     {
       "file": "docs/rating-validation.json",
@@ -29773,8 +29803,8 @@
     },
     {
       "file": "docs/README.txt",
-      "bytes": 13674,
-      "sha256": "5e91ced9bea093e3e4fbb88fe43435b6d0fb4d163069c6ecbcf047f3e0311678"
+      "bytes": 14200,
+      "sha256": "183b745f44873856cc72e5584203943fa53a6ac83a793cf7ee7576897160be88"
     },
     {
       "file": "docs/release-audit.json",
@@ -29823,8 +29853,8 @@
     },
     {
       "file": "docs/service-worker.js",
-      "bytes": 1976,
-      "sha256": "d8c9c43f9838101f05ef9e66529c6c1e3839a27351e8884dbc5673f2cdd0019c"
+      "bytes": 1973,
+      "sha256": "0e55bbb39f93b965148519a903a3590ca9b73fd49a44913f938100ef1e667617"
     },
     {
       "file": "docs/source-probes.json",
@@ -30057,6 +30087,16 @@
       "sha256": "7bacb5aca1a805f196c0c2ed087595e7d93b367299891013c066773b76b66083"
     },
     {
+      "file": "fixtures/browser-price-scanner.json",
+      "bytes": 706215,
+      "sha256": "2586d67ac3518d7ca87705b6779820942bc3f5732136b3eaeddff6c64b7fa5ce"
+    },
+    {
+      "file": "fixtures/nasdaq-slqt-sample.json",
+      "bytes": 805,
+      "sha256": "9fdcaadf977638ab4c7da39777bdc3e193f2db5a7b946730d9517083b2a44cf8"
+    },
+    {
       "file": "FREE-HOSTING.txt",
       "bytes": 5254,
       "sha256": "b07c63cba5a7845069fa449edc52431852fb484f53022ce329d3564b7606074d"
@@ -30217,6 +30257,21 @@
       "sha256": "56f5901886ad21eb43060d776adb7b39de4f5d4c00d70ba29187424d2806e001"
     },
     {
+      "file": "price-rating-tests.cjs",
+      "bytes": 1648,
+      "sha256": "739dfe0c1f653d8010c9d97a546c343ca6370fe15c34f18fb6dd4bad379f5d28"
+    },
+    {
+      "file": "price-render-tests.cjs",
+      "bytes": 1743,
+      "sha256": "3154c7c8028c7858a7f4c728a543d72100b5c0dfb41171e95e3c6a3464e9b421"
+    },
+    {
+      "file": "PRICE-UPDATES.md",
+      "bytes": 2920,
+      "sha256": "de80b89f09ba60537658c0aa578c92fbd923a30ad8b5ad9de962447bf54f2547"
+    },
+    {
       "file": "probe-public-sources.mjs",
       "bytes": 1855,
       "sha256": "3cf5c2c43fb7f0067fb52a7b74e889bd9c1a834924314f755890c11b1647768e"
@@ -30283,13 +30338,13 @@
     },
     {
       "file": "README.md",
-      "bytes": 3534,
-      "sha256": "6be34d039a0dc78d7a6007a3bd109025153acd6d57bd192fbf40f10a1de13dbb"
+      "bytes": 4331,
+      "sha256": "2d1936e56c9fbc330e5d7bf511ad2e16a91f3c33d0b44b799bd5617b2daf1339"
     },
     {
       "file": "README.txt",
-      "bytes": 13674,
-      "sha256": "5e91ced9bea093e3e4fbb88fe43435b6d0fb4d163069c6ecbcf047f3e0311678"
+      "bytes": 14200,
+      "sha256": "183b745f44873856cc72e5584203943fa53a6ac83a793cf7ee7576897160be88"
     },
     {
       "file": "refresh-calendar.mjs",
@@ -30333,8 +30388,8 @@
     },
     {
       "file": "RELEASE-STATUS.txt",
-      "bytes": 7341,
-      "sha256": "f7a9070e79f83117ab94b1dbe1d138731360d6d75a84cbb7078f73bf123e1ee6"
+      "bytes": 7867,
+      "sha256": "38c71b04e3a04a74dd1871f3eb1944e9ae9c89e3919f90be5f3e55d12d5e0df9"
     },
     {
       "file": "release-tests.mjs",
@@ -30418,8 +30473,8 @@
     },
     {
       "file": "service-worker.js",
-      "bytes": 1976,
-      "sha256": "d8c9c43f9838101f05ef9e66529c6c1e3839a27351e8884dbc5673f2cdd0019c"
+      "bytes": 1973,
+      "sha256": "0e55bbb39f93b965148519a903a3590ca9b73fd49a44913f938100ef1e667617"
     },
     {
       "file": "shared-history-tests.cjs",
@@ -30458,8 +30513,8 @@
     },
     {
       "file": "source/atlas-layout.js",
-      "bytes": 31816,
-      "sha256": "4dc74124c8d8ef8a4d9fd97dc3e99e5e178d97377f6a2454e43548c84fa1e669"
+      "bytes": 32373,
+      "sha256": "5a0ba1cba55945cad5a49d0ea1d93e86b05ed90922fc5fc818a202a613c87812"
     },
     {
       "file": "source/atlas-match.css",
@@ -30473,8 +30528,8 @@
     },
     {
       "file": "source/automatic-updates.js",
-      "bytes": 15937,
-      "sha256": "f6e2848e91eba1b1de15231fae6588b16ab323c12f30d0f19399a1b90404d35e"
+      "bytes": 17733,
+      "sha256": "77b94941c502e211164e216b4f3dd681f4ef88c5888ee970c433c19a6c4fda0d"
     },
     {
       "file": "source/browser-category-updates.js",
@@ -30553,8 +30608,8 @@
     },
     {
       "file": "source/history-storage.js",
-      "bytes": 21011,
-      "sha256": "7a7afa6ddb3fcb13e98b24a4e92e0c507154c3d96e5f1d3d3e44207ea64b8f52"
+      "bytes": 21043,
+      "sha256": "d7c00a34509c41d966961194dd03e6d22fa53b9dd91deeda48c81dfd14120e2a"
     },
     {
       "file": "source/index.template.html",
@@ -30648,8 +30703,8 @@
     },
     {
       "file": "source/research-extension.js",
-      "bytes": 11888,
-      "sha256": "024ee7e47d6cb95e8ffe54bd10027f79ddbe612f507690235ec95e2f5a1660ac"
+      "bytes": 11957,
+      "sha256": "3ebc5a46151cf5e7db035a5f0cae5ba24f4c75a600ab4965be8e8507aab55708"
     },
     {
       "file": "source/research-pro-ui.js",

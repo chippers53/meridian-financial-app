@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-03T05:33:31.003Z",
+  "fullSuite": {
+    "suites": 32,
+    "checks": 675,
+    "failed": 0
+  },
+  "focusedFinal": {
+    "suites": 2,
+    "checks": 7,
+    "failed": 0
+  },
+  "totalChecks": 682,
+  "liveOrigin": "https://chippers53.github.io",
+  "source": "https://scanner.tradingview.com/america/scan",
+  "credentials": "omit",
+  "proxy": false,
+  "keys": false,
+  "observed": {
+    "initial": "11 successful checks · 11 histories extended/revised · 0 failed checks",
+    "later": "159 successful checks · 91 histories extended/revised · 0 failed checks",
+    "firstSourceReceipt": "2026-12-03 00:27 America/New_York",
+    "laterSourceReceipt": "2026-12-03 00:31 America/New_York",
+    "sourceSession": "2026-12-02",
+    "delaySeconds": 900,
+    "starterSymbols": [
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "AMZN",
+      "GOOGL",
+      "SPY"
+    ]
+  },
+  "persistence": "Reloaded the actual GitHub Pages app. December 2 histories restored; 8 successful subsequent checks made zero new extensions. Saved four-hour receipts skipped already checked background symbols.",
+  "handshakeSubmitted": false,
+  "completedAt": "2026-12-03T05:41:05.166Z",
+  "finalRepeat": "All six starter-source rows checked again at December 3, 2026, 12:39 AM America/New_York; no manual Check button or refresh was used for those repeat checks.",
+  "finalRating": {
+    "symbol": "AAPL",
+    "price": 350.95,
+    "sourceSession": "2026-12-02",
+    "overall": 57.4,
+    "label": "Mixed",
+    "chartEnd": "2026-12-02"
+  },
+  "desktop": {
+    "successfulChecks": 25,
+    "extendedHistories": 21,
+    "failedChecks": 0
+  },
+  "editionPairs": 6,
+  "allEditionPairsMatch": true,
+  "release": "https://github.com/chippers53/meridian-financial-app/releases/tag/v1.0.1-prices",
+  "portableSHA256": "abf151fa68a4856d62e64849f97adf18da15e272491076f5e5db4fa7f3258ff1",
+  "limits": "Provider reports a 15-minute-delayed feed, not a guaranteed maximum latency or exact last-trade timestamp. Only three recent daily sessions are available from this adapter; incompatible or gapped historical joins are held and disclosed while valid latest quotes still update. Browser must remain open."
+}
