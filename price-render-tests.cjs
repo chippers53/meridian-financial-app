@@ -1,0 +1,8 @@
+const fs=require('fs'),vm=require('vm'),assert=require('node:assert/strict');const source=fs.readFileSync(__dirname+'/source/automatic-updates.js','utf8'),fn=source.match(/function queueRender\([\s\S]+?\nfunction saveReceipts/)[0].replace(/\nfunction saveReceipts$/,'');
+let pending,full=0,map=0,status=0;const scope={renderTimer:null,renderAnalysis:false,state:{imported:false,calcCache:{clear(){}},marketRenderKey:'old'},constituentRenderKey:'old',discoveryRevision:0,route:'sources',setTimeout:f=>{pending=f;return 1},render:()=>full++,renderMarket:()=>map++,display:()=>status++};vm.createContext(scope);vm.runInContext(fn,scope);
+scope.queueRender({analysis:false});pending();assert.equal(full,0);assert.equal(map,0);assert.equal(status,1);console.log('PASS Background price changes update status without rebuilding hidden dashboard charts');
+scope.route='analysis';scope.queueRender({analysis:false});pending();assert.equal(full,0);scope.queueRender({analysis:true});pending();assert.equal(full,1);console.log('PASS The analysis page redraws only for affected selected stock or benchmark data');
+scope.queueRender({analysis:false});scope.queueRender({analysis:true});pending();assert.equal(full,2);console.log('PASS Coalesced background and selected updates retain the selected redraw request');
+scope.route='overview';scope.queueRender({analysis:false});pending();assert.equal(map,1);assert.equal(full,2);console.log('PASS Overview updates its market map without rebuilding all analytics');
+scope.state.imported=true;scope.queueRender({analysis:true});pending();assert.equal(full,2);assert.equal(map,1);console.log('PASS Custom imported workspaces remain independent of automatic redraws');
+console.log('5 price-render checks passed');
