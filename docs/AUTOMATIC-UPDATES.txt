@@ -1,3 +1,11 @@
+CURRENT DIRECT STOCK-PRICE UPDATE — DECEMBER 3, 2026
+The browser-only updater now uses TradingView’s CORS-enabled daily scanner.
+Active stocks check every 15 seconds; the universe checks in four-hour NY slots.
+Source session dates, reported delay, download times and continuity holds are
+explicit. Earlier history is retained; missing sessions are never invented.
+See PRICE-UPDATES.md and PRICE-UPDATE-QA.json for the current implementation.
+This supersedes earlier Stock Analysis transport and price-feed-failure notes.
+
 MIDNIGHT OBSERVATORY RELEASE — 28 NOVEMBER 2026
 The entire app now uses Midnight Observatory, including embedded research pages.
 Bright emerald #00D26A and scarlet #FF3B30 retain their positive/negative meaning.

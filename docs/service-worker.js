@@ -1,5 +1,5 @@
 /* Public static shells only. Data checks always reach the network or report failure. */
-const VERSION='meridian-research-labs-v15-atlas-comparison',SHELL=['./','./index.html','./economic-lab.html','./experimental.html','./ideas.html','./test-bench.html','./meridian-icon-192.png','./meridian-icon-512.png','./manifest.webmanifest'];
+const VERSION='meridian-research-labs-v16-direct-prices',SHELL=['./','./index.html','./economic-lab.html','./experimental.html','./ideas.html','./test-bench.html','./meridian-icon-192.png','./meridian-icon-512.png','./manifest.webmanifest'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(VERSION).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>(k.startsWith('meridian-shell-')||k.startsWith('meridian-research-labs-'))&&k!==VERSION).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',event=>{

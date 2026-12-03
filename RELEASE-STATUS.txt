@@ -1,3 +1,11 @@
+CURRENT DIRECT STOCK-PRICE UPDATE — DECEMBER 3, 2026
+The browser-only updater now uses TradingView’s CORS-enabled daily scanner.
+Active stocks check every 15 seconds; the universe checks in four-hour NY slots.
+Source session dates, reported delay, download times and continuity holds are
+explicit. Earlier history is retained; missing sessions are never invented.
+See PRICE-UPDATES.md and PRICE-UPDATE-QA.json for the current implementation.
+This supersedes earlier Stock Analysis transport and price-feed-failure notes.
+
 ATLAS 09 MATCHED-CANVAS REVISION — 29 NOVEMBER 2026
 The reference and live app were compared at the same 1504 × 904 desktop canvas.
 This revision replaces the prior small type and light blue card treatment with
