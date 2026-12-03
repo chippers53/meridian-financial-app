@@ -1,0 +1,2 @@
+v = stock("CURRENT", "volume")
+plot(v / sma(v, input("Volume lookback", 20)), "Relative volume", "#246cdb")

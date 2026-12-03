@@ -1,0 +1,4 @@
+c = stock("CURRENT", "close")
+n = input("Lookback", 20)
+plot(c, "Close", "#246cdb")
+plot(sma(c, n), "Trailing mean", "#00D26A")

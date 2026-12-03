@@ -1,0 +1,5 @@
+h = stock("CURRENT", "high")
+l = stock("CURRENT", "low")
+n = input("Channel bars", 20)
+plot(highest(h, n), "Trailing high", "#00D26A")
+plot(lowest(l, n), "Trailing low", "#FF3B30")

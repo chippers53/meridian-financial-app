@@ -1,0 +1,1 @@
+{"private":true,"description":"Development-only test dependencies; the delivered dashboard has no runtime packages.","scripts":{"test:storage":"node history-storage-tests.mjs"},"devDependencies":{"fake-indexeddb":"6.2.8"}}

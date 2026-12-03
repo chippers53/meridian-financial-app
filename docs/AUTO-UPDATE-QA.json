@@ -1,0 +1,78 @@
+{
+  "version": "2026.11.28-browser-categories-v1",
+  "preparedAt": "2026-11-28T17:52:17.544Z",
+  "capabilities": {
+    "directStockETF": true,
+    "dailyNotVerifiedRealtime": true,
+    "activePollSeconds": 15,
+    "fullUniverse": "Paced queue on launch and four-hour New York slots",
+    "concurrency": 2,
+    "closedAppCollection": false,
+    "keyRequired": false,
+    "proxy": false,
+    "standaloneFilePriceCORS": false,
+    "desktopNativeStaticOrigin": true,
+    "otherCategoriesAutomatic": "Partial verified coverage; see BROWSER-DATA-GUIDE.txt",
+    "browserCategoryEngine": true
+  },
+  "browser": {
+    "normalHTTP": {
+      "stockanalysis": "HTTP 200; CORS-readable real AAPL daily OHLCV",
+      "githubCapMirror": "HTTP 200; CORS-readable",
+      "yahoo": "Failed to fetch",
+      "nasdaq": "Failed to fetch",
+      "fred": "Failed to fetch",
+      "stocktwits": "Failed to fetch",
+      "reddit": "Failed to fetch",
+      "companyRSS": "Failed to fetch"
+    },
+    "opaqueNullOrigin": {
+      "stockanalysis": "Failed to fetch",
+      "githubCapMirror": "HTTP 200; CORS-readable"
+    },
+    "desktop": {
+      "url": "http://127.0.0.1:43753/",
+      "successfulChecks": 205,
+      "failures": 0,
+      "lastSourceBar": "2026-11-27",
+      "pauseControl": "Resume auto after pausing",
+      "collectionWasAutomatic": true
+    },
+    "categorySources": {
+      "companyNews": 200,
+      "quarterlyFinancials": 200,
+      "mastodonSocial": 200,
+      "DBnomicsFEDH15": 200
+    }
+  },
+  "native": {
+    "bind": "127.0.0.1:43753",
+    "infoGET": 200,
+    "appHEAD": 200,
+    "postApp": 405,
+    "arbitraryPath": 404,
+    "encodedTraversal": 404,
+    "shutdownGET": 404,
+    "providerProxy": false,
+    "installedRuntimeRequired": false,
+    "framework": "Included Windows .NET Framework",
+    "trayOpenAndExit": "Implemented; headless serving and browser requests tested"
+  },
+  "tests": {
+    "automaticUpdateChecks": 21,
+    "historyStorageChecks": 33,
+    "fullSuite": "626 checks passed across 30 suites; expanded 27-check company-category suite passed afterward (628 effective checks).",
+    "newCategoryChecks": 27,
+    "fullSuiteChecks": 626,
+    "fullSuiteCount": 30,
+    "expandedFocusedVerifiedTotal": 628
+  },
+  "remaining": [
+    "Official index/exchange levels have no verified automatic browser adapter",
+    "Quarterly summaries do not refresh annual SEC facts, balance sheets or historical valuation ratios",
+    "Only four mapped Treasury series are automatically extended; mirror may lag",
+    "Analyst targets and Reddit/Stocktwits/X/Facebook/Instagram/TikTok retain dated or unavailable status",
+    "Browser storage is not an installation-directory write; category JSON export is archival only",
+    "Source publication delay and future availability are not guaranteed"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "preparedAt": "2026-11-17T03:06:32.384Z",
+  "nyseStocks": 2173,
+  "loaded": 2173,
+  "finiteRatings": 2167,
+  "sourceExceptions": [],
+  "insufficientRatingInputs": [
+    {
+      "symbol": "BKH",
+      "name": "Black Hills Corporation Common Stock",
+      "history": true,
+      "observations": 160,
+      "first": "1984-12-01",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/BKH?range=max&interval=1d&events=splits",
+      "fetchedAt": "2026-11-17T02:32:44.833Z",
+      "rating": null,
+      "categories": 0,
+      "reason": "Too little usable data for this category: latest inputs, comparison history or indicator warm-up are insufficient. | Too little usable data for this category: latest inputs, comparison history or indicator warm-up are insufficient. | At least 10 earlier valid observations in this timeframe are required. | At least 10 earlier valid observations in this timeframe are required. | At least 10 earlier valid observations in this timeframe are required. | Annual financial statements are not published for this company in this snapshot. | No sufficient dated company-specific news or labeled social sample. Market-wide sentiment is not substituted. | No usable analyst target/recommendation consensus for this security."
+    },
+    {
+      "symbol": "HYAC",
+      "name": "Haymaker Acquisition Corp V Class A Ordinary Shares",
+      "history": true,
+      "observations": 5,
+      "first": "2026-11-09",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HYAC?range=10y&interval=1d&events=splits",
+      "fetchedAt": "2026-11-17T02:24:50.547Z",
+      "rating": null,
+      "categories": 0,
+      "reason": "Too little usable data for this category: latest inputs, comparison history or indicator warm-up are insufficient. | Latest input unavailable, invalid denominator or insufficient warm-up. | Latest input unavailable, invalid denominator or insufficient warm-up. | Latest input unavailable, invalid denominator or insufficient warm-up. | Too little usable data for this category: latest inputs, comparison history or indicator warm-up are insufficient. | Annual financial statements are not published for this company in this snapshot. | No sufficient dated company-specific news or labeled social sample. Market-wide sentiment is not substituted. | No usable analyst target/recommendation consensus for this security."
+    },
+    {
+      "symbol": "KTF",
+      "name": "DWS Municipal Income Trust",
+      "history": true,
+      "observations": 114,
+      "first": "1994-12-01",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/KTF?range=max&interval=1d&events=splits",
+      "fetchedAt": "2026-11-17T02:32:45.909Z",
+      "rating": null,
+      "categories": 0,
+      "reason": "Too little usable data for this category: latest inputs, comparison history or indicator warm-up are insufficient. | Too little usable data for this category: latest inputs, comparison history or indicator warm-up are insufficient. | At least 10 earlier valid observations in this timeframe are required. | At least 10 earlier valid observations in this timeframe are required. | At least 10 earlier valid observations in this timeframe are required. | Annual financial statements are not published for this company in this snapshot. | No sufficient dated company-specific news or labeled social sample. Market-wide sentiment is not substituted. | No usable analyst target/recommendation consensus for this security."
+    },
+    {
+      "symbol": "MSGR",
+      "name": "MSG Rangers Corp. Class A Common Stock",
+      "history": true,
+      "observations": 18,
+      "first": "2026-10-21",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MSGR?range=10y&interval=1d&events=splits",
+      "fetchedAt": "2026-11-17T02:26:30.954Z",
+      "rating": null,
+      "categories": 0,
+      "reason": "Latest input unavailable, invalid denominator or insufficient warm-up. | Latest input unavailable, invalid denominator or insufficient warm-up. | Latest input unavailable, invalid denominator or insufficient warm-up. | Latest input unavailable, invalid denominator or insufficient warm-up. | Latest input unavailable, invalid denominator or insufficient warm-up. | Annual financial statements are not published for this company in this snapshot. | No sufficient dated company-specific news or labeled social sample. Market-wide sentiment is not substituted. | No usable analyst target/recommendation consensus for this security."
+    },
+    {
+      "symbol": "OPAY",
+      "name": "OPay Limited American Depositary Shares, each representing ten Ordinary Shares",
+      "history": true,
+      "observations": 12,
+      "first": "2026-10-30",
+      "last": "2026-11-16",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/OPAY?range=max&interval=1d&events=splits",
+      "fetchedAt": "2026-11-17T02:32:47.005Z",
+      "rating": null,
+      "categories": 0,
+      "reason": "Too little usable data for this category: latest inputs, comparison history or indicator warm-up are insufficient. | Latest input unavailable, invalid denominator or insufficient warm-up. | Latest input unavailable, invalid denominator or insufficient warm-up. | Latest input unavailable, invalid denominator or insufficient warm-up. | Latest input unavailable, invalid denominator or insufficient warm-up. | Annual financial statements are not published for this company in this snapshot. | No sufficient dated company-specific news or labeled social sample. Market-wide sentiment is not substituted. | No usable analyst target/recommendation consensus for this security."
+    },
+    {
+      "symbol": "VVVV",
+      "name": "vVARDIS Holding AG Class A Ordinary Shares",
+      "history": true,
+      "observations": 2,
+      "first": "2026-11-13",
+      "last": "2026-11-16",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/VVVV?range=10y&interval=1d&events=splits",
+      "fetchedAt": "2026-11-17T02:30:54.404Z",
+      "rating": null,
+      "categories": 0,
+      "reason": "Too little usable data for this category: latest inputs, comparison history or indicator warm-up are insufficient. | Latest input unavailable, invalid denominator or insufficient warm-up. | Latest input unavailable, invalid denominator or insufficient warm-up. | Latest input unavailable, invalid denominator or insufficient warm-up. | Too little usable data for this category: latest inputs, comparison history or indicator warm-up are insufficient. | Annual financial statements are not published for this company in this snapshot. | No sufficient dated company-specific news or labeled social sample. Market-wide sentiment is not substituted. | No usable analyst target/recommendation consensus for this security."
+    }
+  ],
+  "totalHistories": 5673,
+  "capturedCollectionCandidates": 2208,
+  "excludedNonStocks": 35,
+  "historyUpdateFrequency": "daily",
+  "realTime": false
+}

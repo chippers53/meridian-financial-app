@@ -1,0 +1,40 @@
+{
+  "testedAt": "2026-11-17T02:21:31Z",
+  "environment": "Chrome from http://127.0.0.1:8787/; mode cors; credentials omit; no proxy or API key",
+  "verifiedRealTimeFeed": false,
+  "results": [
+    {
+      "source": "Yahoo 1-minute chart",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=1d&interval=1m",
+      "readable": false,
+      "error": "TypeError: Failed to fetch"
+    },
+    {
+      "source": "Nasdaq public market screener",
+      "url": "https://api.nasdaq.com/api/screener/stocks?tableonly=true&limit=5&download=true",
+      "readable": false,
+      "error": "TypeError: Failed to fetch"
+    },
+    {
+      "source": "Stooq daily CSV",
+      "url": "https://stooq.com/q/d/l/?s=aapl.us&i=d",
+      "readable": false,
+      "error": "TypeError: Failed to fetch"
+    }
+  ],
+  "conclusion": "No direct real-time connection was verified in this browser. The app uses dated static publisher snapshots and local persistent storage. A 15-second check is not a guarantee of fresh prices.",
+  "additionalRoutes": [
+    {
+      "source": "Nasdaq direct historical route",
+      "readable": false,
+      "error": "TypeError: Failed to fetch",
+      "testedAt": "2026-11-17T03:02:56.858Z"
+    },
+    {
+      "source": "Nasdaq direct quote route",
+      "readable": false,
+      "error": "TypeError: Failed to fetch",
+      "testedAt": "2026-11-17T03:02:56.800Z"
+    }
+  ]
+}

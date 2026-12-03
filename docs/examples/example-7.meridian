@@ -1,0 +1,2 @@
+c = stock("CURRENT", "close")
+plot(zscore(c, input("Z window", 20)), "Rolling z-score", "#a55adb")

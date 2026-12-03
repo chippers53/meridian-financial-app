@@ -1,0 +1,17 @@
+MERIDIAN — INTEGRATED LEARNING WORKSPACE
+
+All research pages now stay inside the main navigation: Overview, In-depth Analysis, Companies & Indexes, News & Social, Research Desk, Ideas, Forecasts, Test Bench, Experiments, Economic Studio and Learn & Documentation. No new tabs are required for these tools. Shared header, navigation, light gray styling and educational disclaimers remain visible.
+
+Overview is deliberately compact. Additional map filters/sector summaries and explanations are expandable. Fear & Greed and the three actual index charts share a display timeframe and accessible hover/focus inspectors. In-depth Analysis retains the full historical study workspace.
+
+Companies & Indexes defaults to all captured company listings, sorted by reported market cap descending. Choose S&P 500, Dow 30, Nasdaq-100, Nasdaq-listed company directory or NYSE company universe. Nasdaq directory is NOT a verified Composite constituent list. Sort by cap, estimated weight, daily percentage mover, company or ticker; missing values sort last. Dow weights use price proxies, other weights full-company cap proxies; neither is official float-adjusted/index methodology weight.
+
+Market breadth charts show participation and an advance/decline line. Sector bars are a current capital snapshot. Beside them are compounded historical price-return baskets using current membership/caps. This is NOT historical capital allocation or official index performance. Coverage, survivorship, missing observations and repeated share classes affect interpretation. Dividends excluded.
+
+News & Social uses captured dated samples with selectable stock/market and lookback. The additional graph compares these sentiment scores with actual price performance. Source-event details show dates, labels and links; no causal explanation of price movement is claimed. Incomplete samples, ambiguous provider daily periods and unconnected platforms remain disclosed.
+
+Experiments considers every captured primary NYSE company listing. 2,171 fresh long histories plus two retained dated histories cover all 2,173 captured listings; the two validation warnings remain visible. Recent companies cannot have a ten-year test: they remain in the coverage report. A fixed family compares captured monthly stock/index/ETF price changes against 16 available macro factors, using at least 121 pairs and ten calendar years. See actual report counts. r, Training, Later, corrected q and bootstrap intervals are explained in an expandable beginner guide. A passing association is a research lead, not causation or a profitable strategy. Graph comparisons are descriptive; zooming does not recompute the original test-family q.
+
+Learn & Documentation includes a guided tour, financial glossary, language/function guidance, testing limitations and ten runnable scripts. The same scripts are available in Test Bench and examples/. Ten illustrative ideas and ten arbitrary format-only stock forecasts are included. They are not genuine predictions or research performance; all examples remain excluded from consensus.
+
+Local storage is browser/profile-specific. Export backups. Embedded pages fall back to warned session-only mode if storage is unavailable. No visitor API key, account, backend, hosting service or Python runtime is required. New online data depends on accessible sources; no guaranteed live price delay. This is a personal portfolio and educational project, not investment advice.

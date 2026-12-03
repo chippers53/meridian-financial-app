@@ -1,0 +1,100 @@
+Multi-instrument chart comparison and configurable monitoring|Keep density adjustable; do not copy command jargon without an accessible alternative.
+Connected market data, news and analytics workflows|Use one clear instrument context; avoid disconnected panels with conflicting dates.
+Tabbed workstations, watchlists and coordinated market panels in official product material|Use aligned panels; keep niche enterprise tools out of the default view.
+Company, security and sector research organized into a broad information hierarchy|Expose task-level tabs; avoid putting the full institutional menu in one toolbar.
+Fund and portfolio analytics with valuation and risk attribution|Pair ratios with interpretation; distinguish actual holdings from illustrative allocation.
+Portfolio management and risk solutions grouped by analytical task|Keep risk definitions visible; do not equate volatility with the chance of losing money.
+Pricing, performance analysis and risk workflows across asset classes|Show the dataset basis and timestamps; do not imply universal real-time coverage.
+Refreshed Moody's product identity and risk-oriented solution navigation|Product-name evidence only here; do not infer an authenticated dashboard layout.
+Real-time, historical and alternative data are differentiated on the product page|Make feed coverage explicit; avoid a universal Live label.
+Index pages disclose an available-data delay near the price information|Keep delay disclosures next to values; do not hide them in the footer.
+Market summaries, multi-asset navigation and a strong charting entry point|Prioritize the chart; keep community content optional in a research workspace.
+Custom dashboards, graphing, screening and portfolio research|Provide useful presets; do not require users to assemble every panel from scratch.
+Custom dashboards combine watchlists, charts and scatter plots|Keep a reusable layout; avoid excessive blank-card configuration screens.
+A compact screener, market map and signal tables support rapid scanning|Retain the information density; avoid promotional clutter and tiny unreadable type.
+Ticker search leads to statements, comparisons and technical or fundamental charts|Make symbol lookup the primary action; avoid making visitors browse a huge ticker list.
+Official chart help describes technical events, company search and chart context|Use familiar instrument tabs; clearly separate subscription-only provider features from this app.
+Searchable instruments, watchlists and a compact market overview|Keep first-use controls simple; put complex model assumptions behind clear controls.
+Market data tables, screeners and analysis coexist on a broad portal|Separate analysis from advertising and promotional claims.
+Security research, comparison tools and portfolio navigation|Distinguish contributor opinion, historical figures and computed metrics.
+Performance benchmarking, portfolio custom views and allocation analysis|Keep metric views customizable; do not invent a portfolio when users have not entered holdings.
+Market news and market-data navigation share a portal|Use concise context; avoid allowing articles to push analytics below the first task screen.
+Whole-portfolio and risk-management tasks share a common data foundation|Keep instrument and timeframe context consistent across panels.
+Research content, filings and data are connected through search and traceability|Link calculations to sources; never present unverified generated commentary as a filing fact.
+Private-market research is organized around screening, benchmarking and due diligence|Use task-oriented navigation; do not mix private-market estimates with stock observations.
+Market-data tables include exchange-dependent data-delay disclosures|Show timestamp and feed basis next to the data.
+Search and market-data modules coexist with editorial research|Keep chart actions separate from article navigation and paywall prompts.
+Configurable market-news workspaces and screener tools|Use modular panels; avoid filling the stock dashboard with high-frequency alerts.
+Financial coverage is article-led with multiple editorial sections|Use typographic hierarchy sparingly; avoid turning the analytics workspace into a homepage feed.
+Quotes, indices and market movers support a broad market portal|Show comparable measures together; avoid inconsistent percentage and point units.
+Equity, index and currency research have distinct navigation paths|Group asset classes; keep long menu trees out of a single selector.
+Portfolio tracking, discovery and stock fundamentals share one platform|Connect summary views to evidence; do not replace raw ratios with opaque ratings.
+Stock screening, forecasts and condensed ratings target part-time investors|Offer summarized entry points; label forecasts and scoring assumptions separately from history.
+Stock screeners, portfolio features and analyst research share navigation|Keep analyst targets separate from actual price history.
+Comparison, charting and portfolio reports appear as separate tasks|Offer explicit compare actions; avoid hidden metric selection.
+Screening, valuation calculators, stock comparison and a financial glossary|Explain valuation definitions; avoid assuming all price multiples use the same earnings basis.
+Model portfolios, screening and company research are distinct entry points|Keep reference portfolios separate from personal positions.
+Model screens, investor education and portfolio tools share a structured library|Group studies by purpose; avoid presenting every study at once.
+Financial history, valuation charts and transcript research are linked|Keep statements and ratio charts together; distinguish FY from TTM data.
+Auditable financial data, research tooling and traceable outputs|Expose source evidence; do not imply auditable data guarantees an accurate forecast.
+Company research is organized around filings, transcripts and related content|Put research context next to the selected instrument; avoid unsupported summaries.
+Financial-data charts support metric selection and CSV downloads|Keep export available; preserve the difference between missing facts and zero values.
+Alternative datasets, strategy backtesting and data exports have dedicated tools|Disclose the dataset type; do not treat alternative-data patterns as causal signals.
+Company rankings use market cap and sector/category navigation|Keep rankings dated; distinguish full company market cap from investable float.
+Long-run prices and financial data can be explored through chart search|Offer long timeframes; do not use interpolated pre-IPO history as actual observations.
+Statements, ratios and historical company data are organized by dataset|Keep numerical tables readable; show source period and accounting basis.
+Detailed consensus data supports company and investment research|Label consensus estimates distinctly; never blend forecasts into reported historical series.
+Intrinsic-value tools expose valuation explanations and model-quality measures|Show assumptions; avoid implying modeled value is an observable market price.
+Dividend tracking includes benchmarking, CSV import and portfolio views|Separate price return from dividend-inclusive total return.
+Portfolio tracking emphasizes events, performance and a mobile-friendly summary|Use a concise summary; do not make notifications compete with core chart controls.
+Holdings tracking and portfolio reports center on actual investor records|Never display invented account balances or positions.
+Backtesting, optimization and factor tools are organized by analytical task|Keep assumptions together; do not present simulations as actual live returns.
+Goal-oriented portfolio visualizations explain long-run outcomes|Explain what a chart measures; do not use unexplained decorative metrics.
+Portfolio comparisons align performance, drawdowns, ratios and correlations|Show actual common dates; disclose when comparisons shorten the available history.
+Backtesting help distinguishes inputs, methodology and resulting metrics|Separate simulated extensions from actual observations; this app must retain real-only history.
+Screening, ranking, backtesting and factor charts share one research workflow|Do not imply that a successful backtest predicts future performance.
+Research, validation, backtesting and deployment are separate workflow stages|Use clear evidence stages; do not add trading execution to a personal research demo.
+Data and backtesting engines can be selected for different strategies|Use portable exports; preserve source and adjustment assumptions.
+Charting, technical tools and scanners are organized around active analysis|Put chart controls close to plots; avoid showing unavailable automation as functional.
+Charting, scanning and layout tools support dense multi-tool analysis|Keep advanced density optional; provide legible default charts.
+Chart types, saved chart lists and market tools are explicit navigation tasks|Use saved views; keep chart-type labels and timeframes visible.
+Screeners, signals, charts and dashboard tools are connected|Keep screening separate from recommendations or guarantees.
+Condensed stock ratings and portfolio tools target quick decision workflows|Do not copy confidence-heavy marketing or unqualified buy/sell conclusions.
+Manual documents technical filters, tabular screening and chart views|Use clear filter categories; indicate when no candidates meet the filters.
+Official chart guide describes saved settings, studies and chart parameters|Retain adjustable studies; show the active parameters beside results.
+Markets, calendar data and economic indicators support cross-market monitoring|Separate economic release dates from stock-session dates.
+Public series discovery puts source data at the center of the workflow|Keep source and units visible; allow the data to lead the layout.
+Valuation and economic series show explicit observation times|Display series dates separately; do not pretend different release cadences align naturally.
+Data documentation distinguishes delayed, real-time and tabular data interfaces|Keep feed capabilities explicit; do not add a runtime API-key dependency.
+Macroeconomic series and country comparisons rely on consistent definitions|Do not compare incompatible units without a transformation disclosure.
+One-symbol-per-row screening combines price, returns, technicals and ratios|Keep sorting and comparison context visible; label the observation window.
+Profit/loss visualization uses explicit prices, dates and assumptions|Distinguish a modeled payoff from actual historical contract returns.
+Discovery, backtesting and automation are separate product tasks|Keep automation outside this dashboard's scope; retain transparent analysis inputs.
+Options analytics and backtesting are organized into dedicated tools|Explain specialized measures before exposing them to novice users.
+Options flow and key market levels are framed as separate analysis views|Do not imply positioning analysis predicts the next price move.
+Flow, screeners and options data have explicit tool navigation|Avoid importing provider marketing instructions or illustrative figures into real analytics.
+Order-flow history, export and configurable dashboards support research|Keep raw data and interpretations distinct.
+Custom layouts connect market research, portfolio monitoring and risk|Use a consistent symbol context; keep trading actions outside the portfolio demo.
+Charting, hundreds of studies and configurable layouts support advanced analysis|Use progressive disclosure; do not copy complex order-entry workflows.
+Multi-monitor layouts place watchlists, charts, data and news in distinct spaces|Preserve context when switching tools; avoid forced viewport-wide scrolling.
+Chart studies and plain-language risk tools support analysis|Explain specialized terms; do not copy trade-execution controls into an analytics-only app.
+Custom watchlists, charting and strategy comparison share a workspace|Provide familiar layout templates; avoid a toolbar of unexplained icons.
+Saved workspaces contain coordinated chart and research windows|Keep setup persistence; reset invalid or incompatible preferences safely.
+Drag-and-drop widgets, chart layouts and indicators support personal workflows|Provide a working default; do not make customization mandatory.
+Chart tools expose indicators, custom intervals and layouts|Separate clear chart interactions from high-arousal trading prompts.
+Chart types and market comparison tools are available in its chart product|Keep technical controls explicit; no claims about the inaccessible account experience.
+Platform selection and risk disclosures are separated from analytical tasks|Do not hide leveraged-product risk language where it matters.
+Technical analysis includes multi-timeframe views and chart tools|Make timeframe selection immediate; do not require visitors to learn provider jargon.
+Charting, news and indicator tools form a broker-platform suite|Keep the available tool scope explicit; no claim of broker-level execution.
+Accessible investing uses a clear product-level navigation structure|Keep the interface approachable; do not imitate promotional return claims.
+Search and screening cover several investment types|Separate asset classes; do not imply unsupported asset histories are present.
+Chart help covers overlays, multiple stocks and indicator management|Make display scaling and OHLC choices easy to discover.
+Predefined screens are grouped into recognizable investing approaches|Organize presets by task; show which filters or studies a preset applies.
+Official guide shows chart periodicity and trendline alerts|Use readable period labels; do not assume older documentation proves current feature parity.
+Screening, company research and portfolio monitoring support systematic research|Explain scoring methodology; do not represent proprietary ranks as ground truth.
+Screen-to-company research links data, financials and portfolio views|Make drill-down direct; avoid losing the selected instrument on navigation.
+Linked scans, charts and configurable columns support rapid screening|Prefer meaningful table columns; avoid excessive animation and alert noise.
+Ranked stocks expose multiple analytical sub-scores|Disclose that a model score is an estimate, not a guaranteed outcome.
+Market data, valuation, risk and portfolio workflows share a platform|Integrate the essentials; avoid feature bloat in the default workspace.
+Chart types, OHLC inputs and customizable analysis tools are documented|Offer understandable chart choices; do not infer current visuals from old brochures.
+Fund data supports classifications, flows, performance and comparable groups|Use like-for-like benchmarks; avoid mixing fund analytics with company accounting ratios.

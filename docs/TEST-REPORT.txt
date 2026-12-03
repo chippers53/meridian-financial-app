@@ -1,0 +1,50 @@
+CURRENT RELEASE — NOVEMBER 17, 2026 — INTEGRATED LEARNING WORKSPACE
+472 passing automated checks across 22 suites. Main-app navigation, compact overview and separate in-depth pages; beginner help; 10 runnable scripts, 10 illustrative ideas and 10 illustrative forecasts. All 2,173 captured primary NYSE company listings represented: 2,171 fresh long histories plus two retained dated histories. 25,355 fixed-family exploratory tests, 6,254 pass the disclosed filters. These are associations, not independent trading discoveries. See LEARNING-GUIDE.txt and LEARNING-QA.json.
+
+MARKETWATCH-STYLE — RELEASE ENGINEERING CHECKS
+Prepared November 16, 2026 at 11:28 PM America/New_York
+
+349 automated checks passed across 18 suites. This includes all prior 322 checks plus 27 lossless-loading, archive-laziness, compressed-update, historical-validation, installable-web-app and keyboard/offline-contract checks.
+
+Lossless measurements: source website 47.8 MB -> optimized website 8.2 MB; source standalone 248.5 MB -> optimized standalone 209.5 MB. These are file sizes, not a universal startup-time guarantee. Every bundled stock and research observation is retained. Snapshot decompression/JSON parsing runs in a worker where available; archive data is parsed in bounded groups of at most 48 stock entries.
+
+Historical audit: 333 dated monthly observations across nine included large-company histories; 21/63/126-session forward price returns versus actual SPY at matched dates. Inputs are truncated by date and filings gated by filed date. Three lookback settings produce 108 parameter-sensitivity observations. This convenience sample is retrospective, overlapping and subject to survivorship/selection bias. It does not validate a predictive trading strategy; see rating-validation.json and the app audit panel.
+
+Publisher-side probes succeeded for the seven captured public price/social/news/analyst endpoints on this release check. This does not verify browser CORS, real-time prices, whole-platform sentiment coverage, future availability or a maximum delay.
+
+Desktop uses a self-contained HTML file with an optional custom Windows shortcut to installed Edge/Chrome. Browser URL policy blocked direct file:// automation; a true double-click launch was not verified by this automation. No native EXE, installer or digital code signature is claimed. Fresh-profile, screen-reader and cross-browser/mobile manual verification is reported separately in RELEASE-QA.json; automated contracts are not a substitute for those checks.
+
+The local GitHub account inventory was reviewed without uploading. GitHub Pages deployment and future scheduled publication remain pending until verified.
+
+NYSE EXPANSION AND LONG-TERM LOCAL STORAGE
+Prepared 2026-11-17T03:06:32.384Z
+
+NYSE: 2173 of 2173 captured stocks have valid real histories; 2167 have finite overall ratings. 0 insufficient source histories, 6 loaded histories without sufficient rating inputs. Nasdaq: 3431 of 3440 histories, 3404 finite ratings. 5673 total included instrument histories.
+
+322 automated checks across 17 suites: the prior 280, 12 NYSE/index-coverage checks, 24 persistent-storage/merge/backup checks and 6 secondary-price-source checks. Source histories retain valid OHLCV, dates and provenance. Missing categories keep reasons and no weight; overall weights are equal among eligible categories.
+Storage tests cover exact append/correction results, earlier-date retention, separate split/provider/basis revisions, IndexedDB close/reopen persistence, older-version protection, source outage retention, skipped unchanged history downloads, URL policy, integrity rejection and backup export/import without partial replacement. A development-only fake-indexeddb package is used for automated browser-storage tests; the delivered application uses native browser APIs and has no runtime packages. Run npm install --ignore-scripts in Development before node history-storage-tests.mjs.
+Browser checks: real AA NYSE price history and 60 eligible indicators; locally saved 2,511 daily bars; core index storage retained across reload; reload rechecked existing entries without redownloading them; source errors and stale data remain visible. Direct provider CORS/readability experiment: all three tested direct sources failed. See direct-source-verification.json. A real-time stream was not verified, and no claim of one is made.
+Saved Desktop, Website and Development editions are compared by file hashes after packaging; hosted compression preserves every published asset. The optional GitHub publisher deployment and future upstream availability are not verified.
+
+Vivid semantic palette release: all 322 checks passed again across 17 suites. Contrast checks cover emerald, scarlet, bright yellow, orange and lime with dark score labels; rating scale anchors and daily +/-1% saturation verified. Browser review confirmed category badges, colored meters, indicator scores, sentiment colors and updated rating legend.
+
+Solar Flare correction: full 0/25/50/75/100 rating stops now match the selected preview exactly; daily changes use the same spectrum over -1% to +1%, retaining gray only inside the near-zero band and for missing/hatched data.
+
+Current palette: MarketWatch-style light gray #E0E4E8 center; retained emerald #00D26A / scarlet #FF3B30. Color changes preserve calculations and daily +/-1% limits.
+
+2026-11-17 hands-on QA: 353 automated checks passed across 18 suites. Actual Chrome offline reload and saved IBM history/ratings passed after fixing cache identity handling. Desktop file launch remains unverified. Notecardly public sample passed; authenticated workflows skipped.
+
+2026-11-17 ECONOMIC RESEARCH STUDIO / MERIDIANSCRIPT v1.0
+Right panel: direct key-free CNBC market/economy RSS checked each minute on an active page; source publication/check dates and failures shown. Company headline matching is incomplete and dated company-news samples may supplement it. Direct headlines do not change the four-hour research-rating publication schedule.
+Economic studio: economic-lab.html, 68 real FRED histories (315598 source rows), selectable charts, native/indexed/%/log scales, transforms, timeframes, separate/overlay panels, domain-anchored trend lines/levels/rectangles/text, keyboard point placement, undo/redo, SVG export, local projects, script and CSV import/export. Click Economic studio in the desktop app to open its embedded self-contained copy; a separate HTML is also supplied. Download studio makes another self-contained file.
+MeridianScript v1.0 is an original interpreted research language, with Python-like functions/loops/conditions and vector series/math/plotting; resource limits and worker termination protect the UI. No JavaScript eval, network or page access is exposed by the interpreter. See MERIDIANSCRIPT-v1.0.md.
+FRED public CSV collection needs no provider key but actual direct browser reads failed CORS verification. New economic observations require CSV import or a newer published static snapshot. Existing histories remain available offline. The complete FRED catalog is linked, not copied; custom CSVs extend the 68-series library. Revised macro data cannot support publication-aware backtesting. No host or scheduled publisher was deployed.
+377 automated checks passed across 19 suites; Chrome real-data plots, news, annotations, CSV validation, project roundtrip and phone layout checked. Desktop file launch remains unverified.
+
+2026-11-17 LOCAL RESEARCH DESK RELEASE
+All ten research workflows are now included: watchlists, advanced/coded screens, local alerts/history, BLS/FOMC/Nasdaq calendar, holdings analysis/rebalancing, company financial research, linked saved workspaces, future-hidden price replay, research notebook, and enhanced MeridianScript editor. See RESEARCH-DESK-GUIDE.txt for limits and CSV formats. New runtime dependencies: none. Provider keys/accounts: none. Publication: local only.
+413 automated checks across 20 suites passed. Chrome tests covered numeric and coded screens, nonduplicate alerts, actual calendar events, portfolio and rebalance calculations, company data, workspace restore/linked pins, replay, notebook chart capture, typed script inputs/debug trace, completion/library, research backup review/restore, persistence and 390px layouts. Direct desktop double-click remains unverified; this release does not claim that check passed.
+Personal holdings/notes/imports remain local browser data and are not embedded in public release snapshots. Local alerts cannot run after the app closes. Portfolio history reconstructs current quantities without dividends or actual trading cash flows. Missing data stays unavailable.
+
+FINAL WORKFLOW VERIFICATION
+Chrome: same-app page navigation, focused examples, forecast comparison, NY dates, real-data bench, statistical overlays, breadth/basket graphs, company sentiment, 390px responsive views, source disclosures and restored index defaults passed. Standalone download includes all three tool pages and 5,659 archived histories in 118 chunks; private imported test content was excluded. 472 automated checks passed. Desktop file double-click and other-browser/offline-restart checks remain unverified as disclosed.

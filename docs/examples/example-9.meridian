@@ -1,0 +1,6 @@
+c = stock("CURRENT", "close")
+f = sma(c, input("Fast", 20))
+s = sma(c, input("Slow", 50))
+position(f > s)
+plot(f, "Fast", "#246cdb")
+plot(s, "Slow", "#00D26A")

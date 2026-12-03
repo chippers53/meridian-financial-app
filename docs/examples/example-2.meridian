@@ -1,0 +1,2 @@
+c = stock("CURRENT", "close")
+plot(ema(c, input("Lookback", 20)), "EMA", "#246cdb")

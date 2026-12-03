@@ -1,0 +1,66 @@
+MERIDIAN OVERVIEW GRID — DESIGN 7 / EXCHANGE COMPARISONS
+
+Personal portfolio and educational demonstration. Not investment advice.
+No visitor API key, account, backend or runtime installation required.
+
+OVERVIEW
+The market-cap treemap follows the selected Design 7 layout, beside a real-data
+Meridian Fear & Greed gauge and historical market breadth. Bright emerald/scarlet
+colors reach full intensity at +/-1%. Sector headings and stock tiles remain clickable.
+Major index charts: S&P 500, Nasdaq Composite, Dow Jones Industrial Average.
+Exchange charts: actual NYSE Composite and Nasdaq Composite daily close fields.
+A separate overlaid comparison shows captured NYSE/Nasdaq company baskets.
+Sector chart: selected sectors versus a selected benchmark, default S&P 500.
+Choose SP500, NYSE or Nasdaq captured company universes; choose percentage price
+performance or a percentage-point difference versus the benchmark.
+
+DATES / TIMEFRAMES
+1D uses the latest two matched observations, not an implied live tick. 1M through
+20Y, YTD and MAX are available. MAX requests all actual common source sessions;
+later inception of a selected line can shorten comparisons. Every chart supports
+hover/tap/keyboard inspection and smoothing through its chart controls. Smoothing
+changes display only, not the data or returns. The app-wide cutoff applies.
+Official index captures include the returned November 27, 2026 source session.
+NYSE Composite history begins December 31, 1965. Custom basket inputs begin in
+1962 and now extend through November 27, 2026 after the November 28 refresh.
+Five provider histories retained older observations with explicit failure metadata. Fear & Greed is a
+separately dated model. Mixed dates are disclosed in the overview. A 15-second
+check does not create a guaranteed live data feed; no browser Yahoo CORS is assumed.
+
+MARKET-CAP WEIGHTING
+Custom sectors/exchange baskets always weight eligible daily stock returns by
+captured current full-company market cap. Representative issuer listings prevent
+double counting share classes. Missing caps, prices and gaps over seven calendar
+days are excluded; counts and represented capital shares are available in tooltips.
+Historical market caps, changing membership, issuance, dividends and delisted-company
+histories are not reconstructed. Current weights applied retrospectively are NOT
+an official historical-cap-weighted sector/exchange index. Survivorship and changing
+coverage can distort results, especially in early years or incomplete recent sessions.
+Official indexes retain their actual methodology: the Dow is price weighted. It is
+never called a cap-weighted basket. The NYSE Composite and Nasdaq Composite are
+kept separate from Meridian's captured-company exchange reconstructions.
+
+COVERAGE
+Default custom-basket charts use the latest continuous source window with at least
+80% of each basket's known current capital represented. A low-coverage interruption
+starts a new qualified segment. Lower thresholds or All captured history expose
+older sparse evidence with a warning and starting-cap coverage figures. This rule
+supports honest display; it is not an accuracy guarantee or a point-in-time universe.
+Comparisons align actual source dates and rebase to a shared first observed value.
+Price returns exclude dividends. Relative mode is the difference in percentage
+returns, measured in percentage points, not a risk-adjusted performance measure.
+Capital-weighted breadth measures the share of covered cap in advancing/declining
+stocks. The optional stock-count breadth is clearly labeled as participation, not a
+return calculation. Near-flat +/-0.05% moves count in neither direction.
+
+STANDALONE STORAGE AND MAINTENANCE
+All included overview histories are compressed inside the standalone HTML. Transport
+preserves all sessions; log-growth levels are quantized to 1e-8, coverage to 1e-6.
+Build-weighted-market.cjs recomputes from the included actual source histories and
+current roster/caps. New device imports do not silently change the frozen basket
+baseline. Rebuild and publish/import a coherent baseline to update these comparisons.
+Browser settings are local; linked workspaces capture overview choices and smoothing.
+The previous GitHub site/repository remains removed. This release stays local.
+The static website's index exceeds Cloudflare's 25 MiB per-asset limit; GitHub Pages
+remains within its relevant file/site size bounds. See HOSTING-SIZE.json. No paid host
+or backend is required, and no new hosting has been created.

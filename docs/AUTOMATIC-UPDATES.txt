@@ -1,0 +1,111 @@
+MIDNIGHT OBSERVATORY RELEASE — 28 NOVEMBER 2026
+The entire app now uses Midnight Observatory, including embedded research pages.
+Bright emerald #00D26A and scarlet #FF3B30 retain their positive/negative meaning.
+Source, storage and update controls are grouped under Data & Sources. Side rails
+hide on narrower screens; data/workspace actions and the historical lens collapse.
+
+CURRENT AUTOMATIC SOURCE CAPABILITIES (supersedes older source descriptions)
+S&P 500 and Nasdaq Composite daily closes, plus sampled Dow closes, update from
+History of Market with linked attribution (numeric data CC BY 4.0). Dow observations
+are sampled, recently weekly. Missing OHLCV values are never fabricated. Index
+close comparisons can be newer than OHLC-dependent studies. NYSE Composite still
+uses its dated baseline; no verified new browser feed is connected for it.
+https://historyofmarket.com/license/
+
+Annual, quarterly and TTM income statements, balance sheets and cash flows update
+from Quotelinks on PRIVATE LOCAL origins only. Its terms prohibit public apps from
+offering this data to others, even for free. Therefore the public website disables
+this adapter and retains its dated SEC baseline. No full-statements public-browser
+source has been verified and licensed for this release. 39 fields are validated;
+missing values stay missing. Derived and approximate fields are identified.
+https://www.quotelinks.com/tos.html
+
+Analyst consensus updates from US Markets Today with attribution: count, average,
+median, low/high and source date where supplied. NVDA returned HTTP 200 with CORS
+in Chrome; AAPL timed out. Outages retain clearly dated previous captures. Coverage
+is not guaranteed for all tickers. Expired opinions are excluded from current ratings.
+https://usmarketstoday.com/docs
+
+The browser fetches, validates, calculates and saves observations in IndexedDB.
+No visitor keys, proxy, collection backend or Alpaca. Index manifests are checked
+every 15 seconds while open; unchanged datasets are not downloaded again. Statements
+and analyst captures use four-hour New York slots with paced queues and backoff.
+An open browser is required; reopening catches up. Download and source dates are
+distinct. New financial revisions become eligible on first observation, not backdated.
+Daily/sampled publication is not a real-time or guaranteed 15-minute service.
+Local and hosted origins have separate storage. Export backups before clearing it.
+
+Personal portfolio and education only. Not investment advice. Ratings, forecasts,
+sentiment and experimental associations are uncertain and are not recommendations.
+
+CURRENT BROWSER CATEGORY UPDATE — 2026-11-28
+Company news, Mastodon.social public samples, quarterly revenue/earnings, and four
+Treasury series now have verified automatic direct-browser adapters. These extend
+the daily stock/ETF updater below. See BROWSER-DATA-GUIDE.txt for exact scope,
+local storage, per-category expiry and remaining gaps. No native collector or
+cloud publisher was added. The older capability paragraph below is superseded
+where these new adapters apply.
+
+MERIDIAN AUTOMATIC DATA UPDATES — 2026-11-28
+
+No visitor key, sign-in, proxy, paid host, Python, Node installation or runtime backend.
+
+WEBSITE / DEVELOPMENT BROWSER BUILD
+The browser directly requests Stock Analysis daily OHLCV. Direct CORS was tested
+in Chrome from a normal HTTP origin. The provider's response from a restricted
+opaque/null origin failed. No Yahoo browser capability is assumed.
+
+WINDOWS DESKTOP
+Use Meridian.exe or Meridian.lnk. The included .NET Framework Windows launcher
+binds only to 127.0.0.1:43753 and serves a strict allowlist: Meridian.html, its icon,
+and a read-only launcher identifier. It cannot fetch provider data, proxy requests,
+serve arbitrary paths, accept writes, or listen on remote network interfaces.
+It opens the default browser. Its tray menu can exit the local file host.
+The ordinary HTML remains self-contained for offline use. Its file:// origin
+cannot use the verified price provider. This distinction is intentional and visible.
+Source: MeridianLauncher.cs. Rebuild: build-windows-launcher.mjs (development only).
+
+SCHEDULE
+On opening: restore saved real histories, check SPY/active stocks, queue the whole
+captured stock universe with S&P 500 companies first. Active stocks/ETFs are checked
+every 15 seconds while open and online. Background universe sweeps and external
+source checks use 00:00/04:00/08:00/12:00/16:00/20:00 America/New_York, including DST.
+The queue has two concurrent requests, pacing, deduplication, and rate-limit backoff.
+A large universe does not finish instantly. Progress and per-ticker receipt dates
+are shown in Automatic data updates. Offline/paused work resumes when active. Browsers may throttle background timers; returning to the tab forces a catch-up check. Custom CSV workspaces pause source requests to protect imported data.
+The browser cannot collect when the app is closed. Reopening catches up; no OS
+scheduled task, startup service, public collector or hosting account is created.
+
+ACTUAL FRESHNESS / HISTORY
+The verified endpoint returns recent DAILY bars. Neither intraday trading updates
+nor publication within 15 minutes is guaranteed. The current daily bar can change.
+Successful check time and last observation date are separate. Prior dated history
+is retained; a short returned window never truncates it. At least five overlapping
+closes must agree within 1%, or the source change is held for review. This is a
+continuity guard, not proof of complete historical adjustment correctness. Dividends
+are excluded. Stock-specific failures remain explicit; no missing neutral values.
+
+Changed series persist in integrity-checked IndexedDB and the existing full-history
+backup/export path. Storage/quota failures are visible and retain session data.
+Eligible default rating categories recalculate from new prices. Current opinions
+are excluded when their capture is outside the current four-hour slot. Cap-weighted
+sector/exchange baskets rebuild after a completed update sweep. Until then their
+older visible date remains in force. Official index benchmarks are not replaced by
+ETFs; comparison common-date windows can stop at the older index capture.
+
+CAPABILITIES STILL UNAVAILABLE
+Actual browser requests to Yahoo chart, Nasdaq, FRED CSV, company RSS, Tradestie and
+Stocktwits failed under the tested cross-origin restrictions. They can work in a
+build-time collector while failing in an ordinary browser. Official index/exchange
+charts, Fear & Greed inputs requiring those indexes, economic series, and current
+news/social/analyst opinions cannot all be autonomously refreshed with these tested
+sources under the unchanged direct-browser/key-free constraints. Existing captures
+remain real and dated; source checks never manufacture new observations or advance
+these category timestamps. These limitations are displayed in the app.
+
+The verified public static cap mirror is checksum-checked at each four-hour slot.
+Its actual valuation date is not supplied. Its prices never overwrite newer price
+history. Imported custom workspaces remain independent of the automatic source.
+
+Personal portfolio and education only. Not investment advice. Public undocumented
+endpoints can change or rate-limit; availability and publication delay are not assured.

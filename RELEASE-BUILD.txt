@@ -1,0 +1,18 @@
+MERIDIAN REPRODUCIBLE RELEASE
+
+These commands are for maintainers; final Desktop and Website visitors need no Node installation.
+
+1. npm install --ignore-scripts
+2. node build-rating-validation.cjs
+3. node probe-public-sources.mjs
+4. node build-release-audit.cjs
+5. node --input-type=module -e "import fs from 'node:fs';import {assemble} from './assemble.mjs';await assemble(JSON.parse(fs.readFileSync('data.json')),'.')"
+6. node build-icons.cjs
+7. node build-release.mjs
+8. node release-tests.mjs and all other *tests.cjs / *tests.mjs suites listed in .github/workflows/pages.yml
+9. node package-editions.mjs "C:/Work/Dev Portfolio/Meridian Financial App"
+10. powershell -NoProfile -File "C:/Work/Dev Portfolio/Meridian Financial App/Desktop/Create-Desktop-Launcher.ps1"
+
+The source index.html remains readable for maintenance and tests. release-index.html and release-standalone.html are lossless optimized distributions. Website/index.html is copied from release-index.html; Desktop/Meridian.html is copied from release-standalone.html. Packed Website/data.json is decoded in a browser worker when a newer snapshot is published. Every generated history keeps its source dates and price basis. No observation is dropped for compression.
+
+Do not upload caches, node_modules, local-history backups, a user's portfolio CSV, captured private content or the huge standalone/archive outputs to a repository. prepare-publisher.mjs uses an explicit public-data/source allowlist. GitHub destination must be reviewed separately. Source probes from a maintainer environment do not establish direct browser CORS.

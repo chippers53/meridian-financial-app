@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "example": true,
+  "author": "Meridian illustrative author 1",
+  "disclaimer": "ILLUSTRATIVE EXAMPLE ONLY. Personal portfolio / educational demonstration, not investment advice. No actual author, recommendation, backtest result or predictive accuracy is represented. Excluded from consensus.",
+  "kind": "meridian-forecast",
+  "id": "example-forecast-v1",
+  "ticker": "AAPL",
+  "asof": "2026-11-17",
+  "targetDate": "2027-11-17",
+  "target": 100,
+  "low": 70,
+  "high": 150
+}

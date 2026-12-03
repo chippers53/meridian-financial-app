@@ -1,0 +1,11 @@
+{
+  "preparedAt": "2026-12-03T04:18:49.986Z",
+  "bytes": 581923586,
+  "files": 5884,
+  "largest": {
+    "file": "index.html",
+    "bytes": 35279145
+  },
+  "belowGitHubPagesOneGB": true,
+  "cloudflareAssetLimitExceeded": true
+}

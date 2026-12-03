@@ -1,0 +1,4 @@
+def distance(x, n):
+    return 100 * (x / sma(x, n) - 1)
+c = stock("CURRENT", "close")
+plot(distance(c, input("Mean bars", 20)), "Distance from mean %", "#246cdb")

@@ -1,0 +1,9 @@
+node_modules/
+work/
+*.log
+.env*
+/meridian-standalone.html
+/release-standalone.html
+/history-archive.json
+/histories/
+/dist/

@@ -1,0 +1,97 @@
+{
+  "preparedAt": "2026-11-18T01:38:08.701Z",
+  "release": "2026.11.17-learning-workspace-v1",
+  "automated": {
+    "checks": 472,
+    "suites": 22,
+    "status": "passed"
+  },
+  "scope": "Integrated navigation and learning workspace; key-free static/standalone editions",
+  "data": {
+    "capturedNYSECompanyRoster": 2173,
+    "freshLongHistories": 2171,
+    "retainedDatedHistories": 2,
+    "sourceValidationWarnings": [
+      {
+        "ticker": "ACH",
+        "error": "Insufficient history",
+        "retained": true,
+        "retainedThrough": "2026-11-13"
+      },
+      {
+        "ticker": "OPAY",
+        "error": "Insufficient history",
+        "retained": true,
+        "retainedThrough": "2026-11-16"
+      }
+    ],
+    "comparisonInstruments": 2203,
+    "eligibleTenYearInstruments": 1587,
+    "testedAssociations": 25355,
+    "passesExploratoryFilters": 6254
+  },
+  "examples": {
+    "runnableScripts": 10,
+    "illustrativeIdeas": 10,
+    "illustrativeForecasts": 10,
+    "examplesExcludedFromConsensus": true
+  },
+  "browser": {
+    "environment": "Chrome; actual saved Website files served on local loopback",
+    "internalNavigation": "passed; tools mount within shared shell",
+    "logoAndCommonDisclaimer": "passed",
+    "ideasExampleUpgrade": "passed; 20 local examples and no eligible example consensus",
+    "stockClickToAnalysis": "passed",
+    "capturedUniverseSelectionAndSorting": "passed; Dow 30 / NYSE / all companies",
+    "breadthAndCompoundedGraphs": "passed",
+    "fearGreedCategoryAndDateInspector": "passed by keyboard focus",
+    "expandedExploratoryOverlayAndTimeframe": "passed",
+    "tenDocumentationExamples": "passed",
+    "embeddedBenchExecutionAndInputControls": "passed",
+    "companySentimentAndPriceGraphs": "passed",
+    "consoleErrorsObserved": 0,
+    "mobile": {
+      "status": "passed",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mainDocumentWidth": 375,
+      "experimentalFrameWidth": 360,
+      "experimentalContentWidth": 360,
+      "horizontalOverflow": false,
+      "responsiveChartViewBoxes": "323px main / 320px experimental; readable 12-unit labels"
+    },
+    "portableDownload": {
+      "status": "passed in Chrome",
+      "file": "meridian-real-data-standalone (5).html",
+      "bytes": 231573313,
+      "completePackedToolPages": 3,
+      "archivedHistories": 5659,
+      "archiveChunks": 118,
+      "liveFrameCopiesRemoved": true,
+      "privateImportMarkerExcluded": true,
+      "privateMarkerTestPerformedOn": "meridian-real-data-standalone (4).html",
+      "finalMonthlyGrowthBaseline": "passed; Coca-Cola and S&P 500 comparison begins at 100"
+    },
+    "focusedIdeasAndForecasts": "passed; ten illustrative entries in each focused view; examples excluded from consensus",
+    "forecastNewYorkDate": "passed; November 17, 2026 even after UTC midnight",
+    "economicStudio": "passed inside shared navigation",
+    "finalDefaultComparison": "Nasdaq Composite, S&P 500, Dow Jones Industrial Average restored",
+    "privateTestEntryCleanup": "passed; temporary entry exported for recovery, removed locally; 20 public examples remain",
+    "screenshots": [
+      "integrated-overview-final.jpg",
+      "integrated-experiments-final.jpg"
+    ]
+  },
+  "limitations": [
+    "Local file double-click launch remains unverified; browser interaction used loopback HTTP.",
+    "No full Edge/Firefox, assistive-technology or clean-profile offline restart verification is claimed.",
+    "Nasdaq-listed company directory is not a verified Nasdaq Composite constituent roster.",
+    "Displayed index weights are full-cap / Dow-price estimates, not official free-float or modified-cap weights.",
+    "Historical basket lines use current membership and caps, exclude dividends and are not official index returns or historical capital allocation.",
+    "Two newer long-history requests failed validation; older real dated histories were retained. Ten-year eligibility is never invented.",
+    "Associations use revised source data and an inspected later period; passing filters does not establish causation or a trading edge.",
+    "No real-time stream or 15-minute maximum source delay is guaranteed."
+  ]
+}

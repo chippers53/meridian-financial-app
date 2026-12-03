@@ -1,0 +1,5 @@
+c = stock("CURRENT", "close")
+h = stock("CURRENT", "high")
+threshold = lag(highest(h, input("Channel", 20)), 1)
+position(c > threshold)
+plot(threshold, "Prior channel high", "#ff9c00")

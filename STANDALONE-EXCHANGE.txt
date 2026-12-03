@@ -1,0 +1,33 @@
+MERIDIAN — STANDALONE IDEAS & FORECASTS
+
+Personal portfolio and educational project. Not investment advice.
+Unverified ideas and forecasts must not be treated as recommendations.
+Historical backtests/correlations do not prove causation or future performance.
+
+Use Ideas or Forecasts in the main navigation. Tools stay in the same app.
+Standalone companion HTML files are also included for independent use.
+Create an idea or forecast, export its JSON file, and share it yourself.
+Recipients import the file. No accounts, API keys, backend or hosting are needed.
+There is no automatic public feed, verified identity, moderation service or global
+community consensus. An aggregate describes only eligible records on that device.
+One latest forecast per claimed author is used within +/-45 days of the target.
+Expired and future-as-of forecasts are excluded. Names are not verified people.
+
+The examples folder contains ten runnable scripts, ten illustrative ideas and
+ten arbitrary, illustrative price forecasts. Prices are arbitrary format examples. Every example
+is labeled and ALWAYS excluded from the real local consensus. No fabricated
+backtest performance or recommendations are supplied.
+
+Imported files are treated as text, not executable content. Malformed files are
+rejected before the library changes. Conflicting IDs are rejected, not overwritten.
+File size / library limits apply. Export backups: browser cleanup can delete data.
+Review author names and content before sharing files; exports contain that content.
+Analyst targets are dated snapshots; horizons may be unavailable, so a difference
+from a local forecast is not necessarily a like-for-like comparison.
+
+The Independent Test Bench opens without the dashboard. It stores up to ten named
+projects on this device, with project import/export. Indicator mode is exploratory.
+Strategy mode restricts future-looking constructs and uses next-open execution,
+fees and slippage. Daily histories are real, dated and revised; not real-time data.
+No shorting, dividends, taxes or point-in-time constituent/vintage reconstruction.
+Inspected holdouts are not untouched validation. No promise of profitability.

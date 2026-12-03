@@ -1,0 +1,111 @@
+MIDNIGHT OBSERVATORY RELEASE — 28 NOVEMBER 2026
+The entire app now uses Midnight Observatory, including embedded research pages.
+Bright emerald #00D26A and scarlet #FF3B30 retain their positive/negative meaning.
+Source, storage and update controls are grouped under Data & Sources. Side rails
+hide on narrower screens; data/workspace actions and the historical lens collapse.
+
+CURRENT AUTOMATIC SOURCE CAPABILITIES (supersedes older source descriptions)
+S&P 500 and Nasdaq Composite daily closes, plus sampled Dow closes, update from
+History of Market with linked attribution (numeric data CC BY 4.0). Dow observations
+are sampled, recently weekly. Missing OHLCV values are never fabricated. Index
+close comparisons can be newer than OHLC-dependent studies. NYSE Composite still
+uses its dated baseline; no verified new browser feed is connected for it.
+https://historyofmarket.com/license/
+
+Annual, quarterly and TTM income statements, balance sheets and cash flows update
+from Quotelinks on PRIVATE LOCAL origins only. Its terms prohibit public apps from
+offering this data to others, even for free. Therefore the public website disables
+this adapter and retains its dated SEC baseline. No full-statements public-browser
+source has been verified and licensed for this release. 39 fields are validated;
+missing values stay missing. Derived and approximate fields are identified.
+https://www.quotelinks.com/tos.html
+
+Analyst consensus updates from US Markets Today with attribution: count, average,
+median, low/high and source date where supplied. NVDA returned HTTP 200 with CORS
+in Chrome; AAPL timed out. Outages retain clearly dated previous captures. Coverage
+is not guaranteed for all tickers. Expired opinions are excluded from current ratings.
+https://usmarketstoday.com/docs
+
+The browser fetches, validates, calculates and saves observations in IndexedDB.
+No visitor keys, proxy, collection backend or Alpaca. Index manifests are checked
+every 15 seconds while open; unchanged datasets are not downloaded again. Statements
+and analyst captures use four-hour New York slots with paced queues and backoff.
+An open browser is required; reopening catches up. Download and source dates are
+distinct. New financial revisions become eligible on first observation, not backdated.
+Daily/sampled publication is not a real-time or guaranteed 15-minute service.
+Local and hosted origins have separate storage. Export backups before clearing it.
+
+Personal portfolio and education only. Not investment advice. Ratings, forecasts,
+sentiment and experimental associations are uncertain and are not recommendations.
+
+CURRENT CAPABILITIES — 2026-11-28
+Browser-only updates now include real company news, limited public Mastodon.social
+posts, quarterly revenue/earnings and four mapped Treasury yields. Full statements,
+official indexes, analyst targets and other social platforms still retain dated
+captures where no verified browser adapter exists. Updates are stored in the
+browser profile, not silently written to installation files. See
+BROWSER-DATA-GUIDE.txt and BROWSER-DATA-QA.json for the current detailed contract.
+Older release notes below describe their release dates, not additional current
+capability claims.
+
+MERIDIAN AUTOMATIC UPDATE CAPABILITIES — NOVEMBER 28, 2026
+
+Stock/ETF daily OHLCV now has a verified key-free direct-browser source. Active instruments check on launch and every 15 seconds; the whole captured universe uses a paced queue each four-hour New York slot. Updated compatible long histories persist locally; ratings and cap-weighted baskets recalculate. Daily data is not guaranteed real-time or within 15 minutes.
+
+Windows: use Desktop/Meridian.exe or Meridian.lnk. The included .NET launcher serves a strict static-file allowlist on 127.0.0.1:43753; it cannot proxy provider data or serve arbitrary files. No development runtime, account, external hosting or key is needed. A tray Exit control stops it. The HTML file remains an offline fallback; direct file origins cannot use the verified price provider.
+
+Official indexes, economics, current news/social and analysts still retain dated captures where their direct browser requests are blocked. A successful source check never advances these observation dates. See AUTOMATIC-UPDATES.txt and the in-app Automatic data updates panel. The optional user-configured static publisher remains supported; no repository or hosted collector was created.
+
+The following older capture inventory is retained for provenance; consult DATA-REFRESH-REPORT.json and current in-app source dates for the latest included data.
+
+CURRENT RELEASE — NOVEMBER 17, 2026 — INTEGRATED LEARNING WORKSPACE
+472 passing automated checks across 22 suites. Main-app navigation, compact overview and separate in-depth pages; beginner help; 10 runnable scripts, 10 illustrative ideas and 10 illustrative forecasts. All 2,173 captured primary NYSE company listings represented: 2,171 fresh long histories plus two retained dated histories. 25,355 fixed-family exploratory tests, 6,254 pass the disclosed filters. These are associations, not independent trading discoveries. See LEARNING-GUIDE.txt and LEARNING-QA.json.
+
+MERIDIAN — CURRENT FUNCTION AVAILABILITY
+Personal use and engineering portfolio. Prepared 2026-11-17T03:06:32.384Z. No visitor API key, sign-in, backend, Python runtime, paid hosting or installed runtime is required to use the delivered HTML/JavaScript dashboard.
+
+REAL HISTORY AND RATINGS
+NYSE: 2173 of 2173 captured stocks have valid real histories; 2167 have finite overall ratings. 0 insufficient source histories, 6 loaded histories without sufficient rating inputs. Nasdaq: 3431 of 3440 histories, 3404 finite ratings. 5673 total included instrument histories.
+The captured primary NYSE stock roster excludes ETF flags and named rights, preferred/preference securities, notes, bonds, warrants and units. NYSE Arca and NYSE American are separate exchange directories. The initial 2,208 collection candidates included non-stock securities; those remain in the broader directory instead of being silently called stocks. Exceptions stay visible. NYSE-COVERAGE.csv and NASDAQ-COVERAGE.csv list every stock's actual source dates, bars, score, categories and reason where unavailable.
+Full captured S&P 500 (503 securities), Nasdaq-100 (101 securities) and Dow 30 rosters retain real histories. Nasdaq-listed stocks are not a verified official Nasdaq Composite membership list; the official full Composite list remains login-gated. Index price histories remain separately available.
+All available stocks are evaluated with the same 84 core analytics. Eligible categories receive equal overall weight; unsupported categories are excluded with reasons. Broader company-specific archived sentiment participates where sufficient actual evidence exists. Missing broker targets, annual financial statements or indicator warm-up are not fabricated. Ratings are historical research measures, not predictions.
+
+NEW: AUTOMATIC LOCAL HISTORY STORAGE
+On opening, the app checks browser IndexedDB and automatically saves the published real histories in the background with two bounded download workers. The hosted edition downloads the history index and missing/changed stock files from its static website. Unchanged histories are reused. The self-contained local HTML saves its included histories without needing internet. Progress, source age, quota failures, pause/resume and selected-stock saved-date/bar inspection are available under Long-term price storage & automatic updates.
+Compatible newer daily rows are merged by date; corrected rows replace earlier values instead of being duplicated. Earlier locally retained dates outside a rolling publisher window remain available. A provider, split-event or adjustment-basis change does not splice incompatible price bases: the active series is replaced and a separate previous revision is retained. Two prior revisions are tracked per active stock. Source checksums and the published semantic asset fingerprints are verified. Older snapshots cannot overwrite newer retained records.
+The app restores newer saved snapshot metadata and compatible cached core histories on reopening. Storage is specific to this browser/profile/origin; private browsing, browser cleanup, quota, eviction or a browser that denies storage can prevent persistence. In that case the included snapshot still works and the app explains the failure. Keep backups. Export saved histories / Import saved histories preserve locally retained series and separate revisions; portable backups do not import a data-source website setting, and source identity is not authenticated by checksums. Export data update transfers the publisher snapshot/archive; Download app saves the complete included current publisher archive. A local-history backup is the appropriate backup for locally retained older dates/revisions.
+
+AUTOMATIC UPDATES / LOCAL EDITION
+The web edition uses its own static website by default. It checks status every 15 seconds and downloads a newer published snapshot only when its version advances. This queues missing/changed histories and persists added/corrected data. Core data and history manifests must match; mixed or corrupt versions retain previous valid local data.
+For automatic online updates from Desktop/Meridian.html, enter the URL of your published Meridian Website under Published data website. It is a static website URL, not an API key. A local file cannot discover a newer web deployment on its own. HTTPS or a loopback HTTP preview is accepted; embedded URL credentials and insecure remote HTTP are rejected. Cross-origin browser access must actually be allowed by that static host. Emptying the setting returns to local-only behavior. Closed/offline apps cannot receive new data.
+The included optional publisher prepares upstream data separately from the delivered app. Full price runs rotate oldest NYSE/Nasdaq histories with a 500-request budget per exchange and retain valid cached data. The free GitHub workflow's full-price triggers are hourly weekdays 14–23 UTC; actual source data may be daily, delayed or unavailable. News/social/analyst research is gated to midnight, 4 AM, 8 AM, noon, 4 PM and 8 PM New York. Free scheduled jobs can be late. The workflow has NOT been deployed in this session. Automatic browser checks do not create new upstream observations if the static publisher has not published them.
+
+REAL-TIME LIMIT — VERIFIED, NOT ASSUMED
+No direct real-time stock feed was verified under the key-free/no-backend/no-proxy constraints. Direct browser requests from Chrome to Yahoo's AAPL 1-minute chart, Nasdaq's public screener and Stooq's daily CSV all failed to return a browser-readable response. See direct-source-verification.json. No proxy, copied credentials or visitor key was introduced. Current custom price analytics use real, dated daily OHLCV observations; the history update index explicitly declares frequency daily / realTime false. A 15-second refresh is a check for newer files, not a real-time quote stream or a maximum 15-minute delay guarantee. Untimed quote-mirror values are not turned into invented OHLCV bars.
+Individual price sessions differ. Old core index/benchmark observations remain dated and stale for intraday use; newly captured stock bars may have later dates. Comparisons use actual common dates and can shorten. Most price/volume history comes from captured public Yahoo chart data; SLQT uses Nasdaq’s public historical table with an unverified adjustment policy. Histories are normally up to ten years with shorter IPO records; alternate maximum-range requests recovered several source histories. Historical caps/membership are not provided. Current roster/caps used retrospectively introduce survivorship and weighting bias.
+
+REMAINING LIMITS
+Every stock in the captured NYSE stock roster now has validated real history. SLQT was recovered from Nasdaq’s public historical table after Yahoo’s primary and alternate-range responses were insufficient. Its as-reported adjustment policy remains unverified and is disclosed per source. 6 NYSE and 27 Nasdaq histories lack sufficient rating warm-up. See the exact per-stock reports. These are not neutral ratings.
+Social/news sources remain sampled: dated Tradestie WallStreetBets periods (response dates not echoed), explicitly labeled Stocktwits tagged posts and a disclosed English headline lexicon. They are not complete platforms or reliable forecasts. X, Facebook, Instagram and TikTok remain unconnected. Analyst distributions/medians and fundamentals absent from providers remain unavailable. No price feed, source refresh, publisher schedule, browser-storage durability or data-delay ceiling is guaranteed.
+
+DESIGN / DISTRIBUTION / VERIFICATION
+Solar Flare uses emerald #00D26A, scarlet #FF3B30, orange #FFAD00, yellow #FFEF00 and lime #B2FF00; daily neutral is gray and missing values are hatched. Delivered Desktop is one losslessly optimized, self-contained HTML file, with a custom app-icon shortcut for installed Edge/Chrome. Website uses per-stock compressed histories and checksum-verified archive parts. See FREE-HOSTING.txt; GitHub Pages is the recommended free static option. Cloudflare's 25 MiB asset limit can reject the large inline snapshot/index.
+349 automated checks across 18 suites cover calculations, every captured stock's loaded-or-exception status, eligible-category weights, archive integrity, durable storage, append/correction rules, adjustment revisions, backup restoration, stale-version protection, source failures and palette contrast. Browser checks verify a real NYSE stock's charts/rating, saved bars across reload, skipped unchanged downloads and missing-data disclosures. Saved edition file hashes are checked after packaging. See TEST-REPORT.txt.
+
+CURRENT COLOR SELECTION
+MarketWatch-style light gray #E0E4E8 at the center, with retained bright emerald #00D26A and bright scarlet #FF3B30. Ratings interpolate red (0) through gray (50) to green (100), with no orange/yellow/lime rating transitions. Daily changes use the same scale over -1% to +1%, with a gray near-zero band and separate missing-data hatching.
+
+2026-11-17 ECONOMIC RESEARCH STUDIO / MERIDIANSCRIPT v1.0
+Right panel: direct key-free CNBC market/economy RSS checked each minute on an active page; source publication/check dates and failures shown. Company headline matching is incomplete and dated company-news samples may supplement it. Direct headlines do not change the four-hour research-rating publication schedule.
+Economic studio: economic-lab.html, 68 real FRED histories (315598 source rows), selectable charts, native/indexed/%/log scales, transforms, timeframes, separate/overlay panels, domain-anchored trend lines/levels/rectangles/text, keyboard point placement, undo/redo, SVG export, local projects, script and CSV import/export. Click Economic studio in the desktop app to open its embedded self-contained copy; a separate HTML is also supplied. Download studio makes another self-contained file.
+MeridianScript v1.0 is an original interpreted research language, with Python-like functions/loops/conditions and vector series/math/plotting; resource limits and worker termination protect the UI. No JavaScript eval, network or page access is exposed by the interpreter. See MERIDIANSCRIPT-v1.0.md.
+FRED public CSV collection needs no provider key but actual direct browser reads failed CORS verification. New economic observations require CSV import or a newer published static snapshot. Existing histories remain available offline. The complete FRED catalog is linked, not copied; custom CSVs extend the 68-series library. Revised macro data cannot support publication-aware backtesting. No host or scheduled publisher was deployed.
+377 automated checks passed across 19 suites; Chrome real-data plots, news, annotations, CSV validation, project roundtrip and phone layout checked. Desktop file launch remains unverified.
+
+2026-11-17 LOCAL RESEARCH DESK RELEASE
+All ten research workflows are now included: watchlists, advanced/coded screens, local alerts/history, BLS/FOMC/Nasdaq calendar, holdings analysis/rebalancing, company financial research, linked saved workspaces, future-hidden price replay, research notebook, and enhanced MeridianScript editor. See RESEARCH-DESK-GUIDE.txt for limits and CSV formats. New runtime dependencies: none. Provider keys/accounts: none. Publication: local only.
+413 automated checks across 20 suites passed. Chrome tests covered numeric and coded screens, nonduplicate alerts, actual calendar events, portfolio and rebalance calculations, company data, workspace restore/linked pins, replay, notebook chart capture, typed script inputs/debug trace, completion/library, research backup review/restore, persistence and 390px layouts. Direct desktop double-click remains unverified; this release does not claim that check passed.
+Personal holdings/notes/imports remain local browser data and are not embedded in public release snapshots. Local alerts cannot run after the app closes. Portfolio history reconstructs current quantities without dividends or actual trading cash flows. Missing data stays unavailable.
+
+FINAL WORKFLOW VERIFICATION
+Chrome: same-app page navigation, focused examples, forecast comparison, NY dates, real-data bench, statistical overlays, breadth/basket graphs, company sentiment, 390px responsive views, source disclosures and restored index defaults passed. Standalone download includes all three tool pages and 5,659 archived histories in 118 chunks; private imported test content was excluded. 472 automated checks passed. Desktop file double-click and other-browser/offline-restart checks remain unverified as disclosed.

@@ -1,0 +1,2 @@
+c = stock("CURRENT", "close")
+plot(pct_change(c, input("Bars", 20)), "Trailing return %", "#246cdb")

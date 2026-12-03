@@ -1,0 +1,3 @@
+import fs from 'node:fs/promises';import path from 'node:path';
+export const safeJS=text=>text.replace(/<\/script/gi,'<\\/script');
+export async function researchSources(output){const read=async f=>safeJS(await fs.readFile(path.join(output,f),'utf8'));const engine=await read('research-labs-engine.js'),gate=await read('source/research-context.js'),product=await read('product-engine.js'),script=await read('meridianscript.js');const vintages=(await fs.readFile(path.join(output,'economic-vintages.json'),'utf8')).replaceAll('<','\\u003c');return {engine,gate,product,script,prelude:'<script id="research-vintage-data" type="application/json">'+vintages+'</script><script id="meridian-research-engine">'+engine+'</script><script id="meridian-research-gate">'+gate+'</script>'}}

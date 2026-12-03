@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "checkedAt": "2026-11-17T04:10:24.070Z",
+  "results": [
+    {
+      "id": "daily-prices",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=5d&interval=1d",
+      "checkedAt": "2026-11-17T04:10:23.603Z",
+      "ok": true,
+      "status": 200,
+      "bytes": 1728,
+      "elapsedMs": 358,
+      "scope": "Publisher-side request only; browser CORS and future availability are not implied."
+    },
+    {
+      "id": "stocktwits",
+      "url": "https://api.stocktwits.com/api/2/streams/symbol/AAPL.json",
+      "checkedAt": "2026-11-17T04:10:23.651Z",
+      "ok": true,
+      "status": 200,
+      "bytes": 125541,
+      "elapsedMs": 225,
+      "scope": "Publisher-side request only; browser CORS and future availability are not implied."
+    },
+    {
+      "id": "reddit-sample",
+      "url": "https://tradestie.com/api/v1/apps/reddit",
+      "checkedAt": "2026-11-17T04:10:23.652Z",
+      "ok": true,
+      "status": 200,
+      "bytes": 3067,
+      "elapsedMs": 272,
+      "scope": "Publisher-side request only; browser CORS and future availability are not implied."
+    },
+    {
+      "id": "reddit-attention",
+      "url": "https://apewisdom.io/api/v1.0/filter/all-stocks/page/1",
+      "checkedAt": "2026-11-17T04:10:23.653Z",
+      "ok": true,
+      "status": 200,
+      "bytes": 12478,
+      "elapsedMs": 327,
+      "scope": "Publisher-side request only; browser CORS and future availability are not implied."
+    },
+    {
+      "id": "company-news",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=AAPL&region=US&lang=en-US",
+      "checkedAt": "2026-11-17T04:10:23.654Z",
+      "ok": true,
+      "status": 200,
+      "bytes": 12523,
+      "elapsedMs": 415,
+      "scope": "Publisher-side request only; browser CORS and future availability are not implied."
+    },
+    {
+      "id": "cnbc-news",
+      "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+      "checkedAt": "2026-11-17T04:10:23.654Z",
+      "ok": true,
+      "status": 200,
+      "bytes": 20499,
+      "elapsedMs": 340,
+      "scope": "Publisher-side request only; browser CORS and future availability are not implied."
+    },
+    {
+      "id": "analysts",
+      "url": "https://api.nasdaq.com/api/analyst/AAPL/targetprice",
+      "checkedAt": "2026-11-17T04:10:23.655Z",
+      "ok": true,
+      "status": 200,
+      "bytes": 1762,
+      "elapsedMs": 360,
+      "scope": "Publisher-side request only; browser CORS and future availability are not implied."
+    }
+  ]
+}

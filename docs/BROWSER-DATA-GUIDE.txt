@@ -1,0 +1,199 @@
+ATLAS 09 MATCHED-CANVAS REVISION — 29 NOVEMBER 2026
+The reference and live app were compared at the same 1504 × 904 desktop canvas.
+This revision replaces the prior small type and light blue card treatment with
+larger condensed typography, restrained dark surfaces, consistent line icons,
+a compact map header and tool menus, and better chart/card proportions.
+The font and its full license are embedded locally; no web-font request is needed.
+Overview controls and provenance are retained below or in explicit menus. The
+map preserves actual constituent/cap weights, sector zoom and stock navigation.
+Stock Analysis has a compact quote header, a study selector, real volume bars,
+numeric research ratings and actual FY fundamentals. Settings remain accessible.
+Economics has a single selector row, a wide chart, observation cards and context.
+Strategy Lab has code beside a real hypothetical ten-year example, results and
+local saved/example projects. Buy-and-hold is labeled a price-only reference.
+The label-observer loop found in QA is fixed and has a regression check.
+Final interactive visual sign-off of this revision is pending Windows being
+unlocked; do not confuse the earlier release's visual checks below with this one.
+This supersedes earlier layout dimensions and chart-tab descriptions.
+
+ATLAS 09 STRUCTURAL REBUILD — 29 NOVEMBER 2026
+This release replaces the three active theme modules with one application
+composition and one maintained Atlas design system. Older component mechanics
+remain isolated in a lower CSS layer. This supersedes earlier layout dimensions.
+The desktop shell uses a 240px rail, a 64px app bar, a bounded 1560px workspace,
+16px card spacing, readable navigation, and proportioned summary cards.
+Overview has a cap map beside compact Fear & Greed, breadth and sector-relative
+cards. Stock Analysis has a company quote header, study tabs, real eligible volume,
+compact numeric category scores and current-window key figures. Full analytics
+and source limitations remain accessible in expandable sections.
+Economics and Strategy Lab use rebuilt HTML templates. Economics has a wide chart,
+actual observation cards and side-by-side context/latest-source panels. The lab
+places the editor beside real results and saved local experiments.
+All 12 routes were checked in Chrome at desktop and 390px mobile width. Company
+search opened AAPL; an example ran on 11,583 real source bars. Ideas examples were
+loaded and excluded from forecast consensus; mobile routing and the news drawer
+worked. No page-level horizontal overflow was found. Empty/missing values remain
+explicitly unavailable. Emerald #00D26A and scarlet #FF3B30 are preserved.
+Data collection remains browser-only, key-free and direct-source. Existing source
+licensing, delays, stale-data warnings and local-only statement restrictions apply.
+Local copies are updated; no GitHub publication is part of this rebuild.
+
+ATLAS 09 LAYOUT REFINEMENT — 29 NOVEMBER 2026
+The layout now follows mockup 09 structurally: a single 56px app bar, compact
+180px grouped rail, a concise heading and common 12px card gaps / 11px corners.
+Index cards include sparklines of real last-35-observation closes (or fewer when
+history is shorter), not generated examples. Their trend can differ from day change.
+Full source dates remain inspectable. Positive emerald and negative scarlet remain.
+Stock Analysis defaults to one visible selected study; its tabs and All charts
+expose all selected studies. Actual eligible category scores and current-window
+figures appear beside the chart. Detailed ratings remain below. Header search opens
+the selected company's analysis; comparisons use the explicit Compare control.
+Economics uses a wide chart canvas with an expandable series picker and drawing
+tools. Strategy Lab places code and real results side by side, stacking on mobile.
+News remains available through the News drawer. Refresh, pause, imports, exports,
+historical lens and layout reset are in My workspace. Disclaimers stay at page top.
+Standalone HTML export resets the live layout wrappers before reinitialization.
+This is a local UI release across all three editions. No GitHub publication.
+Data-source, timing, licensing and eligibility limits in the guide still apply.
+
+ATLAS CARDS UI RELEASE — 29 NOVEMBER 2026
+Selected direction: option 09, Atlas Cards. Shared navy cards, softer spacing,
+concise page titles and consistent controls across all research pages. Positive
+emerald #00D26A and negative scarlet #FF3B30 remain unchanged.
+
+Desktop navigation is grouped in one sidebar. Smaller screens use an accessible
+page selector. Header search finds captured listings and opens stock analysis,
+with arrow-key / Enter selection, Escape dismissal and explicit empty results.
+Major index summaries appear above the market-cap map. Full historical index,
+exchange and sector charts remain below. The map retains sector zoom and filters.
+Personal-use / education / not-investment-advice notice remains at the top of each
+page; full disclosures expand on demand. Dated-data status stays visible, with
+details for source failures and freshness. Historical coverage is in Data & Sources.
+This is a local release; no GitHub push or public deployment was performed.
+Existing key-free source restrictions, eligible rating rules, storage and update
+schedules are unchanged. Browser-open collection only; no background closed-app feed.
+
+MIDNIGHT OBSERVATORY RELEASE — 28 NOVEMBER 2026
+The entire app now uses Midnight Observatory, including embedded research pages.
+Bright emerald #00D26A and scarlet #FF3B30 retain their positive/negative meaning.
+Source, storage and update controls are grouped under Data & Sources. Side rails
+hide on narrower screens; data/workspace actions and the historical lens collapse.
+
+CURRENT AUTOMATIC SOURCE CAPABILITIES (supersedes older source descriptions)
+S&P 500 and Nasdaq Composite daily closes, plus sampled Dow closes, update from
+History of Market with linked attribution (numeric data CC BY 4.0). Dow observations
+are sampled, recently weekly. Missing OHLCV values are never fabricated. Index
+close comparisons can be newer than OHLC-dependent studies. NYSE Composite still
+uses its dated baseline; no verified new browser feed is connected for it.
+https://historyofmarket.com/license/
+
+Annual, quarterly and TTM income statements, balance sheets and cash flows update
+from Quotelinks on PRIVATE LOCAL origins only. Its terms prohibit public apps from
+offering this data to others, even for free. Therefore the public website disables
+this adapter and retains its dated SEC baseline. No full-statements public-browser
+source has been verified and licensed for this release. 39 fields are validated;
+missing values stay missing. Derived and approximate fields are identified.
+https://www.quotelinks.com/tos.html
+
+Analyst consensus updates from US Markets Today with attribution: count, average,
+median, low/high and source date where supplied. NVDA returned HTTP 200 with CORS
+in Chrome; AAPL timed out. Outages retain clearly dated previous captures. Coverage
+is not guaranteed for all tickers. Expired opinions are excluded from current ratings.
+https://usmarketstoday.com/docs
+
+The browser fetches, validates, calculates and saves observations in IndexedDB.
+No visitor keys, proxy, collection backend or Alpaca. Index manifests are checked
+every 15 seconds while open; unchanged datasets are not downloaded again. Statements
+and analyst captures use four-hour New York slots with paced queues and backoff.
+An open browser is required; reopening catches up. Download and source dates are
+distinct. New financial revisions become eligible on first observation, not backdated.
+Daily/sampled publication is not a real-time or guaranteed 15-minute service.
+Local and hosted origins have separate storage. Export backups before clearing it.
+
+Personal portfolio and education only. Not investment advice. Ratings, forecasts,
+sentiment and experimental associations are uncertain and are not recommendations.
+
+MERIDIAN — BROWSER-ONLY DATA COLLECTION · 28 NOVEMBER 2026
+
+Personal portfolio and education only. Not investment advice. Ratings, sampled
+sentiment, forecasts and historical associations are not trading recommendations.
+
+ARCHITECTURE
+The browser downloads, validates, calculates, schedules and stores observations.
+No visitor API keys, sign-ins, data proxy, native collector, cloud publisher or
+paid hosting was added. The existing Windows icon serves static app files only
+on loopback; it does not fetch provider data. A normal HTTP(S) origin is required
+by the tested price provider. Double-clicking the HTML file is an offline fallback.
+
+WHAT UPDATES AUTOMATICALLY
+* Stock/ETF daily OHLCV: selected instruments checked every 15 seconds; the full
+  captured company universe uses a paced queue on launch and every four hours.
+  Daily bar publication latency is unknown; not a verified real-time/15-minute feed.
+* Price-derived company ratings and current-cap weighted baskets: recalculated
+  from downloaded observations, subject to coverage and continuity checks.
+* Company news: real dated public article metadata selected by Stock Analysis.
+  Video-only IDs, unsafe URLs, future/undated items and duplicates are excluded.
+  Scores require a ticker/company-name/known-alias headline match; conservative
+  matching may miss relevant stories. Unmatched items stay in the raw archive.
+* Social: a real public hashtag sample from Mastodon.social. English only for the
+  transparent English word-list model. Reposts, private/sensitive posts and unknown
+  languages are excluded. This is not all Mastodon, Reddit, Stocktwits or X.
+* Quarterly revenue, net earnings and YoY growth: provider fiscal labels, USD.
+  Exact period ends and publication dates are not supplied. These summaries are
+  separate from annual SEC facts, book value, share counts and valuation ratios.
+* Treasury 1-month, 3-month, 2-year and 10-year daily nominal yields: Federal Reserve
+  H.15 through the public DBnomics mirror. Identity/frequency/units are checked;
+  only newer periods append. The tested mirror ended Nov 9 versus the included
+  FRED baseline ending Nov 25: newer included values were correctly retained.
+
+COMPANY/ECONOMIC SCHEDULE
+On launch, selected companies and mapped economics are checked. Background company
+coverage defaults to the S&P 500; choose selected only or all captured companies
+in Browser data centre. Checks repeat at 00:00, 04:00, 08:00, 12:00, 16:00 and
+20:00 America/New_York, including daylight-saving changes. Two category requests
+at most run at once, with pacing, deduplication and per-provider backoff. Prices
+have their own separately paced queue. Large universes take time to finish.
+Pause/offline/custom-import states stop new requests. Already-started requests may
+finish. Closing the browser stops all work; reopening/reconnecting catches up.
+Successful checks, publication dates, fiscal labels and observation dates are
+separate. A successful request is never evidence that the provider is current.
+
+SENTIMENT AND RATINGS
+Each provider sample is one indicator. Current company ratings use a fixed trailing
+seven-day publication window and require a current four-hour collection slot,
+three unique items and at least two English word-list matches. Display windows
+are independently adjustable. Categories have equal overall weight; missing
+categories have no weight. Analyst opinions expire independently from news.
+The daily chart reconstructs trailing seven-day text tone at observed publication
+dates; it is not point-in-time historical evidence. First-seen timestamps and
+four-hour captured score records are retained separately. Limited samples, lexical
+ambiguity, duplicated syndication and hashtag ambiguity constrain interpretation.
+
+SAVING
+Downloaded observations and check receipts persist in IndexedDB in this browser
+profile/origin. They are not written into the app installation directory: browsers
+do not have silent arbitrary filesystem access. Desktop loopback, website and file
+URLs have separate storage; a different browser/profile also has separate storage.
+Old publication items, first-seen times and financial revisions are retained.
+Export saved category observations in Browser data centre for a separate JSON
+backup. This category export is an archival file; automatic category-backup import
+is not implemented. Price-history export/import remains available separately.
+Persistent-storage requests can reduce eviction risk; browsers may still clear
+data. Nothing is sent to a Meridian backend. Providers receive public symbols and
+normal browser requests, never private holdings or credentials.
+
+OTHER REMAINING LIMITS
+Other economic series and Reddit/Stocktwits/X/Facebook/Instagram/TikTok retain
+dated captures where no verified working browser adapter exists. No dates or
+coverage are invented. See the current capability notice above for new sources.
+
+VERIFICATION
+Normal Chrome browser CORS requests, without keys/proxy, returned HTTP 200 for
+company news, quarterly financials, Mastodon.social and DBnomics. The integrated
+dashboard downloaded company samples, excluded insufficient social evidence, saved
+successful checks locally, and retained newer FRED data over the lagging mirror.
+See BROWSER-DATA-QA.json and AUTO-UPDATE-QA.json for exact tests and limitations.
+
+Final regression evidence: 626 checks passed across 30 suites; two added company-
+matching checks passed in the expanded 27-check category suite (628 effective
+checks). Browser restart and on-disk category export were verified.

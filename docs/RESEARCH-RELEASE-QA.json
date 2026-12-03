@@ -1,0 +1,107 @@
+{
+  "version": "2026.11.28-automatic-updates-v1",
+  "preparedAt": "2026-11-28T17:10:04.630Z",
+  "status": "passed",
+  "checks": 599,
+  "suites": 29,
+  "evidence": {
+    "fullSuite": "Full 597-check run passed; the automatic-update suite expanded from 19 to 21 checks and passed again, along with focused release/storage verification.",
+    "latestResearchSuite": "Final generated release: 34 research-extension checks passed; final-research-tests.log",
+    "realAAPLRobustness": "9/9 parameter pairs eligible, 9 rolling later tests, 1,000 warm-up observations",
+    "latestReleaseSuite": "Final generated release: 27 lossless/release checks passed; final-release-tests.log",
+    "weightedOverview": "20 checks: actual-data transport, weighting, common dates, coverage, YTD, cutoff",
+    "automatic": "21 scheduler/date/merge/rate-limit/circuit-breaker checks; 31 storage checks; 27 final release checks"
+  },
+  "browserVerified": [
+    "Expanded sector headers and borders",
+    "Small sector zoom",
+    "Real BLS vintage comparison",
+    "Real-price transaction ledger",
+    "Real-data robustness worker",
+    "Frozen report calculation and downloaded HTML script validation",
+    "Guided exercise with source-derived answer",
+    "Historical cutoff hides current map/cards/news",
+    "Historical charts stop at cutoff",
+    "Economic Studio script uses captured UNRATE vintage",
+    "Studio source survives cutoff changes",
+    "Current-only Ideas is withheld under cutoff",
+    "Workspace restores 50-session EMA",
+    "375px layout has no horizontal overflow; side rails hidden",
+    "Final Ideas and Test Bench render without new embedded script errors",
+    "Final default AAPL robustness worker completes 9/9 eligible pairs and 9 rolling tests",
+    "Final heatmap screenshot saved; responsive override reset",
+    "Design 7 overview, actual index and exchange charts, sector benchmarks",
+    "MAX and coverage disclosures, 1D window, saved overview preferences",
+    "Historical cutoff excludes future chart observations and current gauges",
+    "390px viewport has no horizontal overflow",
+    "Chrome local website: updated daily heatmap, Fear & Greed 33.6 and breadth through November 27; source-date notice visible",
+    "Direct Chrome stock-history CORS response; null-origin price request rejected and disclosed",
+    "Native localhost desktop origin: 205 successful automatic source checks, zero failures; repeated SPY observation remained November 27",
+    "Native launcher loopback binding, HEAD, read-only methods, strict paths and encoded-traversal rejection"
+  ],
+  "limits": [
+    "Local release only: prior GitHub repository and Pages removed; no publisher recreated",
+    "3 partial BLS snapshots, 18 observations, not a complete ALFRED archive",
+    "Latest revised surviving stock history is not a certified point-in-time universe",
+    "Portfolio daily flow-adjusted TWR approximation; explicit dividend cash only",
+    "Forecast dates and identities are self-reported; examples excluded",
+    "15-second polling does not guarantee live prices",
+    "Custom histories use captured current company caps and surviving current rosters retrospectively; not historical-cap index reconstruction",
+    "Website index exceeds Cloudflare free per-asset size limit",
+    "Five provider histories returned insufficient data and retained their actual older timestamps",
+    "Social/news eligibility changes over time; requested Reddit periods are not echoed by provider",
+    "Windows Meridian.exe is a local-only static file host; directly opened HTML cannot access the verified price source",
+    "Official indexes, economics, company fundamentals and news/social/analyst automatic feeds remain unconnected where direct browser sources are unavailable",
+    "Daily bar availability does not establish real-time quotes or a maximum 15-minute delay",
+    "No work runs while the browser app is closed; large universe sweeps are paced and not instantaneous"
+  ],
+  "privateQAData": "Browser test entries remain confined to local preview origin; no portfolio holdings or browser storage copied into distributions",
+  "heatmapRedesign": {
+    "preparedAt": "2026-11-27T21:06:10.045Z",
+    "status": "passed",
+    "automatedChecksRerun": 103,
+    "suites": [
+      "42 market/interface checks",
+      "34 research-extension checks",
+      "27 release/lossless/offline checks"
+    ],
+    "browser": [
+      "Light rounded sector islands and compact toolbar visually reviewed",
+      "Sector zoom and sector overview navigation passed",
+      "Ratings mode and advanced settings disclosure passed",
+      "AAPL tile click opened AAPL analysis",
+      "375px layout has no horizontal overflow",
+      "Viewport override reset"
+    ],
+    "palette": "Existing bright emerald, bright scarlet and +/-1% change limits preserved"
+  },
+  "minimalHeatmap": {
+    "preparedAt": "2026-11-27T21:31:17.611Z",
+    "style": "White tiles, slim emerald/scarlet color accents, strong sector typography and loaded-source 30-close sparklines in large tiles",
+    "browser": "Rendered without errors; AAPL tile opens AAPL analysis; sector zoom and ratings mode verified",
+    "sourcePolicy": "Sparklines use only already-loaded real closes and display their last source date. No history is fabricated or additionally fetched for decoration."
+  },
+  "refresh": {
+    "prices": 5689,
+    "attempted": 5694,
+    "retainedFailures": 5,
+    "ratingEntries": 5673,
+    "economicSeries": 68,
+    "analystTargets": 498,
+    "coreSECCompanies": 5,
+    "latestIndexSession": "2026-11-27",
+    "stocktwitsEligible": 95,
+    "redditEligible": 52,
+    "newsEligible": 311,
+    "marketCapObservationDate": "Provider does not supply observation date; captured date is not verification"
+  },
+  "automation": {
+    "stockETF": true,
+    "entireDashboard": false,
+    "plainFilePriceFeed": false,
+    "windowsNativeStaticOrigin": true,
+    "noKeys": true,
+    "noProxy": true,
+    "noHostedPublisher": true
+  }
+}

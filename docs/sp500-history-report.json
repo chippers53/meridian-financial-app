@@ -1,0 +1,5038 @@
+{
+  "preparedAt": "2026-11-16T08:19:10.170Z",
+  "requested": 503,
+  "loaded": 503,
+  "failures": [],
+  "results": [
+    {
+      "symbol": "AOS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AOS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:39.349Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MMM",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MMM?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:39.397Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ABT",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ABT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:10.297Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ABBV",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ABBV?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:55.318Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ACN",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ACN?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:12.690Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ADBE",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ADBE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:40.213Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AES",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AES?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:40.776Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AMD",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AMD?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:53.324Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AFL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AFL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:40.823Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "A",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/A?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:41.287Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ABNB",
+      "observations": 1489,
+      "first": "2020-12-10",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ABNB?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:41.735Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "APD",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/APD?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:41.315Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ALB",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ALB?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:42.211Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AKAM",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AKAM?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:41.805Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ALGN",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ALGN?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:42.677Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ARE",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ARE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:42.351Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "LNT",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/LNT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:43.185Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ALLE",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ALLE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:42.793Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ALL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ALL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:43.298Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "GOOGL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T22:41:19.898Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "GOOG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GOOG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:04:11.429Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MO",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MO?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:44.036Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AMZN",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T22:41:19.691Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AMCR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AMCR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:44.401Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AEE",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AEE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:44.533Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AEP",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AEP?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:44.936Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AXP",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AXP?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:06.127Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AIG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AIG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:45.384Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AWK",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AWK?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:45.939Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AMT",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AMT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:45.437Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AME",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AME?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:46.478Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AMP",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AMP?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:45.946Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "APH",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/APH?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:08.298Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AMGN",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AMGN?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:04.316Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ADI",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ADI?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:08.061Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AON",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AON?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:47.108Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "APA",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/APA?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:47.238Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "APO",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/APO?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:47.576Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AAPL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T22:41:18.768Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AMAT",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AMAT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:59.515Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "APTV",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/APTV?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:48.347Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "APP",
+      "observations": 1404,
+      "first": "2021-04-15",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/APP?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:48.017Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ADM",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ADM?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:48.837Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ACGL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ACGL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:48.497Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ARES",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ARES?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:48.970Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ANET",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ANET?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:02.624Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AIZ",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AIZ?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:49.624Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AJG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AJG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:49.482Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ATO",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ATO?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:50.112Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "T",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/T?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:49.985Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ADSK",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ADSK?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:50.545Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ADP",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ADP?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:50.632Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AZO",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AZO?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:51.042Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AVY",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AVY?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:51.158Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "BKR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/BKR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:51.636Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AXON",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AXON?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:51.519Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "BAC",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/BAC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:57.779Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "BALL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/BALL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:52.040Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "BDX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/BDX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:52.592Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "BAX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/BAX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:52.447Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "BRK-B",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/BRK-B?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:52.721Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "BBY",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/BBY?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:53.099Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TECH",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TECH?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:53.266Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "BIIB",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/BIIB?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:53.555Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "BX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/BX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:54.032Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "BLK",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/BLK?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:10.058Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "BE",
+      "observations": 2089,
+      "first": "2018-07-25",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/BE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:54.511Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "XYZ",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/XYZ?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:54.059Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "BA",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/BA?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:55.022Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "BNY",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/BNY?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:54.581Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "BKNG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/BKNG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:55.153Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "BSX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/BSX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:55.484Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "AVGO",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:51.782Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "BMY",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/BMY?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:55.634Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "BRO",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/BRO?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:56.306Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "BR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/BR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:56.142Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "BG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/BG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:56.786Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "BF-B",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/BF-B?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:56.647Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CHRW",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CHRW?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:57.257Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "BXP",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/BXP?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:57.159Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CPT",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CPT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:57.733Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CDNS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CDNS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:57.603Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "COF",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/COF?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:58.071Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CAH",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CAH?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:58.209Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CARR",
+      "observations": 1674,
+      "first": "2020-03-19",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CARR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:58.686Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CCL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CCL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:58.589Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CASY",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CASY?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:59.192Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CVNA",
+      "observations": 2401,
+      "first": "2017-04-28",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CVNA?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:59.043Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CBOE",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CBOE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:59.669Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CAT",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CAT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:01.218Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CBRE",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CBRE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:07:59.820Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CDW",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CDW?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:00.227Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "COR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/COR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:00.320Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CNC",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CNC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:00.691Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CF",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CF?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:01.255Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CNP",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CNP?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:00.850Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CRL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CRL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:01.314Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "SCHW",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/SCHW?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:13.928Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CVX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CVX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:55.796Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CHTR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CHTR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:01.841Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CMG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CMG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:02.303Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CB",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CB?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:02.411Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CHD",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CHD?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:02.793Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CIEN",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CIEN?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:02.952Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CI",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CI?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:03.387Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CINF",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CINF?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:03.463Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CSCO",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CSCO?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:56.476Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CTAS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CTAS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:03.892Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CFG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CFG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:04.355Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "C",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/C?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:06.759Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CME",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CME?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:04.834Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CLX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CLX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:04.567Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "KO",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/KO?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:56.069Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CMS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CMS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:05.059Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CTSH",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CTSH?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:05.555Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "COHR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/COHR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:05.651Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "COIN",
+      "observations": 1405,
+      "first": "2021-04-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/COIN?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:05.990Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:06.182Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "FIX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/FIX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:06.658Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CMCSA",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CMCSA?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:06.454Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "COP",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/COP?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:12.954Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ED",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ED?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:07.204Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CEG",
+      "observations": 1211,
+      "first": "2022-01-19",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CEG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:07.661Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "STZ",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/STZ?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:07.259Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CPRT",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CPRT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:08.134Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "COO",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/COO?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:07.781Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CPAY",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CPAY?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:08.633Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "GLW",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GLW?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:08.255Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "COST",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/COST?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:55.535Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CSGP",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CSGP?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:08.736Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CRH",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CRH?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:09.230Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CRWD",
+      "observations": 1868,
+      "first": "2019-06-12",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CRWD?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:05.012Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CSX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CSX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:09.783Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CCI",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CCI?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:09.705Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CVS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CVS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:10.309Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CMI",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CMI?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:10.205Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DHR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DHR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:13.696Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DRI",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DRI?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:10.821Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DVA",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DVA?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:11.274Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DDOG",
+      "observations": 1799,
+      "first": "2019-09-19",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DDOG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:10.977Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DE",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:10.541Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DECK",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DECK?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:11.446Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DAL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DAL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:12.085Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DELL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DELL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:04.783Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DXCM",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DXCM?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:12.525Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DVN",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DVN?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:12.263Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "FANG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/FANG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:12.771Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DLR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DLR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:13.088Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DLTR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DLTR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:13.542Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:13.227Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "D",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/D?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:13.746Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DPZ",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DPZ?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:14.021Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DOV",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DOV?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:14.529Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DASH",
+      "observations": 1490,
+      "first": "2020-12-09",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DASH?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:14.203Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DOW",
+      "observations": 1926,
+      "first": "2019-03-20",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DOW?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:14.679Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DHI",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DHI?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:15.003Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DTE",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DTE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:15.210Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DUK",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DUK?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:15.472Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ETN",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ETN?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:15.963Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DD",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DD?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:15.746Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "EBAY",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/EBAY?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:16.221Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ECHO",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ECHO?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:16.449Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "EIX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/EIX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:16.940Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ECL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ECL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:16.684Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "EW",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/EW?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:17.121Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ELV",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ELV?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:17.401Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "EMR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/EMR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:17.902Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "EME",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/EME?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:17.571Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ETR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ETR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:18.075Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "EOG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/EOG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:18.416Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "EQT",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/EQT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:18.592Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "EFX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/EFX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:18.933Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "EQIX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/EQIX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:19.086Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ERIE",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ERIE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:19.439Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "EL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/EL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:19.914Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ESS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ESS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:19.588Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "EG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/EG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:20.091Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "EVRG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/EVRG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:20.404Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ES",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ES?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:20.893Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "P",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/P?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:20.534Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "EXE",
+      "observations": 1448,
+      "first": "2021-02-10",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/EXE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:21.346Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "EXC",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/EXC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:21.069Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "EXPD",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/EXPD?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:21.802Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "EXPE",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/EXPE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:21.572Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "EXR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/EXR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:22.035Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "XOM",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/XOM?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:54.315Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "FFIV",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/FFIV?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:22.504Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "FDS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/FDS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:22.618Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "FICO",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/FICO?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:23.011Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "FAST",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/FAST?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:23.093Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "FDX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/FDX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:23.596Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "FRT",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/FRT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:23.520Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "FDXF",
+      "observations": 120,
+      "first": "2026-05-27",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/FDXF?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:23.942Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "FERG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/FERG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:24.076Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "FITB",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/FITB?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:24.584Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "FIS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/FIS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:24.426Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "FSLR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/FSLR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:24.890Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "FE",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/FE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:25.087Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "FISV",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/FISV?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:25.327Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "FLEX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/FLEX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:25.550Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "F",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/F?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:25.845Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "FTNT",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/FTNT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:25.980Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "FOXA",
+      "observations": 1932,
+      "first": "2019-03-12",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/FOXA?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:26.456Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "FTV",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/FTV?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:26.362Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "FOX",
+      "observations": 1931,
+      "first": "2019-03-13",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/FOX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:26.872Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "BEN",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/BEN?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:26.971Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "GRMN",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GRMN?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:27.448Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "FCX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/FCX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:27.371Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "IT",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/IT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:27.850Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "GE",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:58.283Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "GEV",
+      "observations": 662,
+      "first": "2024-03-27",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GEV?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:05.891Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "GEHC",
+      "observations": 982,
+      "first": "2022-12-15",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GEHC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:28.208Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "GEN",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GEN?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:28.631Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "GNRC",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GNRC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:28.686Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "GIS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GIS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:29.217Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "GD",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GD?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:29.183Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "GM",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GM?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:29.679Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "GPC",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GPC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:29.752Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "GPN",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GPN?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:30.263Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "GILD",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GILD?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:06.520Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "GDDY",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GDDY?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:30.760Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "GL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:30.471Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "HAL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HAL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:31.274Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "GS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:02.411Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "HIG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HIG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:31.310Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "HAS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HAS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:31.769Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DOC",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DOC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:32.278Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "HCA",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HCA?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:31.847Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "HSY",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HSY?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:32.849Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "HSIC",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HSIC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:32.329Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "HLT",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HLT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:33.278Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "HPE",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HPE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:32.804Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "HONA",
+      "observations": 107,
+      "first": "2026-06-15",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HONA?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:33.574Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "HD",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HD?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:58.012Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "HRL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HRL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:34.079Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "HON",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HON?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:33.790Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "HWM",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HWM?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:34.587Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "HST",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HST?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:34.268Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "HUBB",
+      "observations": 2513,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HUBB?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:35.122Z",
+      "excludedRows": 1,
+      "reused": true
+    },
+    {
+      "symbol": "HPQ",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HPQ?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:34.811Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "HBAN",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HBAN?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:35.646Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "HUM",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HUM?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:35.413Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "HII",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HII?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:35.894Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "IBM",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/IBM?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:05.265Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "IEX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/IEX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:36.369Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "IDXX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/IDXX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:36.439Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ILMN",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ILMN?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:36.931Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ITW",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ITW?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:36.889Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "IR",
+      "observations": 2391,
+      "first": "2017-05-12",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/IR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:37.430Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "INCY",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/INCY?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:37.359Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PODD",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PODD?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:37.808Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "INTC",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/INTC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:58.514Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ICE",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ICE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:38.283Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "IBKR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/IBKR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:38.232Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "IFF",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/IFF?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:38.729Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "IP",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/IP?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:38.807Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ISRG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ISRG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:39.263Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "INTU",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/INTU?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:39.233Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "INVH",
+      "observations": 2461,
+      "first": "2017-02-01",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/INVH?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:39.735Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "IVZ",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/IVZ?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:39.741Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "IRM",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/IRM?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:40.263Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "IQV",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/IQV?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:40.214Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "JBL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/JBL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:40.765Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "JBHT",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/JBHT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:40.733Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "J",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/J?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:41.284Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "JKHY",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/JKHY?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:41.258Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "JCI",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/JCI?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:41.819Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "JNJ",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/JNJ?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:54.571Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "JPM",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/JPM?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:53.557Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "KDP",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/KDP?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:42.290Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "KEYS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/KEYS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:42.780Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "KEY",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/KEY?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:42.410Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "KIM",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/KIM?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:43.289Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "KMB",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/KMB?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:42.912Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "KKR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/KKR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:43.785Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "KMI",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/KMI?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:43.407Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "KHC",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/KHC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:44.204Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "KLAC",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/KLAC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:07.056Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "LHX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/LHX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:44.705Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "KR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/KR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:44.309Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "LH",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/LH?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:44.837Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "LRCX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/LRCX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:59.968Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "LVS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/LVS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:45.309Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "LDOS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/LDOS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:45.475Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "LEN",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/LEN?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:45.822Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "LII",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/LII?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:45.981Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "LLY",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/LLY?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:52.525Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "LIN",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/LIN?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:04.553Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "LYV",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/LYV?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:46.603Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "LMT",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/LMT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:46.867Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "LOW",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/LOW?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:47.379Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "L",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/L?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:47.075Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "LULU",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/LULU?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:47.516Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "LITE",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/LITE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:47.874Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "LYB",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/LYB?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:48.020Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MTB",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MTB?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:48.439Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MPC",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MPC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:48.573Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MAR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MAR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:48.942Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MRSH",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MRSH?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:49.077Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MLM",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MLM?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:49.466Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MAS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MAS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:50.027Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MRVL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MRVL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:49.604Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MA",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MA?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:55.084Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MKC",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MKC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:50.440Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MCK",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MCK?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:50.895Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MCD",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MCD?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:09.046Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MDT",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MDT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:51.034Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MRK",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MRK?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:57.537Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "META",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/META?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:52.000Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MET",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MET?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:51.707Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MTD",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MTD?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:51.828Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MGM",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MGM?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:52.220Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MCHP",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MCHP?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:52.310Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MU",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MU?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:53.820Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MSFT",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T22:41:19.128Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MAA",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MAA?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:53.054Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MRNA",
+      "observations": 1995,
+      "first": "2018-12-07",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MRNA?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:53.097Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MDLZ",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MDLZ?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:53.530Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MPWR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MPWR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:53.600Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MNST",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MNST?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:54.017Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MCO",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MCO?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:54.078Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:59.749Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MSI",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MSI?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:54.832Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MOS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MOS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:54.583Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "MSCI",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/MSCI?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:55.037Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "NDAQ",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/NDAQ?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:55.306Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "NTAP",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/NTAP?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:55.484Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "NFLX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/NFLX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:04.098Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "NWSA",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/NWSA?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:56.107Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "NEM",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/NEM?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:55.988Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "NWS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/NWS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:56.487Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "NEE",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/NEE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:11.990Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "NKE",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/NKE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:56.960Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "NI",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/NI?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:57.019Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "NDSN",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/NDSN?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:57.461Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "NSC",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/NSC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:57.564Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "NOC",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/NOC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:58.081Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "NTRS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/NTRS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:57.959Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "NRG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/NRG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:58.570Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "NCLH",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/NCLH?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:58.506Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "NVDA",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T22:41:19.405Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "NUE",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/NUE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:59.023Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "NVR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/NVR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:59.339Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "NXPI",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/NXPI?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:59.488Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ORLY",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ORLY?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:59.795Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "OXY",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/OXY?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:08:59.962Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ODFL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ODFL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:00.406Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "OKTA",
+      "observations": 2415,
+      "first": "2017-04-07",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/OKTA?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:00.273Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ON",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ON?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:00.898Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "OMC",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/OMC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:00.847Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "OKE",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/OKE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:01.357Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ORCL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ORCL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:56.963Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "OTIS",
+      "observations": 1674,
+      "first": "2020-03-19",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/OTIS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:01.655Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PCAR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PCAR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:01.860Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PLTR",
+      "observations": 1539,
+      "first": "2020-09-30",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PLTR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:56.265Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PKG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PKG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:02.134Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PANW",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PANW?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:02.169Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PH",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PH?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:02.698Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PYPL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PYPL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:03.183Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PAYX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PAYX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:03.031Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PEP",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PEP?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:08.775Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PNR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PNR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:03.542Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PCG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PCG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:04.129Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PFE",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PFE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:13.444Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PM",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PM?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:58.740Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PSX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PSX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:04.594Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PNC",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PNC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:05.107Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PNW",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PNW?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:04.669Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PPL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PPL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:05.637Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PPG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PPG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:05.187Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PFG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PFG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:05.678Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:56.736Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PGR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PGR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:06.181Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PLD",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PLD?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:06.479Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PRU",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PRU?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:06.751Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PTC",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PTC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:06.947Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PSA",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PSA?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:07.474Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PEG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PEG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:07.249Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "Q",
+      "observations": 265,
+      "first": "2025-10-27",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/Q?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:07.898Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PHM",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PHM?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:07.730Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "QCOM",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/QCOM?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:09.594Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "PWR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/PWR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:08.363Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DGX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DGX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:08.506Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "RL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/RL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:08.864Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "RJF",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/RJF?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:09.037Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "RDDT",
+      "observations": 666,
+      "first": "2024-03-21",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/RDDT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:09.289Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "O",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/O?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:09.579Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "REG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/REG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:09.840Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "RF",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/RF?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:10.297Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "REGN",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/REGN?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:10.120Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "RMD",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/RMD?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:10.751Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "RSG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/RSG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:10.602Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "RVTY",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/RVTY?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:11.120Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "HOOD",
+      "observations": 1331,
+      "first": "2021-07-29",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HOOD?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:11.242Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ROL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ROL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:11.753Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ROK",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ROK?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:11.617Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ROP",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ROP?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:12.144Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ROST",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ROST?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:12.272Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "RTX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/RTX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:01.965Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "RCL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/RCL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:12.620Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "SPGI",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/SPGI?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:13.072Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "CRM",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/CRM?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:11.759Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "SNDK",
+      "observations": 441,
+      "first": "2025-02-13",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/SNDK?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:13.349Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "SBAC",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/SBAC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:13.537Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "SLB",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/SLB?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:13.830Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "STX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/STX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:14.028Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "SRE",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/SRE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:14.316Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "NOW",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/NOW?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:14.462Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "SHW",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/SHW?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:14.831Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "SPG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/SPG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:14.990Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "SKYD",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/SKYD?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:15.303Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "SWKS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/SWKS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:15.434Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "SJM",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/SJM?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:15.865Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "SW",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/SW?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:15.939Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "SOLV",
+      "observations": 663,
+      "first": "2024-03-26",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/SOLV?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:16.397Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "SNA",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/SNA?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:16.378Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "LUV",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/LUV?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:16.915Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "SO",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/SO?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:16.898Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "SBUX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/SBUX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:17.379Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "SWK",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/SWK?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:17.407Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "STT",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/STT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:17.865Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "STLD",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/STLD?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:17.908Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "SYK",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/SYK?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:18.429Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "STE",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/STE?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:18.371Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "SMCI",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/SMCI?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:18.836Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "SYF",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/SYF?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:18.890Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "SYY",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/SYY?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:19.381Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "SNPS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/SNPS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:19.295Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TMUS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TMUS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:10.768Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TROW",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TROW?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:19.857Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TTWO",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TTWO?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:20.115Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TPR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TPR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:20.328Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TRGP",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TRGP?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:20.624Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TGT",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TGT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:20.815Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TEL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TEL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:21.097Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TDY",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TDY?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:21.256Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TSLA",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:52.204Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TER",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TER?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:21.597Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TPL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TPL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:22.110Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TXN",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TXN?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:00.725Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TXT",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TXT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:22.370Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TMO",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TMO?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:02.865Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TJX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TJX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:22.909Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TKO",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TKO?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:22.935Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TSCO",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TSCO?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:23.474Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TT",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:23.450Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TDG",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TDG?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:23.946Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TRV",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TRV?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:23.979Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TFC",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TFC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:24.480Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TRMB",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TRMB?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:24.400Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TYL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TYL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:24.940Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TWLO",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TWLO?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:24.850Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "TSN",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TSN?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:25.419Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "USB",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/USB?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:25.460Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "UDR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/UDR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:25.970Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "UBER",
+      "observations": 1890,
+      "first": "2019-05-10",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/UBER?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:25.861Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ULTA",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ULTA?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:26.362Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "UNP",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/UNP?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:11.029Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "UPS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/UPS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:27.061Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "UAL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/UAL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:26.826Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "URI",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/URI?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:27.458Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "UNH",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/UNH?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:57.284Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "VLO",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/VLO?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:28.421Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "UHS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/UHS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:28.216Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "VEEV",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/VEEV?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:28.914Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "VTR",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/VTR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:29.130Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "VLTO",
+      "observations": 782,
+      "first": "2023-10-04",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/VLTO?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:29.580Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "VRSN",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/VRSN?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:29.760Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "VRSK",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/VRSK?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:30.163Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "VZ",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/VZ?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:09.298Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "VRTX",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/VRTX?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:30.848Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "VRT",
+      "observations": 2083,
+      "first": "2018-08-02",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/VRT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:31.006Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "VTRS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/VTRS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:31.493Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "VICI",
+      "observations": 2230,
+      "first": "2018-01-02",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/VICI?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:31.574Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "VST",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/VST?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:32.120Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "V",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/V?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:54.051Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "VMC",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/VMC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:32.744Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "VMRK",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/VMRK?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:32.383Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "VYLR",
+      "observations": 32,
+      "first": "2026-10-01",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/VYLR?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:32.855Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "WRB",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/WRB?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:33.388Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "WAB",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/WAB?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:34.033Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "GWW",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GWW?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:33.473Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "DIS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DIS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:07.608Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "WMT",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/WMT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:28:53.107Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "WAT",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/WAT?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:34.724Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "WM",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/WM?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:34.867Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "WEC",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/WEC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:35.410Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "WFC",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/WFC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:03.333Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "WST",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/WST?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:36.081Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "WELL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/WELL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:11.542Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "WDC",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/WDC?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:36.294Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "WY",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/WY?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:36.784Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "WMB",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/WMB?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-15T23:29:12.233Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "WSM",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/WSM?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:37.057Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "WDAY",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/WDAY?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:37.889Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "WTW",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/WTW?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:37.721Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "XEL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/XEL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:38.621Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "WYNN",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/WYNN?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:38.348Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "XYL",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/XYL?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:38.969Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "YUM",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/YUM?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:39.219Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ZBRA",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ZBRA?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:39.559Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ZBH",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ZBH?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:39.897Z",
+      "excludedRows": 0,
+      "reused": true
+    },
+    {
+      "symbol": "ZTS",
+      "observations": 2514,
+      "first": "2016-11-14",
+      "last": "2026-11-13",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/ZTS?range=10y&interval=1d&events=splits",
+      "pricesFetchedAt": "2026-11-16T06:09:40.248Z",
+      "excludedRows": 0,
+      "reused": true
+    }
+  ]
+}

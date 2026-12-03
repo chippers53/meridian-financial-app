@@ -1,0 +1,33 @@
+MERIDIAN — FREE STATIC HOSTING
+The Website edition is plain HTML/CSS/JavaScript plus public static data. Visitors need no API key, sign-in, backend or installed runtime.
+
+RECOMMENDED: GITHUB PAGES
+1. Create a free public GitHub repository for this personal portfolio demo.
+2. Add the CONTENTS of Website/ to the repository root, including .nojekyll, histories/ and history-parts/. Keep paths unchanged.
+3. In repository Settings > Pages, choose Deploy from a branch, main, / (root), then save.
+4. Open the Pages URL after deployment. Check the source dates and stale-data disclosure. Select Nasdaq-listed equities, browse the complete captured stock roster, or search a ticker to load its compressed real history.
+5. Download app builds a complete standalone HTML from the published data and checksum-verified archive parts. The huge prebuilt desktop HTML is deliberately not duplicated in Website/. Desktop/Meridian.html is the ready-made local copy.
+6. Replace files with a newer Website export to publish new data. The browser checks static status/data every 15 seconds. This does not make upstream prices live or guarantee any maximum delay.
+
+LIMITS / SIZE
+The hosted price files are independently compressed; archive download parts stay under 15 MB. No runtime proxy is used. Keep the FULL Website folder for offline-update exports; selecting individual price charts needs only their own history file.
+GitHub Pages currently caps a published site at 1 GB and has a 100 GB/month soft bandwidth limit. This personal portfolio edition is measured after packaging in HOSTING-SIZE.json. Check limits if adding more datasets.
+https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
+Cloudflare Pages has a 25 MiB individual asset limit. This release compresses the index, data and research payloads; check the actual HOSTING-SIZE.json rather than assuming compatibility.
+https://developers.cloudflare.com/pages/platform/limits/
+
+OPTIONAL DATA PUBLISHER
+Development contains the source preparation tools and .github/workflows/pages.yml. They run separately from the delivered application and use key-free public sources, with bounded requests, retained caches, explicit exceptions and rate-limit stops. Publisher hosting/workflow accounts are yours; visitors never need provider credentials. The workflow prepares compressed static hosting assets. Nasdaq refreshes rotate the oldest captured histories with a 500-request budget per full run; newer prices are not guaranteed for all stocks at each publication. Current captured membership may change. Research runs at the four-hour New York boundaries, best-effort. The workflow has not been deployed in this session.
+Large generated full history-archive.json and meridian-standalone.html can exceed GitHub's normal individual-file limit; they are local/build outputs, not files to commit for branch-based Website hosting. Keep the final Desktop and Development copies locally. Use Website for a straightforward static deployment.
+
+LOCAL / NO SERVER
+Double-click Desktop/Meridian.html in a current Chrome, Edge or Firefox browser. All included histories and ratings work without internet. Source updates require importing a newer data update or obtaining the newer standalone HTML. Offline apps cannot collect new data while closed or disconnected.
+LONG-TERM DATA UPDATES IN THIS RELEASE
+The app automatically saves the included/published daily histories to browser IndexedDB on opening. It downloads missing or changed stock histories in the background, retains compatible older dates, and applies corrections. Source checksums, semantic history fingerprints and snapshot versions are checked. Progress, pause/resume, saved-stock inspection and portable saved-history backups are under Long-term price storage & automatic updates.
+
+The hosted edition uses its own Website address. In the standalone Desktop edition, enter your published static Website URL to enable automatic internet checks. No API key is needed. The static host must permit browser reads from the local file origin; GitHub Pages normally supplies public static access. Browser checks are every 15 seconds, but fresh upstream observations only arrive when the separate data publisher publishes them. A closed/offline app cannot collect new observations.
+
+The direct provider browser checks did not verify a real-time stock feed. The current history index explicitly declares daily observations / realTime false. Do not describe the 15-second check as real-time quotes or a maximum 15-minute data delay. Source dates, missing inputs and stale warnings remain visible. The publisher workflow is included but has not been deployed in this session.
+
+OPTIMIZED RELEASE
+Website/index.html contains the losslessly compressed core snapshot. Website/data.json and research-data.json use a gzip-base64 JSON envelope decoded by the application; they are not plain raw snapshot documents. Development/data.json is the raw maintained source. Desktop/Meridian.lnk opens the included HTML using an installed Edge/Chrome app-style window. Browser installation of the website is optional and requires a successful initial online visit. Its offline shell does not imply that all website histories were already downloaded.

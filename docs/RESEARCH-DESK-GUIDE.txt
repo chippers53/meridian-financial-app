@@ -1,0 +1,41 @@
+MERIDIAN — LOCAL RESEARCH DESK
+
+Open Research desk from the header or left navigation. All ten tools are browser-only, key-free and included in both editions. The Desktop HTML retains the full original stock archive. No account, brokerage connection, Python runtime or runtime backend is required.
+
+1. WATCHLISTS
+Create and rename lists; add captured tickers; load real histories; choose up to eight columns; sort; save list notes; export CSV. Up to 30 lists with 500 symbols each. Price, change, cap and rating sources can have different dates; unavailable fields stay unavailable. Per-company theses belong in the notebook.
+
+2. SCREENER
+Combine numeric and category conditions with all/any matching, universe, sector and name filters. Save screens and their MeridianScript condition; export all matches or add them to a watchlist. Fundamental conditions use loaded annual filings and are not assumed available for every ticker. Custom scripts load candidate histories and call screen(condition) using stock("CURRENT", "close"). Progress, cancellation and per-stock exclusions are shown. Large universes take time. A changing data version or changed criteria prevents a mixed-context result from being applied. Run a saved script again to refresh its matches.
+
+3. ALERTS
+Create price/rating/category threshold or crossing rules, arm them while the app is open, check manually, and export trigger history. Rules do not repeatedly fire while a threshold remains satisfied. Crossing rules require an earlier real observation. Source dates accompany triggers. There is no closed-app delivery, email, server monitor or verified real-time quote stream. Browser timer throttling and sleep can delay checks. Restoring a backup leaves alerts disarmed.
+
+4. EARNINGS & ECONOMIC CALENDAR
+Filter dated BLS releases, official FOMC meeting conclusions and Nasdaq earnings-calendar responses. Future earnings dates can be estimated and can change. Times and time zones are shown only as provided; unspecified FOMC times are not guessed. Nasdaq consensus/actual/previous figures are EPS in USD; Previous is prior-year EPS, not the prior quarter. Unavailable values are not replaced with a FRED economic period observation. Per-event retrieval dates and collection exceptions are visible. Export CSV or import a user-supplied calendar. New observations require an updated static snapshot or import; no provider key is requested.
+
+5. PORTFOLIO
+Paste or import ticker,shares,cost_basis_per_share CSV. Duplicate tickers combine using weighted cost; negative/nonfinite values fail before application. Long positions and nonnegative cash are supported, up to 200 tickers. Load histories and select a benchmark/window for allocation, concentration, current-value/cost gain, risk, return contribution and comparison charts. Missing prices prevent full-portfolio totals/weights rather than silently dropping a holding.
+
+Historical reconstruction holds CURRENT quantities constant, uses split-adjusted price history and cash, and excludes actual trade history, deposits, fees and dividends. It is not actual account performance, a total-return calculation or tax accounting. Values use dated source closes; imported share quantities and cost basis must be on a compatible split basis. Rebalancing simulates fractional target trades in existing holdings and cash, validates a 100% weight sum, and reports estimated fees separately. It never places orders.
+
+6. COMPANY RESEARCH
+Load a ticker for annual statements, margins, ending-equity ROE, valuation history, peer comparisons and official SEC-source links. FY P/E is not TTM. Historical valuation admits a filing only on/after its filing date. Missing financial coverage remains explicit. Import annual financial CSVs to supply missing data; user figures are labeled, stored in the local research backup and are not independently verified. Published market-wide ratings retain their original source context.
+
+7. LINKED WORKSPACES
+Save selected tickers, studies, timeframe, exact dates, price fields, scale, interval, parameters, layout and panel order. Restore them later or move them with a research backup. Linking synchronizes exact chart-date pins and company focus; index views do not invent company financial statements. The news panel follows the selected company unless its ticker input explicitly overrides that focus.
+
+8. HISTORICAL REPLAY
+Load a real stock, choose a cutoff, step/play/pause bars, and adjust SMA/EMA/RSI/ATR lookbacks. Indicator calculation receives no future bars or future-filed annual rows. Only the replay panel hides the future; other dashboard sections remain current snapshots. Today's split-adjusted prices and revised source history are used. This is practice, not strategy execution, a publication-vintage backtest or a fill simulator.
+
+9. NOTEBOOK
+Save dated theses with ticker, tags, source links and follow-up dates. Attach the first current main analysis SVG; its actual selected instruments, scale and source snapshot are retained in context. A follow-up creates a new entry rather than overwriting the earlier thesis. Search and export up to 200 entries. Follow-up dates are visible local reminders, not closed-app notifications. Browser-storage limits can require exporting before adding more images.
+
+10. MERIDIANSCRIPT TOOLS
+The Economic research studio adds syntax coloring, completion, indentation, typed input forms, optional statement traces, jump-to-error, twenty script versions, version comparisons and a forty-indicator local library. Save/export scripts and libraries for portability. See MERIDIANSCRIPT-v1.0.md for exact supported syntax, functions, alignment rules and execution limits. It is an original interpreted language, not Python or PineScript compatibility. No network, JavaScript eval, DOM, account credentials or order entry is exposed to scripts.
+
+PERSISTENCE & BACKUPS
+Research settings, positions, notes, alerts and imported figures use device/browser-origin storage. Back up research exports them as a local JSON file; treat it as your personal research. Restore validates and presents counts before application. Export before replacing existing research. History storage has a separate backup tool for the large price archive. Browser cleanup, private mode and storage eviction can remove local work. The public release files do not embed visitors' research or QA test holdings.
+
+NETWORK & PUBLICATION
+Existing dated observations and calculations work offline. Direct public CNBC RSS is browser-compatible when tested, but can lag or fail. FRED CSV browser requests were blocked; included real histories, CSV import and updated static snapshots supply economics. The maintained build-time publisher can refresh public source snapshots, but it has NOT been deployed or enabled. No GitHub upload or paid host was used for this release.

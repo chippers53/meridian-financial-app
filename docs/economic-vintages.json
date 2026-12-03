@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "createdAt": "2026-11-27T19:08:37.382Z",
+  "description": "Small verified BLS archived-release vintage seed. These are real released observations, not synthetic examples and not ALFRED exports.",
+  "series": {
+    "UNRATE": {
+      "name": "Unemployment rate",
+      "unit": "Percent",
+      "frequency": "Monthly",
+      "seasonalAdjustment": "Seasonally adjusted",
+      "sourceSeries": "BLS LNS14000000 / FRED UNRATE",
+      "dateConvention": "Observation YYYY-MM-01 identifies the measured calendar month; vintage date and source publishedAt identify when these values were released.",
+      "vintages": [
+        {
+          "date": "2020-05-08",
+          "source": {
+            "url": "https://www.bls.gov/news.release/archives/empsit_05082020.htm",
+            "provider": "BLS archived release",
+            "retrievedAt": "2026-11-27T19:08:37.382Z",
+            "publishedAt": "2020-05-08T12:30:00Z",
+            "table": "Table A-1. Employment status of the civilian population by sex and age",
+            "row": "TOTAL / Unemployment rate",
+            "columns": "Only the Seasonally adjusted columns: Apr 2019, Dec 2019, Jan 2020, Feb 2020, Mar 2020, Apr 2020",
+            "archiveReissueDate": "2020-09-23",
+            "archiveReissueNote": "The archive states the later occupation-classification correction did not affect the official unemployment rate."
+          },
+          "rows": [
+            [
+              "2019-04-01",
+              3.6
+            ],
+            [
+              "2019-12-01",
+              3.5
+            ],
+            [
+              "2020-01-01",
+              3.6
+            ],
+            [
+              "2020-02-01",
+              3.5
+            ],
+            [
+              "2020-03-01",
+              4.4
+            ],
+            [
+              "2020-04-01",
+              14.7
+            ]
+          ],
+          "coverage": "Only observations explicitly present in this release table; not complete ALFRED history",
+          "completeHistory": false
+        },
+        {
+          "date": "2020-06-05",
+          "source": {
+            "url": "https://www.bls.gov/news.release/archives/empsit_06052020.htm",
+            "provider": "BLS archived release",
+            "retrievedAt": "2026-11-27T19:08:37.382Z",
+            "publishedAt": "2020-06-05T12:30:00Z",
+            "table": "Table A-1. Employment status of the civilian population by sex and age",
+            "row": "TOTAL / Unemployment rate",
+            "columns": "Only the Seasonally adjusted columns: May 2019, Jan 2020, Feb 2020, Mar 2020, Apr 2020, May 2020",
+            "archiveReissueDate": "2020-09-23",
+            "archiveReissueNote": "The archive states the later occupation-classification correction did not affect the official unemployment rate."
+          },
+          "rows": [
+            [
+              "2019-05-01",
+              3.6
+            ],
+            [
+              "2020-01-01",
+              3.6
+            ],
+            [
+              "2020-02-01",
+              3.5
+            ],
+            [
+              "2020-03-01",
+              4.4
+            ],
+            [
+              "2020-04-01",
+              14.7
+            ],
+            [
+              "2020-05-01",
+              13.3
+            ]
+          ],
+          "coverage": "Only observations explicitly present in this release table; not complete ALFRED history",
+          "completeHistory": false
+        },
+        {
+          "date": "2020-07-02",
+          "source": {
+            "url": "https://www.bls.gov/news.release/archives/empsit_07022020.htm",
+            "provider": "BLS archived release",
+            "retrievedAt": "2026-11-27T19:08:37.382Z",
+            "publishedAt": "2020-07-02T12:30:00Z",
+            "table": "Table A-1. Employment status of the civilian population by sex and age",
+            "row": "TOTAL / Unemployment rate",
+            "columns": "Only the Seasonally adjusted columns: Jun 2019, Feb 2020, Mar 2020, Apr 2020, May 2020, Jun 2020",
+            "archiveReissueDate": "2020-09-23",
+            "archiveReissueNote": "The archive states the later occupation-classification correction did not affect the official unemployment rate."
+          },
+          "rows": [
+            [
+              "2019-06-01",
+              3.7
+            ],
+            [
+              "2020-02-01",
+              3.5
+            ],
+            [
+              "2020-03-01",
+              4.4
+            ],
+            [
+              "2020-04-01",
+              14.7
+            ],
+            [
+              "2020-05-01",
+              13.3
+            ],
+            [
+              "2020-06-01",
+              11.1
+            ]
+          ],
+          "coverage": "Only observations explicitly present in this release table; not complete ALFRED history",
+          "completeHistory": false
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Only explicitly printed seasonally adjusted headline TOTAL unemployment-rate observations are included. Missing months are absent, not zero and not forward-filled.",
+    "The three BLS releases share unchanged overlapping values; they demonstrate later releases adding observations. Revisions can be compared against the separately dated current FRED capture, not invented between these releases.",
+    "An archive can be reissued. Each selected archive explicitly says its September 2020 occupation corrections did not affect the official unemployment rate.",
+    "The latest monthly observation in each release was first released then; earlier month values are values printed in that release, not necessarily their initial release values.",
+    "No direct ALFRED vintage download or browser CORS connection has been verified. Imports can extend genuine vintage coverage."
+  ]
+}

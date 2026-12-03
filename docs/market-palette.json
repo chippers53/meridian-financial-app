@@ -1,0 +1,34 @@
+{
+  "colors": {
+    "green": "#00D26A",
+    "red": "#FF3B30",
+    "neutral": "#E0E4E8",
+    "missing": "#d4dce7",
+    "label": "#09251e"
+  },
+  "method": "MarketWatch-inspired light-gray center with user-retained emerald/scarlet endpoints. Linear red-to-gray-to-green scale, without orange/yellow/lime rating transitions. Gray at score 50 and daily changes within the neutral band; missing scores stay separately gray/hatched.",
+  "saturation": {
+    "dailyPercent": 1,
+    "ratingDistanceFrom50": 50
+  },
+  "pendingColorChoice": false,
+  "selection": {
+    "style": "MarketWatch · option 7",
+    "green": "Bright emerald",
+    "red": "Bright scarlet"
+  },
+  "ratingStops": [
+    {
+      "score": 0,
+      "color": "#FF3B30"
+    },
+    {
+      "score": 50,
+      "color": "#E0E4E8"
+    },
+    {
+      "score": 100,
+      "color": "#00D26A"
+    }
+  ]
+}

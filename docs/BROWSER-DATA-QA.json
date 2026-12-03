@@ -1,0 +1,320 @@
+{
+  "version": "2026.11.29-atlas09-matched-canvas",
+  "testedAt": "2026-11-29T07:11:15.716Z",
+  "architecture": {
+    "collection": "Browser JavaScript",
+    "storage": "Browser IndexedDB per origin/profile",
+    "keys": false,
+    "proxy": false,
+    "nativeCollector": false,
+    "cloudPublisher": false,
+    "closedAppCollection": false
+  },
+  "browser": {
+    "origin": "http://127.0.0.1:8795/",
+    "directCORS": {
+      "companyNews": 200,
+      "quarterlyFinancials": 200,
+      "mastodonSocial": 200,
+      "DBnomicsFEDH15": 200
+    },
+    "integrated": {
+      "successfulCategoryChecksObserved": 522,
+      "latestFailuresObserved": 4,
+      "failures": "Quarterly COF, FDX, HON, SPGI rejected invalid/incomplete quarterly values; no false fresh summary",
+      "companyNews": "AAPL restored five name/ticker-matched items with one lexicon match; correctly excluded from current rating",
+      "mastodon": "AAPL restored two English items with no lexicon match; correctly excluded",
+      "economics": "All four mirrors ended Nov 9; retained FRED observations through Nov 25",
+      "historyStorage": "Long ^GSPC persisted after bounded decompression fix; browser storage sweep no longer reports decompression rejection",
+      "consoleErrors": 0,
+      "backup": {
+        "bytes": 7429789,
+        "captures": 522,
+        "receipts": 526,
+        "types": {
+          "economic": 4,
+          "news": 174,
+          "quarterly": 170,
+          "social": 174
+        },
+        "validatedOnDisk": true
+      },
+      "reopen": "Locally saved data restored, scheduled checks resumed",
+      "sentimentChart": "Trailing seven-day sampled scores plotted with date/series details"
+    },
+    "fileOrigin": "New category feeds not verified from file://. Use normal HTTP(S) website or existing local static launcher."
+  },
+  "tests": {
+    "newCategoryChecks": 27,
+    "fullSuite": "626 checks passed across 30 suites; expanded 27-check company-category suite passed afterward (628 effective checks).",
+    "historyStorageChecks": 33,
+    "fullSuiteChecks": 626,
+    "fullSuiteCount": 30,
+    "expandedFocusedVerifiedTotal": 628
+  },
+  "limits": [
+    "Official index/exchange levels have no verified automatic browser adapter",
+    "Quarterly summaries do not refresh annual SEC facts, balance sheets or historical valuation ratios",
+    "Only four mapped Treasury series are automatically extended; mirror may lag",
+    "Analyst targets and Reddit/Stocktwits/X/Facebook/Instagram/TikTok retain dated or unavailable status",
+    "Browser storage is not an installation-directory write; category JSON export is archival only",
+    "Source publication delay and future availability are not guaranteed"
+  ],
+  "preparedAt": "2026-11-28T17:52:17.544Z",
+  "midnightObservatory": {
+    "default": true,
+    "sharedTheme": [
+      "dashboard",
+      "analysis",
+      "explorer",
+      "news",
+      "desk",
+      "ideas",
+      "forecasts",
+      "test bench",
+      "experiments",
+      "economic studio",
+      "sources",
+      "documentation"
+    ],
+    "semanticColors": {
+      "positive": "#00D26A",
+      "negative": "#FF3B30"
+    },
+    "browserVisualChecks": [
+      "Analysis dark panels",
+      "Ideas embedded dark page",
+      "Test Bench embedded dark page",
+      "Economic Studio embedded dark page",
+      "390x844 mobile layout hides both rails",
+      "No horizontal body overflow at tested mobile and desktop widths"
+    ],
+    "consoleErrors": [],
+    "desktopWebsiteHashPairs": 6
+  },
+  "extendedSources": {
+    "indexes": {
+      "source": "https://historyofmarket.com/license/",
+      "chromeCors": "HTTP 200 for S&P daily, Nasdaq Composite daily, sampled Dow, and manifest",
+      "limitations": [
+        "Close values only; no fabricated OHLCV",
+        "Dow sampled, recently weekly",
+        "NYSE Composite still dated baseline"
+      ]
+    },
+    "financials": {
+      "source": "https://www.quotelinks.com/tos.html",
+      "chromeCors": "HTTP 200 annual, quarterly, TTM for AAPL",
+      "fields": 39,
+      "privateOriginsOnly": true,
+      "publicWebsiteDisabled": true,
+      "limitations": [
+        "Provider prohibits public application use",
+        "USD fields only",
+        "Revised facts eligible from first observation"
+      ]
+    },
+    "analysts": {
+      "source": "https://usmarketstoday.com/docs",
+      "chromeCors": "HTTP 200 for NVDA; AAPL source timeout retained dated capture",
+      "fields": [
+        "count",
+        "mean",
+        "median when supplied",
+        "low",
+        "high",
+        "source date"
+      ],
+      "limitations": [
+        "Provider coverage and availability vary by ticker",
+        "Expired opinions excluded from current ratings"
+      ]
+    }
+  },
+  "atlasCards": {
+    "selectedMockup": 9,
+    "positive": "#00D26A",
+    "negative": "#FF3B30",
+    "regression": {
+      "suites": 31,
+      "checks": 659,
+      "failed": 0
+    },
+    "improvements": [
+      "Shared card styling on main and standalone tools",
+      "Grouped desktop navigation without duplicate tab row",
+      "Mobile page selector",
+      "Captured-company header search with keyboard controls",
+      "Concise route titles",
+      "Collapsible disclosures and visible dated-data status",
+      "Major-index summary strip above map",
+      "Corrected async overview index placement",
+      "Screen-reader search result announcements"
+    ],
+    "browserChecks": {
+      "desktop": {
+        "design": "atlas-cards",
+        "indexStripAboveMap": true,
+        "noHorizontalOverflow": true
+      },
+      "mobile": {
+        "width": 390,
+        "height": 844,
+        "leftRailHidden": true,
+        "pageSelectorVisible": true,
+        "noHorizontalOverflow": true,
+        "pageSelectionVerified": true
+      },
+      "search": {
+        "capturedDirectoryResults": true,
+        "arrowEnterOpensAnalysis": true
+      },
+      "sectorZoom": {
+        "selected": "Technology",
+        "context": "Technology enlarged · company area follows market cap"
+      },
+      "embeddedPages": [
+        "Strategy Lab",
+        "Economics",
+        "Ideas"
+      ],
+      "economicsSurfaces": {
+        "chartShell": "rgb(11, 32, 49)",
+        "drawingTools": "rgb(11, 32, 49)",
+        "text": "rgb(213, 230, 242)"
+      },
+      "consoleErrors": []
+    },
+    "focusedFollowupChecks": {
+      "weightedOverview": 20,
+      "navigation": 11,
+      "design": 14
+    },
+    "editionHashPairs": 6
+  },
+  "atlas09Layout": {
+    "reference": "09-atlas-cards.png",
+    "appbarHeight": 56,
+    "railWidth": 180,
+    "cardGap": 12,
+    "cardRadius": 11,
+    "sparklines": "Real recent index close observations; source dates retained",
+    "analysis": "One selected chart with All charts option and actual ratings/figures alongside",
+    "strategy": "Code/results side by side; existing example completed 231681 evaluation steps",
+    "economics": "Series picker collapsed, wide chart canvas, drawing tools expandable",
+    "newsDrawer": "Open/close verified",
+    "regression": {
+      "checks": 659,
+      "suites": 31,
+      "failed": 0
+    },
+    "focusedFollowup": {
+      "design": 14,
+      "navigation": 11
+    }
+  },
+  "atlasRebuild": {
+    "singleActiveDesignSystem": "source/atlas-layout.css",
+    "composition": "source/atlas-layout.js",
+    "templates": [
+      "source/economic-lab.template.html",
+      "source/test-bench.template.html"
+    ],
+    "desktop": {
+      "shellMaxWidth": 1560,
+      "sidebarWidth": 240,
+      "appBarHeight": 64
+    },
+    "routes": [
+      "overview",
+      "analysis",
+      "economics",
+      "bench",
+      "desk",
+      "explorer",
+      "pulse",
+      "ideas",
+      "forecasts",
+      "experiments",
+      "sources",
+      "docs"
+    ],
+    "responsiveWidth": 390,
+    "pageLevelHorizontalOverflow": false,
+    "realExperiment": {
+      "ticker": "AAPL",
+      "sourceBars": 11583,
+      "from": "1980-12-12",
+      "to": "2026-11-27"
+    },
+    "notPublished": true,
+    "verification": {
+      "completedAt": "2026-11-29T06:19:24.229Z",
+      "automatedSuites": 31,
+      "automatedChecks": 659,
+      "failures": 0,
+      "finalAffectedChecks": 27,
+      "volumeRegression": "Passed: bounded columns preserve summed source volume, dates, semantic colors and empty windows",
+      "finalBrowser": "AAPL real volume bars rendered; keyboard inspection returned dated share values; index volume explicitly unavailable; economic observation cards and strategy columns verified; no console script errors observed",
+      "editionHashPairs": 6,
+      "allEditionHashesMatch": true
+    }
+  },
+  "atlasMatchedCanvas": {
+    "reference": "09-atlas-cards.png",
+    "canvas": {
+      "width": 1504,
+      "height": 904
+    },
+    "beforeOverview": {
+      "mapTop": 363,
+      "mapHeight": 666,
+      "navFont": 14,
+      "brandFont": 18
+    },
+    "changes": [
+      "Locally embedded condensed font",
+      "Larger type and quieter surfaces",
+      "Compact map/analysis/economic/lab toolbars",
+      "Real strategy example and price-only hold reference",
+      "Responsive chart coordinates",
+      "Document-sized embedded pages"
+    ],
+    "regressions": {
+      "labelObserver": "passed",
+      "chartHeight": "passed",
+      "defaultBacktest": {
+        "ticker": "AAPL",
+        "from": "2016-11-27",
+        "to": "2026-11-27",
+        "observedBars": 2514,
+        "tradeCount": 57,
+        "return": 3.3638441583552092,
+        "maxDrawdown": -0.28272145493595524,
+        "costs": 1564.3972070752097,
+        "scope": "Hypothetical causal example, actual source bars, no profitability claim"
+      }
+    },
+    "visualSignoff": "Pending Windows unlock; not yet reverified after final revision",
+    "publication": false,
+    "fullSuite": {
+      "date": "2026-11-29T07:06:06.773Z",
+      "suites": 31,
+      "checks": 659,
+      "fail": []
+    },
+    "finalTargetedChecks": {
+      "compiledPagesAndLearning": 27,
+      "marketInterface": 42,
+      "navigation": 11,
+      "labelObserver": "passed",
+      "chartHeight": "passed",
+      "volumePreservation": "passed",
+      "actualDefaultBacktest": "passed"
+    },
+    "editionHashPairs": {
+      "count": 6,
+      "allMatch": true
+    }
+  }
+}

@@ -1,0 +1,12 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert/strict');const source=fs.readFileSync(__dirname+'/source/app-pages-features.js','utf8'),ctx={C:require('./chart-learning.js')};vm.runInNewContext(source.slice(0,source.indexOf('function historyWindow')),ctx);const smooth=ctx.smoothHistoryRows,rows=[10,20,30,40,50].map((v,i)=>['2000-01-0'+(i+1),v]);let n=0;function test(name,f){f();n++;console.log('PASS '+name)}const values=r=>Array.from(r,r=>r[1]);
+test('SMA uses a full trailing window and exact arithmetic',()=>assert.deepEqual(values(smooth(rows,'sma',3)),[null,null,20,30,40]));
+test('EMA seeds from a full SMA and uses the documented decay',()=>assert.deepEqual(values(smooth(rows,'ema',3)),[null,null,20,30,40]));
+test('EMA responds to a new observation without looking ahead',()=>assert.equal(smooth([10,10,10,90].map((v,i)=>[String(i),v]),'ema',3)[3][1],50));
+test('Both smoothers are causal when future observations change',()=>{for(const m of ['sma','ema'])assert.deepEqual(values(smooth(rows,m,2)).slice(0,3),values(smooth(rows.map((r,i)=>i>2?[r[0],999]:r),m,2)).slice(0,3))});
+test('Missing scores create gaps and restart complete warm-up',()=>{for(const m of ['sma','ema'])assert.deepEqual(values(smooth([10,20,null,30,40,50].map((v,i)=>[String(i),v]),m,2)),[null,15,null,null,35,45])});
+test('Zero scores are valid and dates are retained',()=>{const out=smooth([['a',0],['b',20]],'sma',2);assert.equal(out[1][0],'b');assert.equal(out[1][1],10)});
+test('Invalid periods and unknown methods are rejected',()=>{for(const p of [0,1,2.5,2521,NaN])assert.throws(()=>smooth(rows,'ema',p));assert.throws(()=>smooth(rows,'future',3))});
+test('Original observations remain unmodified and off mode preserves metadata',()=>{const raw=JSON.stringify(rows),out=smooth(rows,'none',0);assert.deepEqual(values(out),[10,20,30,40,50]);out[0][1]=999;assert.equal(JSON.stringify(rows),raw)});
+test('Longer windows than available data remain unavailable',()=>assert.ok(smooth(rows,'sma',20).every(r=>r[1]===null)));
+test('Visible timeframes slice smoothed full history instead of restarting averages',()=>{assert.ok(source.includes('L.windowRows(smoothHistoryRows(allRows,fearSmoothing,fearSmoothPeriod),fearPeriod)'));assert.ok(source.includes("C.smoothingSettings('Fear & Greed display',{method:'sma',period:20,showRaw:true})"));assert.ok(source.includes('input.checkValidity()'));assert.ok(source.includes('The gauge, ratings and exported source observations remain unchanged.'))});
+console.log(n+' smoothing checks passed.');

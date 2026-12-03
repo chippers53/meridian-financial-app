@@ -1,0 +1,62 @@
+[
+  {
+    "number": 1,
+    "name": "01 · Atlas Editorial",
+    "description": "A sophisticated editorial financial product. Warm white canvas, dramatic black condensed typography, hairline rules, electric royal-blue accents, giant elegant market numerals; asymmetric magazine-like hierarchy. Dense charts kept clear. No generic card soup.",
+    "file": "01-atlas-editorial.png"
+  },
+  {
+    "number": 2,
+    "name": "02 · Midnight Observatory",
+    "description": "An exceptional midnight-blue analytics workspace with a custom orbital Meridian brand motif, ice-blue luminous linework, restrained silver typography, very dark ink surfaces and generous spacing. Architectural, serious, cinematic without sci-fi clutter.",
+    "file": "02-midnight-observatory.png"
+  },
+  {
+    "number": 3,
+    "name": "03 · Cobalt Studio",
+    "description": "A high-end white and cobalt-blue research studio. Large left-aligned typography, a narrow cobalt vertical brand spine, pill-shaped page switcher, clean spacious canvas, charts directly integrated into layout, distinctive oversized circular market-health visualization.",
+    "file": "03-cobalt-studio.png"
+  },
+  {
+    "number": 4,
+    "name": "04 · Graphite Exchange",
+    "description": "A polished graphite and pale-gray professional exchange-inspired interface. Strong modular grid, crisp monospace data paired with elegant grotesk headings, thin amber accents, white plotting areas, compact top navigation. Refined precision, excellent information density, not an old trading terminal.",
+    "file": "04-graphite-exchange.png"
+  },
+  {
+    "number": 5,
+    "name": "05 · Alpine Glass",
+    "description": "Airy pale glacier blue and frosted white with subtle translucent layers, sculpted rounded chart frames, charcoal text, expansive breathing room and a slim floating navigation dock. A distinctive premium modern dashboard, soft controlled shadows and purposeful layering, no heavy glow.",
+    "file": "05-alpine-glass.png"
+  },
+  {
+    "number": 6,
+    "name": "06 · Aubergine Research",
+    "description": "A confident luxury research platform in deep aubergine, warm ivory and soft lavender, with contemporary serif section headings and precise sans-serif numbers. Elegant asymmetrical pages, wide light chart canvases, fine plum rules and a signature lavender trend ribbon.",
+    "file": "06-aubergine-research.png"
+  },
+  {
+    "number": 7,
+    "name": "07 · Paper & Ink",
+    "description": "An unusually beautiful newspaper-meets-modern-finance design. Ivory paper, ink-black headings, thin emerald brand marks, generous readable columns and restrained peach accents. A premium typographic desktop product with clear chart annotations and elegantly bordered data tables.",
+    "file": "07-paper-ink.png"
+  },
+  {
+    "number": 8,
+    "name": "08 · Tide Analytics",
+    "description": "A sophisticated ocean-teal and white data product. Large deep-teal section blocks, an innovative horizontal instrument rail, abundant white chart space, asymmetrical split-pane overview, quiet aqua accents and bold typographic market summaries. Clearly differentiated from standard blue SaaS cards.",
+    "file": "08-tide-analytics.png"
+  },
+  {
+    "number": 9,
+    "name": "09 · Signal Orange",
+    "description": "A bold and mature black/white interface with vivid orange navigation accents, enormous index numerals, small technical captions, intelligent whitespace, distinctive rounded corner cutouts and a clean editorial grid. Orange is branding only; financial data retains green/red semantic meaning.",
+    "file": "09-signal-orange.png"
+  },
+  {
+    "number": 10,
+    "name": "10 · Meridian Spectrum",
+    "description": "A unique premium light-gray product with an indigo-to-cyan brand ribbon, modern Swiss typography, spacious charcoal instrument sidebar, an expansive white primary analysis canvas and beautifully organized compact context modules. A carefully controlled visual identity, purposeful hierarchy and exceptional legibility.",
+    "file": "10-meridian-spectrum.png"
+  }
+]

@@ -1,0 +1,71 @@
+MERIDIAN RESEARCH LABS — 2026-11-27 LOCAL RELEASE
+
+Personal portfolio and educational demonstration. Not investment advice.
+No account, provider API key, backend, broker connection or trade execution.
+
+WHERE TO START
+Overview: Design 7 uses full-color, market-cap-sized stock tiles with reserved dark
+sector headings. Tile colors show the selected daily move or rating. Fear & Greed
+and market breadth sit alongside; index, exchange and sector charts follow below.
+See OVERVIEW-GRID-GUIDE.txt for weighting, timeframes, source dates and coverage.
+A compact toolbar holds the main choices; Filters & view options reveals advanced settings.
+Browse sectors gives full names, cap shares and Overview / Zoom buttons.
+A small sector keeps its true area: zoom to read its small stocks. Missing caps are
+omitted and disclosed. The existing emerald/scarlet palette and +/-1% limits remain.
+
+Research Desk > Research labs:
+1. Transaction portfolio: review and apply your CSV, then calculate from real dated
+closes and your entered trades, external flows, dividends, fees and splits. Illustrative
+transactions are optional and clearly labeled. Long-only, USD, average cost, no margin.
+Daily flow-adjusted TWR is an approximation; XIRR may be undefined. Held securities
+with stale or missing prices stop complete valuation. No dividend cash is invented.
+2. Strategy robustness: two named numeric inputs, up to 49 pairs, five cost scenarios,
+rolling training-only selection and later test windows. Close signals execute at the
+next observed open. Loops, arbitrary indexing and full-series reducers are restricted
+in this strategy mode to limit future leakage. Studio scripts remain more flexible.
+Trying variants after seeing a holdout consumes that holdout. This is not proof of edge.
+3. Reproducible reports: freeze selected instruments plus SPY, settings, code and notes.
+Private lab data is opt-in. Download JSON and printable standalone HTML, or reopen
+and verify the checksum without replacing current inputs. Code remains inert text.
+The printable graph is a source-close summary; complete inputs/settings are embedded.
+A checksum detects edits relative to the recorded hash, not identity, truth or timeliness.
+4. Economic revisions: three verified BLS unemployment-release table snapshots from
+May, June and July 2020; 18 seasonally adjusted observations in total. This is partial
+release evidence, not a full ALFRED archive or initial-release history. Import genuine
+normalized, wide-vintage or real-time-interval CSV/TSV files, review, then apply.
+Inclusive real-time intervals retain unchanged supplied observations at later releases.
+Imported source claims remain unverified. No automatic ALFRED download is promised.
+5. Forecast track record: import genuine non-example forecasts, calculate target error,
+direction, no-change baseline comparisons and supplied-range coverage from captured
+closes. Examples are excluded. Self-reported dates/identities can be backdated; this is
+not an audited publication record. Missing target data remains pending/unscorable.
+6. Guided learning: eight exercises calculate answers from a chosen instrument's real
+observations. Explanations follow submission. Progress is local and exportable.
+
+APP-WIDE TIME LENS
+Apply a research cutoff above the page, step sessions, play or return to current data.
+Compatible chart inputs stop at the date. Later filings are withheld. Current heatmaps,
+quotes, ratings, news, analyst targets and incompatible community/experimental pages
+are hidden. Economic Studio requires captured vintage observations: today's revised
+macro series is never substituted when a historical vintage is missing. Code/drawings
+are retained; drawings are scoped to the cutoff. Imported/frozen reports with future
+observations cannot be opened as earlier information while the lens is active.
+The lens uses latest revised/split-adjusted source prices and surviving instruments.
+It does not remove survivorship bias or create historical universe membership/weights.
+Retrospective breadth baskets continue to disclose current-roster reconstruction.
+
+SAVED WORK
+Linked workspaces now retain chart smoothing, original-value visibility, section
+periods and the time lens. Existing workspaces remain compatible. Research backups
+include the labs library. Dedicated vintage export preserves imported snapshots.
+Browser storage can be cleared, isolated by origin or unavailable in private mode;
+export files regularly. Backup files deliberately contain complete saved libraries,
+including later entries. Research capsules use the explicit cutoff and privacy choice.
+
+DATA / DELIVERY
+Actual original source dates are retained. A 15-second check is not a live-price feed.
+The prior GitHub repository and website were removed; this release is local and does
+not recreate hosting or a scheduled collector. Direct compatible sources can update
+when accessible; failed sources retain the dated inputs and show warnings. Full desktop
+history is included. Website histories require a first successful download or imports.
+Visitors need no developer runtime; Node is used only by maintainers for builds/tests.

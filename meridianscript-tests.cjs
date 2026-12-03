@@ -1,0 +1,28 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),E=require('./meridianscript.js');let checks=0;function test(name,fn){fn();checks++;console.log('PASS '+name)}
+const dates=['2025-01-01','2025-01-02','2025-01-03','2025-01-04','2025-01-05'],data={fred:{A:{rows:dates.map((d,i)=>[d,i+1])},B:{rows:dates.slice(1).map((d,i)=>[d,(i+2)*2])},GAP:{rows:dates.map((d,i)=>[d,i===2?null:i+1])}},stocks:{AAPL:{rows:dates.map((d,i)=>[d,i+1,i+3,i,i+2,100+i])}}};
+const run=s=>E.run(s,data),plot=s=>run('plot('+s+')').plots[0].values;
+test('Arithmetic precedence, power associativity and unary minus match documented syntax',()=>assert.deepEqual(run('print(2 + 3 * 4, 2 ** 3 ** 2, -2 ** 2)').prints,['14 512 -4']));
+test('Series align on exact date intersection',()=>{const p=run('plot(fred("A") + fred("B"))').plots[0];assert.deepEqual(p.dates,dates.slice(1));assert.deepEqual(p.values,[6,9,12,15])});
+test('Scalars broadcast and preserve missing observations',()=>assert.deepEqual(plot('fred("GAP") * 2'),[2,4,null,8,10]));
+test('SMA warm-up and missing windows remain unavailable',()=>assert.deepEqual(plot('sma(fred("GAP"), 2)'),[null,1.5,null,null,4.5]));
+test('EMA seeds from a simple mean and resets on gaps',()=>assert.deepEqual(plot('ema(fred("GAP"), 2)'),[null,1.5,null,null,4.5]));
+test('Sample standard deviation is mathematically correct',()=>assert.equal(plot('stdev(fred("A"), 3)')[2],1));
+test('Lag does not substitute missing values with zero',()=>assert.deepEqual(plot('lag(fred("A"), 2)'),[null,null,1,2,3]));
+test('Percent changes are actual source-relative percentages',()=>plot('pct_change(fred("A"), 1)').forEach((v,i)=>i===0?assert.equal(v,null):assert.ok(Math.abs(v-[null,100,50,100/3,25][i])<1e-10)));
+test('Zero division and invalid domains remain missing',()=>assert.deepEqual(run('print(1 / 0, sqrt(-1), log(0))').prints,['null null null']));
+test('User functions, scalar conditions and lists execute correctly',()=>assert.deepEqual(run('def f(x):\n    if x > 2:\n        return x * 2\n    else:\n        return x + 1\nfor n in [1, 3]:\n    print(f(n))').prints,['2','6']));
+test('Vector conditions require where rather than ambiguous scalar if',()=>{assert.throws(()=>run('if fred("A"):\n    print(1)'),/scalar/);assert.deepEqual(plot('where(fred("A") > 3, fred("A"), None)'),[null,null,null,4,5])});
+test('Python-like positive and negative list/series indexes work',()=>assert.deepEqual(run('print([3,4][0], fred("A")[-1])').prints,['3 5']));
+test('Correlations use exact-date pairs and Pearson sample windows',()=>assert.deepEqual(plot('corr(fred("A"), fred("B"), 3)'),[null,null,1,1]));
+test('Rebase uses the first valid full-history base',()=>assert.deepEqual(plot('rebase(fred("A"), 1)'),[1,2,3,4,5]));
+test('Resampling preserves actual last observation dates, not fabricated month ends',()=>{const p=run('plot(resample(fred("A"), "month", "mean"))').plots[0];assert.deepEqual(p.dates,['2025-01-05']);assert.deepEqual(p.values,[3])});
+test('Stock fields reference actual OHLCV positions',()=>assert.deepEqual(plot('stock("AAPL", "volume")'),[100,101,102,103,104]));
+test('Unknown source series fail with an actionable error',()=>assert.throws(()=>run('plot(fred("UNKNOWN"))'),/Line 1: Economic series UNKNOWN is not loaded/));
+test('Line-numbered syntax and runtime errors retain useful diagnostics',()=>{assert.throws(()=>run('x = 1\nplot(no_such_name)'),/Line 2: Unknown name/);assert.throws(()=>run('if True:\nprint(1)'),/Line 1: Expected an indented block/)});
+test('Object access, imports, JS injection and unsupported loops fail explicitly',()=>{for(const s of ['fetch("https://example.com")','print.constructor("return 1")()','import os','while True:\n    print(1)','__proto__[0]()'])assert.throws(()=>run(s))});
+test('Recursive user functions cannot exhaust the browser stack',()=>assert.throws(()=>run('def recurse(n):\n    return recurse(n+1)\nrecurse(0)'),/depth exceeded/));
+test('Loop and total-work budgets stop runaway scripts',()=>{assert.throws(()=>run('for i in range(10001):\n    print(i)'),/10,000/);assert.throws(()=>run('for i in range(10000):\n    for j in range(10000):\n        x = i + j'),/budget exceeded/)});
+test('Plot color and count limits reject invalid output',()=>{assert.throws(()=>run('plot(fred("A"), "A", "url(javascript:alert(1))")'),/six-digit hex/);assert.throws(()=>run('for n in range(13):\n    plot(fred("A"))'),/At most 12/)});
+test('Real FRED bundle is dated, sorted, numeric and non-synthetic',()=>{const d=JSON.parse(fs.readFileSync(__dirname+'/economic-data.json'));assert.equal(Object.keys(d.series).length,68);for(const [id,s]of Object.entries(d.series)){assert.equal(s.id,id);assert.match(s.source,/^https:\/\/fred.stlouisfed.org\/graph\/fredgraph.csv/);assert.ok(Number.isFinite(Date.parse(s.fetchedAt)));for(let i=0;i<s.rows.length;i++){assert.ok(s.rows[i][1]===null||Number.isFinite(s.rows[i][1]));if(i)assert.ok(s.rows[i][0]>s.rows[i-1][0])}}});
+test('All five studio examples parse and run against real included data',()=>{const source=fs.readFileSync(__dirname+'/source/economic-lab.js','utf8'),start=source.indexOf('const examples='),end=source.indexOf(";\n$('script-code').value=examples.curve",start);const examples=vm.runInNewContext(source.slice(start,end)+';examples');const economic=JSON.parse(fs.readFileSync(__dirname+'/economic-data.json')),bundle=JSON.parse(fs.readFileSync(__dirname+'/data.json'));for(const [id,code]of Object.entries(examples)){const result=E.run(code,{fred:economic.series,stocks:bundle.assets});assert.ok(result.plots.length,id);assert.ok(result.plots.some(p=>p.values.some(Number.isFinite)),id)}});
+console.log(checks+' MeridianScript and real economic-data checks passed.');

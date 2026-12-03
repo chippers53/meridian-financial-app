@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-11-17T08:01:11.517Z",
+  "proxyUsed": false,
+  "visitorKeysRequired": false,
+  "sources": [
+    {
+      "name": "CNBC markets and economy RSS",
+      "browserFetch": "Succeeded from actual Chrome HTTP app origin, no proxy. Parsed real dated headlines and filtered NVDA stories.",
+      "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html"
+    },
+    {
+      "name": "FRED public CSV",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
+      "publisherFetch": "Succeeded without keys for all 68 curated histories.",
+      "browserFetch": "Failed to fetch in actual Chrome direct-connection test. No CORS permission in sampled publisher response. CSV import and included snapshots used."
+    }
+  ],
+  "series": 68,
+  "observations": 315598,
+  "economicsCollectedAt": "2026-11-17T07:04:13.248Z"
+}

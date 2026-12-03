@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "example": true,
+  "author": "Meridian illustrative example",
+  "disclaimer": "ILLUSTRATIVE EXAMPLE ONLY. Personal portfolio / educational demonstration, not investment advice. No actual author, recommendation, backtest result or predictive accuracy is represented. Excluded from consensus.",
+  "kind": "meridian-idea",
+  "id": "example-idea-10",
+  "title": "Example: Prior-channel breakout hypothesis",
+  "category": "strategy",
+  "body": "The channel is lagged to avoid using the current high as a future-known threshold. This illustrates causal construction, not a recommended system. This is an illustrative hypothesis and format demonstration. No performance, accuracy or recommendation is claimed.",
+  "tickers": [
+    "AAPL",
+    "SPY"
+  ],
+  "tags": [
+    "example",
+    "strategy"
+  ],
+  "publishedAt": "2026-11-17T12:00:00Z",
+  "code": "c = stock(\"CURRENT\", \"close\")\nh = stock(\"CURRENT\", \"high\")\nthreshold = lag(highest(h, input(\"Channel\", 20)), 1)\nposition(c > threshold)\nplot(threshold, \"Prior channel high\", \"#ff9c00\")"
+}
