@@ -1,6 +1,6 @@
 # Meridian · Financial Research
 
-[Open the live dashboard](https://chippers53.github.io/meridian-financial-app/)
+[Open the live dashboard](https://chippers53.github.io/meridian-financial-app/) · [Download the portable app](https://github.com/chippers53/meridian-financial-app/releases/download/v1.0.0-atlas/Meridian-Standalone.zip) · [Project guide](project/Meridian-Project-Guide.pdf)
 
 A personal portfolio and educational application built with HTML, CSS and JavaScript. The app runs in the browser without visitor API keys, a Python runtime, paid hosting or an application backend. GitHub Pages serves static files only. Data collection and local persistence run in the browser while it is open.
 
@@ -26,3 +26,7 @@ The current website is in docs/. Serve that directory with any static server, or
 For a reproducible development copy, install Node 22+, run node tools/restore-baseline.mjs, then npm ci for development-only tests. Run node --max-old-space-size=6144 build-history-archive.mjs to regenerate the full standalone baseline, node --max-old-space-size=6144 build-release.mjs, and node prepare-website.mjs. The delivered application itself needs no Node installation.
 
 The reviewed baseline contains public source observations only. Personal imports, browser databases, stored credentials, private backups and machine-specific working folders are excluded. No scheduled cloud collector is enabled. Font licensing and provider/source disclosures are retained.
+
+## Final public-origin check
+
+The deployed Pages app loaded in Chrome without script errors. Source receipts showed successful index, market-cap and analyst observations. Direct stock-price requests returned `Failed to fetch` during the final check; the app retained its dated real baseline, displayed failures and scheduled backoff. This release does not guarantee an available live price feed. The Windows standalone launcher opened its local dashboard successfully. All six compared edition pairs matched.

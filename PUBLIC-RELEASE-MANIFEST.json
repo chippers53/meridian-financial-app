@@ -1,5 +1,5 @@
 {
-  "preparedAt": "2026-12-03T04:54:07.235Z",
+  "preparedAt": "2026-12-03T05:03:08.201Z",
   "files": [
     {
       "file": ".gitattributes",
@@ -30283,8 +30283,8 @@
     },
     {
       "file": "README.md",
-      "bytes": 2829,
-      "sha256": "e3f33cb796a966ec1c26f9edf63007f4d11b9dc67d1142254991ea52dec947ec"
+      "bytes": 3534,
+      "sha256": "6be34d039a0dc78d7a6007a3bd109025153acd6d57bd192fbf40f10a1de13dbb"
     },
     {
       "file": "README.txt",
