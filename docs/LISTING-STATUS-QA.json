@@ -1,0 +1,126 @@
+{
+  "verifiedAt": "2026-12-04T00:17:44.151Z",
+  "liveURL": "https://chippers53.github.io/meridian-financial-app/",
+  "runtimeCommit": "e772b02d26722ce635c48ff533e8a5b2dc07a8cc",
+  "tests": {
+    "date": "2026-12-03T06:48:05.211Z",
+    "suites": 35,
+    "checks": 694,
+    "fail": []
+  },
+  "copies": {
+    "at": "2026-12-04T00:16:52.773Z",
+    "results": [
+      {
+        "a": "Development/release-standalone.html",
+        "b": "Desktop/Meridian.html",
+        "match": true
+      },
+      {
+        "a": "Development/release-index.html",
+        "b": "Website/index.html",
+        "match": true
+      },
+      {
+        "a": "Development/BROWSER-DATA-GUIDE.txt",
+        "b": "Desktop/BROWSER-DATA-GUIDE.txt",
+        "match": true
+      },
+      {
+        "a": "Development/BROWSER-DATA-GUIDE.txt",
+        "b": "Website/BROWSER-DATA-GUIDE.txt",
+        "match": true
+      },
+      {
+        "a": "Development/BROWSER-DATA-QA.json",
+        "b": "Desktop/BROWSER-DATA-QA.json",
+        "match": true
+      },
+      {
+        "a": "Development/BROWSER-DATA-QA.json",
+        "b": "Website/BROWSER-DATA-QA.json",
+        "match": true
+      }
+    ]
+  },
+  "liveExport": {
+    "at": "2026-12-04T00:14:04.476Z",
+    "successfulReceipts": 5573,
+    "currentRequestFailures": 0,
+    "inactiveOrUncovered": 97
+  },
+  "originalIssues": [
+    {
+      "symbol": "GM",
+      "status": "ok",
+      "checkedAt": "2026-12-04T00:08:59.971Z",
+      "providerSymbol": "NASDAQ:GM",
+      "session": "2026-12-03",
+      "close": 81.58,
+      "historyChanged": true,
+      "source": "https://scanner.tradingview.com/america/scan",
+      "resolvedIssue": {
+        "checkedAt": "2026-12-03T10:19:15.151Z",
+        "error": "Provider did not return exactly one matching symbol: NYSE:GM"
+      }
+    },
+    {
+      "symbol": "CBOE",
+      "status": "ok",
+      "checkedAt": "2026-12-04T00:08:59.979Z",
+      "providerSymbol": "CBOE:CBOE",
+      "session": "2026-12-03",
+      "close": 369.73,
+      "historyChanged": true,
+      "source": "https://scanner.tradingview.com/america/scan",
+      "resolvedIssue": {
+        "checkedAt": "2026-12-03T10:24:05.214Z",
+        "error": "Provider did not return exactly one matching symbol: AMEX:CBOE"
+      }
+    },
+    {
+      "symbol": "AES",
+      "status": "unavailable",
+      "checkedAt": "2026-12-04T00:08:59.027Z",
+      "reason": "AES became privately held on December 2, 2026 and its common stock ceased NYSE trading. There is no continuing public AES quote. The last captured historical observations are retained.",
+      "source": "https://www.aes.com/energy-insights/aes-announces-completion-acquisition-consortium-led-global-infrastructure-partners",
+      "resolvedIssue": {
+        "checkedAt": "2026-12-03T10:34:34.184Z",
+        "error": "Provider did not return exactly one matching symbol: NYSE:AES"
+      }
+    }
+  ],
+  "browserChecks": {
+    "GM": "Observed Dec 3, 2026; $81.58; chart ends Dec 3",
+    "CBOE": "Observed Dec 3, 2026; $369.73",
+    "AES": "Historical chart retained through captured Nov 27, 2026; explicitly inactive with sourced explanation",
+    "javascriptErrors": 0,
+    "automaticChecks": "Source timestamps advanced automatically; session/download timestamps and delay disclosures visible"
+  },
+  "release": {
+    "tag": "v1.0.2-listings",
+    "url": "https://github.com/chippers53/meridian-financial-app/releases/tag/v1.0.2-listings",
+    "asset": "https://github.com/chippers53/meridian-financial-app/releases/download/v1.0.2-listings/Meridian-Standalone-Listing-Fix.zip",
+    "bytes": 369167232,
+    "sha256": "911cf6b138a1472ef9313f9bd9a333eda66e252672c0d4f008363bce81cb6048",
+    "published": true,
+    "verifiedAt": "2026-12-04T00:17:08.506Z"
+  },
+  "handshake": {
+    "submitted": false,
+    "checkedFields": [
+      "title",
+      "live URL",
+      "preview image",
+      "description"
+    ],
+    "publishButtonLeftUntouched": true
+  },
+  "limits": [
+    "Coverage gaps and inactive securities are not successful downloads.",
+    "The entire universe is paced; not every instrument updates simultaneously.",
+    "Daily bars use delayed public feed; exact last-trade time is unavailable.",
+    "Market may be closed; repeated download checks do not imply changed prices.",
+    "Full browser export stays local; this report contains only relevant public price observations."
+  ]
+}
